@@ -58,6 +58,26 @@ INDICATORS = {
     "TM.VAL.ICTG.ZS.UN": ("imp_ict", "Importaciones de tecnología (% del total)", "ICT goods imports (% of total)", True),
     "TX.VAL.MANF.ZS.UN": ("exp_manuf", "Exportaciones de manufacturas (% del total)", "Manufactured exports (% of total)", True),
     "BX.GSR.CCIS.ZS": ("exp_ict_serv", "Exportaciones de servicios digitales (% de servicios)", "ICT service exports (% of services)", True),
+    "BM.GSR.CMCP.ZS": ("simp_digital", "Compra de servicios informáticos, comunicaciones y otros (% servicios importados)", "Computer, communications and other services imports (% of service imports)", True),
+    "BM.GSR.INSF.ZS": ("simp_fin", "Compra de servicios financieros y seguros (% servicios importados)", "Insurance and financial services imports (% of service imports)", True),
+    "BM.GSR.TRAN.ZS": ("simp_transport", "Compra de servicios de transporte (% servicios importados)", "Transport services imports (% of service imports)", True),
+    "BM.GSR.TRVL.ZS": ("simp_travel", "Compra de viajes y turismo (% servicios importados)", "Travel services imports (% of service imports)", True),
+}
+
+REGIONS = {
+    "Norteamérica|North America": ["USA", "CAN", "MEX"],
+    "Latinoamérica|Latin America": ["BRA", "ARG", "CHL", "COL", "PER", "URY", "PAN", "CRI", "DOM"],
+    "Europa|Europe": ["ESP", "PRT", "FRA", "DEU", "ITA", "NLD", "BEL", "CHE", "AUT", "IRL", "GBR", "SWE", "NOR", "DNK", "FIN", "POL", "CZE", "ROU", "EST", "GRC"],
+    "Oriente Medio y África|Middle East & Africa": ["TUR", "ARE", "SAU", "ISR", "MAR", "EGY", "NGA", "KEN", "ZAF"],
+    "Asia-Pacífico|Asia-Pacific": ["IND", "CHN", "JPN", "KOR", "SGP", "HKG", "MYS", "THA", "VNM", "IDN", "PHL", "AUS", "NZL"],
+}
+REGION_OF = {iso: name for name, isos in REGIONS.items() for iso in isos}
+
+SERVICE_GROUPS = {
+    "simp_digital": ("Servicios digitales, informáticos y profesionales", "Digital, IT and professional services"),
+    "simp_fin": ("Servicios financieros y seguros", "Financial and insurance services"),
+    "simp_transport": ("Transporte y logística", "Transport and logistics"),
+    "simp_travel": ("Viajes y turismo", "Travel and tourism"),
 }
 
 # Pesos por sector (suman 1). Transparentes y publicados en la web.
@@ -208,8 +228,15 @@ def main():
             if v is not None:
                 products.append({"key": pk, "es": pes, "en": pen, "share": round(v, 1), "year": years[pk].get(iso)})
         products.sort(key=lambda x: -x["share"])
-        countries.append({"iso": iso, "es": es, "en": en, "index": overall, "risk": risk,
-                          "sectors": sectors, "indicators": indic, "imports": products})
+        services = []
+        for sk2, (ses, sen) in SERVICE_GROUPS.items():
+            v = raw.get(sk2, {}).get(iso)
+            if v is not None:
+                services.append({"key": sk2, "es": ses, "en": sen, "share": round(v, 1), "year": years[sk2].get(iso)})
+        services.sort(key=lambda x: -x["share"])
+        reg = REGION_OF.get(iso, "Otros|Other").split("|")
+        countries.append({"iso": iso, "es": es, "en": en, "index": overall, "risk": risk, "region_es": reg[0], "region_en": reg[1],
+                          "sectors": sectors, "indicators": indic, "imports": products, "services": services})
 
     ranked = [c for c in countries if c["index"] is not None]
     ranked.sort(key=lambda c: -c["index"])
@@ -230,6 +257,22 @@ def main():
                               "gap": round(v / avg, 2), "year": years[pk].get(iso)})
     unmet.sort(key=lambda x: -x["gap"])
 
+    regions = []
+    for name in REGIONS:
+        cs = [c for c in ranked if REGION_OF.get(c["iso"]) == name]
+        if cs:
+            best = max(cs, key=lambda c: c["index"])
+            sec_avg = {}
+            for sk in SECTORS:
+                vals = [c["sectors"][sk] for c in cs if c["sectors"].get(sk) is not None]
+                sec_avg[sk] = round(sum(vals) / len(vals), 1) if vals else None
+            top_sector = max((k for k in sec_avg if sec_avg[k] is not None), key=lambda k: sec_avg[k], default=None)
+            regions.append({"es": name.split("|")[0], "en": name.split("|")[1], "countries": len(cs),
+                            "index": round(sum(c["index"] for c in cs) / len(cs), 1),
+                            "best_es": best["es"], "best_en": best["en"], "best_index": best["index"],
+                            "top_sector": top_sector, "sectors": sec_avg})
+    regions.sort(key=lambda r: -r["index"])
+
     top_ops = []
     for c in ranked:
         for sk, v in c["sectors"].items():
@@ -246,6 +289,7 @@ def main():
         "countries": countries,
         "top_opportunities": top_ops[:30],
         "unmet_demand": unmet[:40],
+        "regions": regions,
         "errors": errors,
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
