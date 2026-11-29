@@ -1,0 +1,25 @@
+{
+ "added": [
+  {
+   "iso": "BGR",
+   "es": "Bulgaria",
+   "en": "Bulgaria",
+   "region": "Europa",
+   "since": "2026-11-29"
+  },
+  {
+   "iso": "HRV",
+   "es": "Croacia",
+   "en": "Croatia",
+   "region": "Europa",
+   "since": "2026-11-29"
+  },
+  {
+   "iso": "HUN",
+   "es": "Hungría",
+   "en": "Hungary",
+   "region": "Europa",
+   "since": "2026-11-29"
+  }
+ ]
+}
