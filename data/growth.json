@@ -11,15 +11,23 @@
   "irl-ecommerce": "2026-11-29",
   "nor-ecommerce": "2026-11-29",
   "hkg-automation": "2026-11-29",
-  "irl-b2b": "2026-11-29"
+  "irl-b2b": "2026-11-29",
+  "hkg-retail": "2026-11-29",
+  "swe-ecommerce": "2026-11-29",
+  "che-digital": "2026-11-29",
+  "aus-ecommerce": "2026-11-29",
+  "jpn-retail": "2026-11-29",
+  "chn-b2b": "2026-11-29",
+  "swe-digital": "2026-11-29",
+  "sgp-b2b": "2026-11-29",
+  "usa-b2b": "2026-11-29",
+  "sgp-retail": "2026-11-29",
+  "usa-ecommerce": "2026-11-29",
+  "dnk-digital": "2026-11-29"
  },
- "total_guides": 12,
- "updated": "2026-11-29 16:56 UTC",
+ "total_guides": 24,
+ "updated": "2026-11-29 23:12 UTC",
  "improvements": [
-  {
-   "es": "Cobertura ampliada: Bulgaria, Croacia, Hungría",
-   "en": "Coverage expanded: Bulgaria, Croatia, Hungary"
-  },
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"

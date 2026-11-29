@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 16:56 UTC",
+ "updated": "2026-11-29 23:12 UTC",
  "ok": 6,
  "total": 6,
  "checks": [
@@ -36,7 +36,7 @@
    "es": "Datos publicados recientes (menos de 36 h)",
    "en": "Published data is recent (under 36 h)",
    "ok": true,
-   "detail": "2026-11-29 16:32 UTC"
+   "detail": "2026-11-29 16:56 UTC"
   },
   {
    "id": "links",

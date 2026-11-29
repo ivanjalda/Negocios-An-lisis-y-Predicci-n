@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 16:57 UTC",
+ "updated": "2026-11-29 23:12 UTC",
  "engines": [
   {
    "id": "market",
@@ -8,8 +8,8 @@
    "job_es": "Calcula el Índice de Viabilidad con datos del Banco Mundial",
    "job_en": "Computes the Viability Index with World Bank data",
    "file": "market_intelligence.json",
-   "updated": "2026-11-29 16:56 UTC",
-   "items": 54,
+   "updated": "2026-11-29 23:11 UTC",
+   "items": 57,
    "errors": 0,
    "state": "ok"
   },
@@ -20,9 +20,9 @@
    "job_es": "Recoge titulares de varias fuentes cada día",
    "job_en": "Collects headlines from several sources every day",
    "file": "news.json",
-   "updated": "2026-11-29 16:56 UTC",
-   "items": 198,
-   "errors": 3,
+   "updated": "2026-11-29 23:12 UTC",
+   "items": 200,
+   "errors": 2,
    "state": "ok"
   },
   {
@@ -44,7 +44,7 @@
    "job_es": "Publica un informe nuevo cada día, guarda el historial y calcula qué países suben y bajan",
    "job_en": "Publishes a new report every day, keeps history and tracks which countries rise and fall",
    "file": "improve.json",
-   "updated": "2026-11-29 16:56 UTC",
+   "updated": "2026-11-29 23:12 UTC",
    "items": 2,
    "errors": 0,
    "state": "ok"
@@ -56,7 +56,7 @@
    "job_es": "Busca errores en el código, los datos, la web publicada y los enlaces, y los repara solo",
    "job_en": "Finds errors in code, data, the live site and links, and fixes them automatically",
    "file": "maintenance.json",
-   "updated": "2026-11-29 16:56 UTC",
+   "updated": "2026-11-29 23:12 UTC",
    "items": 6,
    "errors": 0,
    "state": "ok"
@@ -80,8 +80,8 @@
    "job_es": "Añade países nuevos y publica guías nuevas cada día para crecer en Google",
    "job_en": "Adds new countries and publishes new guides every day to grow on Google",
    "file": "growth.json",
-   "updated": "2026-11-29 16:56 UTC",
-   "items": 2,
+   "updated": "2026-11-29 23:12 UTC",
+   "items": 1,
    "errors": 0,
    "state": "ok"
   },
@@ -92,7 +92,7 @@
    "job_es": "Sitemap para Google y Bing y feed diario para Pinterest",
    "job_en": "Sitemap for Google and Bing and daily feed for Pinterest",
    "state": "ok",
-   "updated": "2026-11-29 16:57 UTC",
+   "updated": "2026-11-29 23:12 UTC",
    "items": 9
   },
   {
@@ -101,8 +101,8 @@
    "en": "Sales & Telegram alerts",
    "job_es": "Envía las 3 mejores oportunidades y noticias clave cada día",
    "job_en": "Sends the top 3 opportunities and key news every day",
-   "state": "waiting",
-   "updated": "2026-11-29 16:57 UTC"
+   "state": "ok",
+   "updated": "2026-11-29 23:12 UTC"
   },
   {
    "id": "quality",
@@ -111,7 +111,7 @@
    "job_es": "Revisa toda la web a diario y repara sola los datos dañados",
    "job_en": "Checks the whole site daily and self-repairs damaged data",
    "state": "ok",
-   "updated": "2026-11-29 16:57 UTC",
+   "updated": "2026-11-29 23:12 UTC",
    "items": 9
   }
  ]
