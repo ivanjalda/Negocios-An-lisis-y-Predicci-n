@@ -7,6 +7,7 @@
    otras plataformas leen solas para publicar automaticamente).
 3. Escribe data/status.json con el estado de todos los motores (panel del propietario).
 """
+import glob
 import json
 import os
 import subprocess
@@ -32,6 +33,14 @@ ENGINES = [
      "es": "Guía de estructuración", "en": "Corporate setup guide",
      "job_es": "Jurisdicciones, bancos, direcciones y telefonía con enlaces oficiales",
      "job_en": "Jurisdictions, banks, addresses and phones with official links"},
+    {"id": "improve", "file": "improve.json", "max_age_h": 30,
+     "es": "Mejora diaria", "en": "Daily improvement",
+     "job_es": "Publica un informe nuevo cada día, guarda el historial y calcula qué países suben y bajan",
+     "job_en": "Publishes a new report every day, keeps history and tracks which countries rise and fall"},
+    {"id": "maintenance", "file": "maintenance.json", "max_age_h": 30,
+     "es": "Mantenimiento automático", "en": "Automatic maintenance",
+     "job_es": "Busca errores en el código, los datos, la web publicada y los enlaces, y los repara solo",
+     "job_en": "Finds errors in code, data, the live site and links, and fixes them automatically"},
 ]
 
 
@@ -56,7 +65,7 @@ def check(engine):
         return st, None
     upd = d.get("updated")
     st["updated"] = upd
-    st["items"] = len(d.get("countries") or d.get("items") or d.get("jurisdictions") or [])
+    st["items"] = len(d.get("countries") or d.get("items") or d.get("jurisdictions") or d.get("improvements") or d.get("checks") or [])
     st["errors"] = len(d.get("errors") or [])
     state = "ok"
     if engine["max_age_h"] and upd:
@@ -66,6 +75,8 @@ def check(engine):
                 state = "stale"
         except ValueError:
             pass
+    if d.get("total") and d.get("ok", 0) < d["total"]:
+        state = "warning"
     if st["items"] == 0:
         state = "error"
     st["state"] = state
@@ -86,7 +97,8 @@ def main():
 
     # ---- Distribucion: sitemap, robots y feed diario ----
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for p in ["", "legal.html"]:
+    reports = [f"informes/{os.path.basename(x)}" for x in sorted(glob.glob(os.path.join(ROOT, "informes", "20*.html")))[-400:]]
+    for p in ["", "legal.html", "informes/"] + reports:
         sm.append(f"<url><loc>{SITE}/{p}</loc><lastmod>{NOW:%Y-%m-%d}</lastmod></url>")
     sm.append("</urlset>")
     write("sitemap.xml", "\n".join(sm))
@@ -100,6 +112,11 @@ def main():
                           f"Índice de Viabilidad de Predecir Negocios para {op['sector_es']} en {op['country_es']}: "
                           f"{op['score']} sobre 100. Calculado con datos oficiales del Banco Mundial.",
                           f"{SITE}/#mercado"))
+    imp = docs.get("improve")
+    if imp and imp.get("latest_report"):
+        items.insert(0, ("Informe diario de oportunidades de negocio · " + NOW.strftime("%d/%m/%Y"),
+                         "Top 10 oportunidades, ranking de países y movimientos del día con datos oficiales.",
+                         f"{SITE}/{imp['latest_report']}"))
     n = docs.get("news")
     if n:
         for it in (n.get("items") or [])[:5]:
