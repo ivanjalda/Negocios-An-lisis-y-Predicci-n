@@ -41,6 +41,10 @@ ENGINES = [
      "es": "Mantenimiento automático", "en": "Automatic maintenance",
      "job_es": "Busca errores en el código, los datos, la web publicada y los enlaces, y los repara solo",
      "job_en": "Finds errors in code, data, the live site and links, and fixes them automatically"},
+    {"id": "premium", "file": "premium.json", "max_age_h": 30,
+     "es": "Correo diario Premium", "en": "Premium daily email",
+     "job_es": "Envía a cada suscriptor de pago el resumen diario con gráficos y acceso a Telegram",
+     "job_en": "Sends every paying subscriber the daily briefing with charts and Telegram access"},
 ]
 
 
@@ -79,6 +83,9 @@ def check(engine):
         state = "warning"
     if st["items"] == 0:
         state = "error"
+    if d.get("state"):
+        state = d["state"]
+        st["items"] = d.get("subscribers")
     st["state"] = state
     return st, d
 
