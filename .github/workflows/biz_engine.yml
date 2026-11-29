@@ -19,6 +19,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
 
       - uses: actions/setup-python@v5
         with:
@@ -46,7 +48,15 @@ jobs:
             echo "state=ok" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Control de calidad, autorreparacion y distribucion
+      - name: Mejora diaria (informe nuevo, historial y tendencias)
+        continue-on-error: true
+        run: python scripts/improve_engine.py
+
+      - name: Mantenimiento automatico (busca y repara errores)
+        continue-on-error: true
+        run: python scripts/maintenance_engine.py
+
+      - name: Control de calidad y distribucion
         env:
           TELEGRAM_STATE: ${{ steps.tg.outputs.state }}
         run: python scripts/control_engine.py
@@ -55,7 +65,7 @@ jobs:
         run: |
           git config user.name "predecir-negocios-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data sitemap.xml robots.txt feed.xml
+          git add -A data informes sitemap.xml robots.txt feed.xml app.js index.html assets
           git diff --cached --quiet || git commit -m "Actualizacion automatica $(date -u '+%Y-%m-%d %H:%M')"
           git pull --rebase origin main || true
           git push
