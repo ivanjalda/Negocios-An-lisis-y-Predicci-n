@@ -139,7 +139,8 @@ function openPlan(i){window._plan=plans[i];go('plan');renderPlanForm()}
 function renderMyPlans(){const box=document.getElementById('spaceBox');if(!box||!M)return;let el=document.getElementById('myPlans');if(!el){el=document.createElement('div');el.id='myPlans';el.className='card';el.style.marginTop='16px';box.appendChild(el)}
   el.innerHTML=`<h3>${t('my_plans')}</h3>${plans.length?plans.map((p,i)=>{const c=M.countries.find(x=>x.iso===p.country),s=M.sectors.find(x=>x.key===p.sector);return `<div class="prow"><span class="n">${i+1}</span><span>${esc(p.idea||(s?s[lang]:''))} · ${esc(c?cname(c):p.country)} <span class="small muted">${esc(p.date)}</span></span><button class="btn" onclick="openPlan(${i})">${t('open_plan')}</button></div>`}).join(''):`<p class="muted">${t('no_plans')}</p>`}`}
 const _rs=renderSpace;renderSpace=function(){_rs();renderMyPlans()};
-function renderExtra(){renderFeatured();renderPartners();renderZones();renderSetupSteps();renderProducts();renderServices();renderPlanForm()}
+function renderHomeNews(){const el=document.getElementById('homeNews');if(!el||!N)return;const it=(N.items||[]).filter(x=>x.lang===lang);el.innerHTML=newsCards([...it.filter(x=>x.image),...it.filter(x=>!x.image)].slice(0,6))}
+function renderExtra(){renderFeatured();renderHomeNews();renderPartners();renderZones();renderSetupSteps();renderProducts();renderServices();renderPlanForm()}
 const _ra=renderAll;renderAll=function(){_ra();renderExtra()};
 (async()=>{[B,P,TR]=await Promise.all([getJSON('data/business_guide.json'),getJSON('data/partners.json'),getJSON('data/trends.json')]);renderExtra()})();
 setInterval(renderFeatured,600000);
