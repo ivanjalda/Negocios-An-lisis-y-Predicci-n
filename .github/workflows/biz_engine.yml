@@ -52,6 +52,19 @@ jobs:
         continue-on-error: true
         run: python scripts/improve_engine.py
 
+      - name: Correo diario Premium (suscriptores de Stripe)
+        continue-on-error: true
+        env:
+          STRIPE_KEY: ${{ secrets.STRIPE_KEY }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_SENDER: ${{ secrets.BREVO_SENDER }}
+          TELEGRAM_INVITE_ES: ${{ secrets.TELEGRAM_INVITE_ES }}
+          TELEGRAM_INVITE_EN: ${{ secrets.TELEGRAM_INVITE_EN }}
+        run: |
+          if [ "$(date -u +%H)" -lt 12 ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python scripts/premium_engine.py
+          fi
+
       - name: Mantenimiento automatico (busca y repara errores)
         continue-on-error: true
         run: python scripts/maintenance_engine.py
