@@ -73,6 +73,19 @@ REGIONS = {
 }
 REGION_OF = {iso: name for name, isos in REGIONS.items() for iso in isos}
 
+# Países añadidos cada día por el motor de crecimiento
+try:
+    with open(os.path.join(ROOT, "data", "coverage.json"), encoding="utf-8") as _f:
+        for _c in json.load(_f).get("added", []):
+            if _c["iso"] not in COUNTRIES:
+                COUNTRIES[_c["iso"]] = (_c["es"], _c["en"])
+                for _name in REGIONS:
+                    if _name.startswith(_c["region"] + "|"):
+                        REGIONS[_name].append(_c["iso"])
+                        REGION_OF[_c["iso"]] = _name
+except Exception:
+    pass
+
 SERVICE_GROUPS = {
     "simp_digital": ("Servicios digitales, informáticos y profesionales", "Digital, IT and professional services"),
     "simp_fin": ("Servicios financieros y seguros", "Financial and insurance services"),
