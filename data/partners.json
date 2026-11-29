@@ -1,0 +1,11 @@
+{
+ "sites": [
+  {"name": "SportEVLab", "url": "https://sportevlab.com/", "es": "Pronósticos deportivos con estadística propia", "en": "Sports predictions with our own statistics"},
+  {"name": "Equity Intrinsic", "url": "https://equityintrinsic.com/", "es": "Valor intrínseco y análisis de acciones", "en": "Intrinsic value and stock analysis"},
+  {"name": "Nexus Terminal", "url": "https://nexusterminalalerts.com/", "es": "Escáner de mercado y alertas", "en": "Market scanner and alerts"},
+  {"name": "LotoPulse", "url": "https://lotopulse.com/", "es": "Estadísticas de loterías de España y EE. UU.", "en": "Lottery statistics for Spain and the US"},
+  {"name": "Valmont & Co.", "url": "https://valmontco.com/", "es": "Academia de inversión: libros, guías y cursos", "en": "Investing academy: books, guides and courses"},
+  {"name": "DAZMOND & Co.", "url": "https://dazmond.com/", "es": "Moda y complementos", "en": "Fashion and accessories"},
+  {"name": "DAZ Performance", "url": "https://dazperformance.com/", "es": "Fitness y rendimiento", "en": "Fitness and performance"}
+ ]
+}

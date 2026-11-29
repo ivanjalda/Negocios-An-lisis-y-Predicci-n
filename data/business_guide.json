@@ -1,0 +1,92 @@
+{
+ "updated": "2026-11-29 03:00 UTC",
+ "company_setup": [
+  {"id": "es-sl", "flag": "🇪🇸", "es": "Sociedad Limitada en España", "en": "Limited company in Spain",
+   "for_es": "Residentes y no residentes (los no residentes necesitan NIE)", "for_en": "Residents and non-residents (non-residents need an NIE)",
+   "steps": [
+    {"es": "Pide el NIE (solo si no eres residente)", "en": "Get an NIE (non-residents only)", "d_es": "Número de identificación de extranjero. Se solicita con el formulario EX-15 en un consulado o en España.", "d_en": "Foreigner ID number. Requested with form EX-15 at a consulate or in Spain.", "url": "https://www.inclusion.gob.es/web/migraciones/modelos-de-solicitud", "form": "EX-15"},
+    {"es": "Reserva el nombre de la empresa", "en": "Reserve the company name", "d_es": "Certificado negativo de denominación en el Registro Mercantil Central.", "d_en": "Name availability certificate from the Central Commercial Registry.", "url": "https://www.rmc.es/", "form": "Certificado negativo"},
+    {"es": "Abre una cuenta bancaria de empresa y deposita el capital", "en": "Open a business bank account and deposit the capital", "d_es": "Capital mínimo de 1 € (Ley 18/2022). El banco emite el certificado de depósito.", "d_en": "Minimum capital of 1 € (Law 18/2022). The bank issues the deposit certificate.", "url": "https://www.boe.es/eli/es/l/2022/09/28/18", "form": "Certificado bancario"},
+    {"es": "Firma la escritura ante notario o hazlo en línea con CIRCE", "en": "Sign the deed before a notary or do it online with CIRCE", "d_es": "CIRCE permite constituir la S.L. de forma telemática con el Documento Único Electrónico (DUE).", "d_en": "CIRCE lets you form the S.L. online with the Single Electronic Document (DUE).", "url": "https://paeelectronico.es/", "form": "DUE"},
+    {"es": "Obtén el NIF de la empresa", "en": "Get the company tax ID (NIF)", "d_es": "Alta censal en la Agencia Tributaria con el modelo 036.", "d_en": "Tax registration with the Spanish Tax Agency using form 036.", "url": "https://sede.agenciatributaria.gob.es/", "form": "Modelo 036"},
+    {"es": "Inscribe la sociedad en el Registro Mercantil", "en": "Register the company at the Commercial Registry", "d_es": "Con la inscripción la sociedad queda constituida y puede empezar a facturar.", "d_en": "Once registered, the company is formed and can start invoicing.", "url": "https://www.registradores.org/", "form": "Inscripción"}
+   ]},
+  {"id": "us-llc", "flag": "🇺🇸", "es": "LLC en Estados Unidos (no residentes)", "en": "US LLC (non-residents)",
+   "for_es": "Ideal para vender online desde cualquier país", "for_en": "Ideal for selling online from any country",
+   "steps": [
+    {"es": "Elige el estado (Nuevo México, Wyoming o Delaware)", "en": "Choose the state (New Mexico, Wyoming or Delaware)", "d_es": "Compara costes y requisitos en la pestaña Jurisdicciones.", "d_en": "Compare costs and requirements in the Jurisdictions tab.", "url": "https://www.sos.nm.gov/business-services/", "form": "—"},
+    {"es": "Contrata un agente registrado en ese estado", "en": "Hire a registered agent in that state", "d_es": "Obligatorio: recibe las notificaciones legales en una dirección física del estado.", "d_en": "Mandatory: receives legal notices at a physical in-state address.", "url": "https://www.sos.nm.gov/business-services/", "form": "—"},
+    {"es": "Presenta los Articles of Organization", "en": "File the Articles of Organization", "d_es": "Se presentan en línea en la Secretaría de Estado del estado elegido.", "d_en": "Filed online with the Secretary of State of the chosen state.", "url": "https://enterprise.sos.nm.gov/", "form": "Articles of Organization"},
+    {"es": "Pide el EIN (número fiscal federal)", "en": "Get the EIN (federal tax ID)", "d_es": "Sin número de la Seguridad Social de EE. UU. se solicita con el formulario SS-4.", "d_en": "Without a US Social Security number it is requested with Form SS-4.", "url": "https://www.irs.gov/forms-pubs/about-form-ss-4", "form": "SS-4"},
+    {"es": "Abre la cuenta bancaria y la pasarela de pago", "en": "Open the bank account and payment gateway", "d_es": "Consulta la pestaña Bancos y pagos.", "d_en": "See the Banking & payments tab.", "url": "https://stripe.com/", "form": "—"},
+    {"es": "Presenta cada año el Formulario 5472 con el 1120", "en": "File Form 5472 with Form 1120 every year", "d_es": "Obligatorio para LLC de un solo socio extranjero.", "d_en": "Mandatory for single-member foreign-owned LLCs.", "url": "https://www.irs.gov/forms-pubs/about-form-5472", "form": "5472 + 1120"}
+   ]},
+  {"id": "uk-ltd", "flag": "🇬🇧", "es": "LTD en Reino Unido", "en": "UK private limited company",
+   "for_es": "Residentes y no residentes", "for_en": "Residents and non-residents",
+   "steps": [
+    {"es": "Comprueba el nombre y la dirección registrada", "en": "Check the name and registered address", "d_es": "La empresa necesita un domicilio social en el Reino Unido.", "d_en": "The company needs a registered office in the UK.", "url": "https://www.gov.uk/limited-company-formation/company-address", "form": "—"},
+    {"es": "Registra la empresa en Companies House", "en": "Register the company with Companies House", "d_es": "Alta en línea con verificación de identidad de los administradores.", "d_en": "Online registration with identity verification for directors.", "url": "https://www.gov.uk/limited-company-formation/register-your-company", "form": "IN01 / online"},
+    {"es": "Regístrate en el Corporation Tax de HMRC", "en": "Register for Corporation Tax with HMRC", "d_es": "Dentro de los 3 meses desde que la empresa empieza a operar.", "d_en": "Within 3 months of starting to do business.", "url": "https://www.gov.uk/limited-company-formation/set-up-your-company-for-corporation-tax", "form": "CT41G / online"}
+   ]},
+  {"id": "ee-ou", "flag": "🇪🇪", "es": "OÜ en Estonia con e-Residency", "en": "Estonian OÜ with e-Residency",
+   "for_es": "Empresa de la UE gestionada 100 % en línea", "for_en": "EU company managed 100% online",
+   "steps": [
+    {"es": "Solicita la e-Residency", "en": "Apply for e-Residency", "d_es": "Identidad digital estonia para firmar y gestionar la empresa en línea.", "d_en": "Estonian digital ID to sign and run the company online.", "url": "https://www.e-resident.gov.ee/", "form": "Solicitud en línea"},
+    {"es": "Contrata dirección legal y persona de contacto", "en": "Get a legal address and contact person", "d_es": "Obligatorio cuando los administradores viven fuera de Estonia.", "d_en": "Mandatory when directors live outside Estonia.", "url": "https://www.e-resident.gov.ee/", "form": "—"},
+    {"es": "Registra la OÜ en el portal del Registro Mercantil", "en": "Register the OÜ in the Company Registration Portal", "d_es": "Se completa en línea con la tarjeta de e-Residency.", "d_en": "Completed online with the e-Residency card.", "url": "https://ettevotjaportaal.rik.ee/", "form": "Portal RIK"}
+   ]}
+ ],
+ "amazon_bestsellers": [
+  {"market": "Amazon.es", "flag": "🇪🇸", "best": "https://www.amazon.es/gp/bestsellers", "movers": "https://www.amazon.es/gp/movers-and-shakers", "sell": "https://sell.amazon.es/"},
+  {"market": "Amazon.com", "flag": "🇺🇸", "best": "https://www.amazon.com/gp/bestsellers", "movers": "https://www.amazon.com/gp/movers-and-shakers", "sell": "https://sell.amazon.com/"},
+  {"market": "Amazon.com.mx", "flag": "🇲🇽", "best": "https://www.amazon.com.mx/gp/bestsellers", "movers": "https://www.amazon.com.mx/gp/movers-and-shakers", "sell": "https://vender.amazon.com.mx/"},
+  {"market": "Amazon.co.uk", "flag": "🇬🇧", "best": "https://www.amazon.co.uk/gp/bestsellers", "movers": "https://www.amazon.co.uk/gp/movers-and-shakers", "sell": "https://sell.amazon.co.uk/"},
+  {"market": "Amazon.de", "flag": "🇩🇪", "best": "https://www.amazon.de/gp/bestsellers", "movers": "https://www.amazon.de/gp/movers-and-shakers", "sell": "https://sell.amazon.de/"},
+  {"market": "Amazon.fr", "flag": "🇫🇷", "best": "https://www.amazon.fr/gp/bestsellers", "movers": "https://www.amazon.fr/gp/movers-and-shakers", "sell": "https://sell.amazon.fr/"},
+  {"market": "Amazon.it", "flag": "🇮🇹", "best": "https://www.amazon.it/gp/bestsellers", "movers": "https://www.amazon.it/gp/movers-and-shakers", "sell": "https://sell.amazon.it/"}
+ ],
+ "amazon_steps": [
+  {"es": "Crea tu cuenta de vendedor", "en": "Create your seller account", "d_es": "Necesitas documento de identidad, tarjeta, cuenta bancaria y datos fiscales de tu empresa.", "d_en": "You need ID, a card, a bank account and your company tax details."},
+  {"es": "Elige el plan Individual o Profesional", "en": "Choose the Individual or Professional plan", "d_es": "Individual paga por unidad vendida; Profesional paga una cuota mensual. Consulta las tarifas actuales en la página oficial de tu país.", "d_en": "Individual pays per unit sold; Professional pays a monthly fee. Check current fees on your country's official page."},
+  {"es": "Elige producto y comprueba la categoría", "en": "Pick a product and check the category", "d_es": "Usa las listas de Más vendidos y Movers & Shakers para ver qué se vende hoy. Algunas categorías requieren aprobación.", "d_en": "Use the Best Sellers and Movers & Shakers lists to see what sells today. Some categories need approval."},
+  {"es": "Crea la ficha del producto", "en": "Create the product listing", "d_es": "Título claro, 5 ventajas, fotos con fondo blanco, palabras clave y código de producto (GTIN/EAN).", "d_en": "Clear title, 5 bullet points, white-background photos, keywords and product code (GTIN/EAN)."},
+  {"es": "Decide el envío: FBA o por tu cuenta", "en": "Decide shipping: FBA or self-fulfilled", "d_es": "Con FBA, Amazon almacena, envía y atiende devoluciones; tu producto entra en Prime.", "d_en": "With FBA, Amazon stores, ships and handles returns; your product becomes Prime eligible."},
+  {"es": "Registra tu marca y lanza publicidad", "en": "Register your brand and launch ads", "d_es": "Brand Registry protege tu marca y desbloquea contenido mejorado; Sponsored Products da visibilidad desde el primer día.", "d_en": "Brand Registry protects your brand and unlocks enhanced content; Sponsored Products gives visibility from day one."}
+ ],
+ "marketplaces": [
+  {"name": "Amazon", "es": "El mayor marketplace del mundo; logística FBA", "en": "The world's largest marketplace; FBA logistics", "url": "https://sell.amazon.com/"},
+  {"name": "eBay", "es": "Nuevo y segunda mano, subastas y precio fijo", "en": "New and used, auctions and fixed price", "url": "https://www.ebay.com/sl/sell"},
+  {"name": "Etsy", "es": "Productos hechos a mano, vintage y personalizados", "en": "Handmade, vintage and personalised products", "url": "https://www.etsy.com/sell"},
+  {"name": "Mercado Libre", "es": "Líder en Latinoamérica", "en": "Latin America's leader", "url": "https://www.mercadolibre.com/"},
+  {"name": "TikTok Shop", "es": "Venta directa desde vídeos y directos", "en": "Selling straight from videos and live streams", "url": "https://seller.tiktokglobalshop.com/"},
+  {"name": "Walmart Marketplace", "es": "Gran marketplace de EE. UU.", "en": "Major US marketplace", "url": "https://marketplace.walmart.com/"},
+  {"name": "Shopify", "es": "Tu propia tienda online", "en": "Your own online store", "url": "https://www.shopify.com/"},
+  {"name": "Google Merchant Center", "es": "Tus productos gratis en Google Shopping", "en": "Your products free on Google Shopping", "url": "https://merchants.google.com/"}
+ ],
+ "sourcing": [
+  {"name": "Alibaba", "type_es": "Fabricantes al por mayor (pedidos grandes)", "type_en": "Wholesale manufacturers (bulk orders)", "url": "https://www.alibaba.com/"},
+  {"name": "Made-in-China", "type_es": "Fabricantes y proveedores verificados", "type_en": "Verified manufacturers and suppliers", "url": "https://www.made-in-china.com/"},
+  {"name": "Global Sources", "type_es": "Proveedores de electrónica y regalos", "type_en": "Electronics and gifts suppliers", "url": "https://www.globalsources.com/"},
+  {"name": "AliExpress", "type_es": "Muestras y pedidos pequeños", "type_en": "Samples and small orders", "url": "https://www.aliexpress.com/"},
+  {"name": "Faire", "type_es": "Mayoristas de marcas independientes", "type_en": "Independent brand wholesale", "url": "https://www.faire.com/"},
+  {"name": "Ankorstore", "type_es": "Mayoristas europeos", "type_en": "European wholesale", "url": "https://www.ankorstore.com/"},
+  {"name": "Printful", "type_es": "Impresión bajo demanda (sin stock)", "type_en": "Print on demand (no inventory)", "url": "https://www.printful.com/"},
+  {"name": "Printify", "type_es": "Impresión bajo demanda (sin stock)", "type_en": "Print on demand (no inventory)", "url": "https://printify.com/"},
+  {"name": "CJdropshipping", "type_es": "Dropshipping con almacenes en varios países", "type_en": "Dropshipping with warehouses in several countries", "url": "https://cjdropshipping.com/"}
+ ],
+ "service_platforms": [
+  {"name": "Fiverr", "es": "Servicios digitales por paquetes", "en": "Packaged digital services", "url": "https://www.fiverr.com/start_selling"},
+  {"name": "Upwork", "es": "Proyectos y clientes internacionales", "en": "International projects and clients", "url": "https://www.upwork.com/"},
+  {"name": "Malt", "es": "Freelance en Europa", "en": "Freelancing in Europe", "url": "https://www.malt.es/"},
+  {"name": "Workana", "es": "Freelance en Latinoamérica", "en": "Freelancing in Latin America", "url": "https://www.workana.com/"},
+  {"name": "LinkedIn", "es": "Página de servicios y clientes B2B", "en": "Services page and B2B clients", "url": "https://www.linkedin.com/services/"},
+  {"name": "Google Business Profile", "es": "Clientes locales desde Google Maps", "en": "Local clients from Google Maps", "url": "https://www.google.com/business/"}
+ ],
+ "service_steps": [
+  {"es": "Elige un servicio con demanda", "en": "Choose a service in demand", "d_es": "Mira en la tabla qué servicios compra más cada país.", "d_en": "Check in the table which services each country buys most."},
+  {"es": "Convierte el servicio en paquetes", "en": "Turn the service into packages", "d_es": "Básico, estándar y completo, con plazo y entregables claros.", "d_en": "Basic, standard and full, with clear deadlines and deliverables."},
+  {"es": "Pon precio y cobra por adelantado", "en": "Set prices and get paid upfront", "d_es": "Un enlace de pago de Stripe o una plataforma freelance cobra por ti.", "d_en": "A Stripe payment link or a freelance platform collects payment for you."},
+  {"es": "Publica en 2 o 3 plataformas", "en": "List on 2 or 3 platforms", "d_es": "Empieza donde ya están los clientes y lleva a los mejores a tu web.", "d_en": "Start where clients already are and bring the best ones to your website."},
+  {"es": "Automatiza la entrega", "en": "Automate delivery", "d_es": "Formularios, plantillas y correos automáticos para servir a más clientes con el mismo tiempo.", "d_en": "Forms, templates and automatic emails to serve more clients in the same time."}
+ ]
+}
