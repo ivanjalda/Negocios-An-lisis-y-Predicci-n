@@ -19,7 +19,7 @@ pl_k:"Planes",pl_t:"Elige cómo quieres recibir las oportunidades",pl_p:"Empieza
 free:"GRATIS",pm:"/ mes",f1:"Ranking global de países y sectores",f2:"Guía completa de estructuración",f3:"Noticias diarias",f4:"Calculadora de viabilidad",f5:"Mi espacio con favoritos",f_b:"Crear mi espacio gratis",
 p_1:"Todo lo del plan gratis",p_2:"Alertas diarias por Telegram (canal privado)",p_3:"Resumen diario por correo en español o inglés",p_4:"Top 3 oportunidades del motor cada mañana",p_5:"Avisos de cambios fiscales y bancarios clave",p_6:"Prioridad en nuevas funciones",p_b:"Quiero Premium",p_note:"Cancela cuando quieras.",
 sp_k:"Tu cuenta",ft_about:"Inteligencia de negocio global con datos oficiales. Información orientativa: no constituye asesoramiento legal, fiscal ni financiero.",
-ft_sec:"Secciones",ft_legal:"Legal",ft_contact:"Contacto",l1:"Aviso legal",l2:"Política de privacidad",l3:"Política de cookies",l4:"Términos y suscripciones",ft_nocookies:"Sin cookies de seguimiento",
+ft_sec:"Secciones",reports:"Informes diarios",ft_legal:"Legal",ft_contact:"Contacto",l1:"Aviso legal",l2:"Política de privacidad",l3:"Política de cookies",l4:"Términos y suscripciones",ft_nocookies:"Sin cookies de seguimiento",
 bot_n:"Asistente de Predecir Negocios",bot_s:"Respuestas al instante con nuestros datos",send:"Enviar",
 nodata:"Sin datos",loading:"Cargando datos…",country:"País",index:"Índice",risk:"Riesgo",sector:"Sector",rank:"#",fav:"Favorito",search:"Buscar país…",updated:"Actualizado",source:"Fuente",year:"Año",value:"Valor",score:"Nota",
 low:"Bajo",mid:"Medio",high:"Alto",remote:"Gestión en remoto",yes:"Sí",partial:"Parcial",formation:"Alta",annual:"Mantenimiento anual",capital:"Capital mínimo",tax:"Fiscalidad",official:"Fuente oficial",open:"Abrir",
@@ -59,7 +59,7 @@ pl_k:"Plans",pl_t:"Choose how you want to receive opportunities",pl_p:"Start fre
 free:"FREE",pm:"/ month",f1:"Global ranking of countries and sectors",f2:"Full corporate setup guide",f3:"Daily news",f4:"Viability calculator",f5:"My space with favourites",f_b:"Create my free space",
 p_1:"Everything in Free",p_2:"Daily Telegram alerts (private channel)",p_3:"Daily email briefing in English or Spanish",p_4:"Engine's top 3 opportunities every morning",p_5:"Alerts on key tax and banking changes",p_6:"Priority access to new features",p_b:"I want Premium",p_note:"Cancel anytime.",
 sp_k:"Your account",ft_about:"Global business intelligence with official data. For guidance only: not legal, tax or financial advice.",
-ft_sec:"Sections",ft_legal:"Legal",ft_contact:"Contact",l1:"Legal notice",l2:"Privacy policy",l3:"Cookie policy",l4:"Terms & subscriptions",ft_nocookies:"No tracking cookies",
+ft_sec:"Sections",reports:"Daily reports",ft_legal:"Legal",ft_contact:"Contact",l1:"Legal notice",l2:"Privacy policy",l3:"Cookie policy",l4:"Terms & subscriptions",ft_nocookies:"No tracking cookies",
 bot_n:"Predecir Negocios assistant",bot_s:"Instant answers from our data",send:"Send",
 nodata:"No data",loading:"Loading data…",country:"Country",index:"Index",risk:"Risk",sector:"Sector",rank:"#",fav:"Favourite",search:"Search country…",updated:"Updated",source:"Source",year:"Year",value:"Value",score:"Score",
 low:"Low",mid:"Medium",high:"High",remote:"Remote management",yes:"Yes",partial:"Partial",formation:"Formation",annual:"Annual upkeep",capital:"Minimum capital",tax:"Tax",official:"Official source",open:"Open",
@@ -218,7 +218,12 @@ function calc(){const c=M.countries.find(x=>x.iso===document.getElementById('kCo
   document.getElementById('kOut').innerHTML=`<div class="grid g3"><div class="card"><div class="small muted">${esc(s[lang])} · ${esc(cname(c))}</div><div class="score" style="font-size:44px;color:var(--accent)">${fmt(v)}</div>${verdict}<p class="small" style="margin-top:8px">${pos?`${pos} / ${best.length}`:''}</p></div>
   <div class="card"><div class="small muted">${t('risk')}</div><div style="margin:10px 0">${riskTag(c.risk)}</div><div class="small muted">${t('index')}: <span class="score">${fmt(c.index)}</span></div></div>
   <div class="card"><div class="small muted">${t('best_in')}</div>${best.slice(0,5).map((x,i)=>`<div class="prow"><span class="n">${i+1}</span><span>${esc(cname(x))}</span><span class="score">${fmt(x.sectors[sk])}</span></div>`).join('')}</div></div>`}
+const PAY='https://buy.stripe.com/7sYbJ2cnqcKU1Ma7mu1gZ2K';
 function wantPremium(){
+  const u=PAY+'?locale='+(lang==='es'?'es':'en')+(profile?.email?'&prefilled_email='+encodeURIComponent(profile.email):'');
+  location.href=u;
+}
+function wantPremiumMail(){
   const em=profile?.email||'';
   const body=lang==='es'?`Hola, quiero activar el plan Premium (5 €/mes) de Predecir Negocios.%0D%0ANombre: ${encodeURIComponent(profile?.name||'')}%0D%0ACorreo: ${encodeURIComponent(em)}%0D%0AIdioma de las alertas: Español`:`Hi, I'd like to activate the Premium plan (5 €/month) of Predecir Negocios.%0D%0AName: ${encodeURIComponent(profile?.name||'')}%0D%0AEmail: ${encodeURIComponent(em)}%0D%0AAlert language: English`;
   location.href=`mailto:${OWNER}?subject=${encodeURIComponent(t('prem_mail'))}&body=${body}`;
@@ -230,8 +235,8 @@ function renderSpace(){
     <div class="card"><h3>${t('favs')}</h3><div style="margin-top:10px">${favList()}</div></div></div>`;return}
   const owner=profile.email.toLowerCase()===OWNER;
   box.innerHTML=`${owner?ownerPanel():''}<div class="space"><div class="card"><div class="avatar">${esc(profile.name[0].toUpperCase())}</div><h3 style="margin-top:12px">${t('hello')}, ${esc(profile.name)}</h3><p>${esc(profile.email)}</p>
-    <p style="margin:10px 0">${t('plan')}: ${owner?'<span class="tag gold">OWNER</span>':`<span class="tag ok">${t('your_plan_free')}</span>`}</p>
-    ${owner?'':`<button class="btn gold" style="width:100%;margin-bottom:8px" onclick="go('planes')">★ ${t('upgrade')}</button>`}
+    <p style="margin:10px 0">${t('plan')}: ${owner?'<span class="tag gold">OWNER</span>':profile.plan==='premium'?'<span class="tag gold">PREMIUM</span>':`<span class="tag ok">${t('your_plan_free')}</span>`}</p>
+    ${owner||profile.plan==='premium'?'':`<button class="btn gold" style="width:100%;margin-bottom:8px" onclick="go('planes')">★ ${t('upgrade')}</button>`}
     <button class="btn" style="width:100%" onclick="logout()">${t('logout')}</button></div>
     <div class="card"><h3>${t('favs')}</h3><div style="margin-top:10px">${favList()}</div></div></div>`;
   if(owner)loadStatus();
@@ -249,7 +254,7 @@ function ownerPanel(){
   return `<div class="owner-banner"><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;align-items:center"><div><span class="tag gold">OWNER</span><h2 style="margin-top:6px">${t('owner_t')}</h2><p class="muted">${t('owner_p')}</p></div>
   <div class="small muted" id="ownUpd"></div></div>
   <div class="stats" style="margin-top:14px"><div class="stat"><div class="v" id="ownEng">—</div><div class="l">${t('engines')}</div></div><div class="stat"><div class="v">${cs.filter(c=>c.index!=null).length}</div><div class="l">${t('s_c')}</div></div><div class="stat"><div class="v">${fmt(pts,0)}</div><div class="l">${t('s_d')}</div></div><div class="stat"><div class="v">${(N?.items||[]).length}</div><div class="l">${t('t_news')}</div></div><div class="stat"><div class="v">${G?.jurisdictions.length||0}</div><div class="l">${t('e1')}</div></div></div>
-  <div class="eng" id="ownList" style="margin-top:14px"></div>
+  <div class="eng" id="ownList" style="margin-top:14px"></div><div id="ownExtra"></div>
   <h3 style="margin-top:18px">${t('quick_links')}</h3><div class="toolbar" style="margin-top:8px">
   <a class="btn" target="_blank" href="https://github.com/ivanjalda/Negocios-An-lisis-y-Predicci-n/actions">GitHub Actions ↗</a>
   <a class="btn" target="_blank" href="https://search.google.com/search-console">Google Search Console ↗</a>
@@ -257,12 +262,24 @@ function ownerPanel(){
   <a class="btn" target="_blank" href="https://www.pinterest.com/business/hub/">Pinterest Business ↗</a>
   <a class="btn" target="_blank" href="https://dashboard.stripe.com/">Stripe ↗</a>
   <a class="btn" target="_blank" href="https://app.brevo.com/">Brevo ↗</a></div></div>`}
+function premiumReturn(){
+  if(!/premium=ok/.test(location.search))return;
+  if(profile){profile.plan='premium';save('pn-profile',JSON.stringify(profile))}
+  history.replaceState(null,'',location.pathname+'#espacio');
+  const d=document.createElement('div');d.className='owner-banner';d.style.cssText='position:fixed;left:50%;top:90px;transform:translateX(-50%);z-index:60;max-width:560px;box-shadow:var(--shadow)';
+  d.innerHTML=`<h3>${lang==='es'?'¡Bienvenido a Premium!':'Welcome to Premium!'}</h3><p class="muted">${lang==='es'?'Pago recibido. En breve recibirás en tu correo el acceso al canal privado de Telegram y el resumen diario.':'Payment received. You will shortly receive access to the private Telegram channel and the daily briefing by email.'}</p>`;
+  document.body.appendChild(d);setTimeout(()=>d.remove(),9000);
+}
 async function loadStatus(){
   try{S=await (await fetch('data/status.json',{cache:'no-store'})).json()}catch(e){S=null}
   const el=document.getElementById('ownList');if(!el)return;
   if(!S){el.innerHTML=`<div class="card">${nd()}</div>`;return}
   document.getElementById('ownEng').textContent=S.engines.length;document.getElementById('ownUpd').textContent=`${t('lastrun')}: ${S.updated}`;
   const cls={ok:'ok',repaired:'blue',stale:'warn',waiting:'warn',warning:'warn',error:'bad'};
+  const [MT,IM]=await Promise.all([getJSON('data/maintenance.json'),getJSON('data/improve.json')]);
+  const ex=document.getElementById('ownExtra');
+  if(ex)ex.innerHTML=`<div class="grid g2" style="margin-top:14px"><div class="card"><h3>${lang==='es'?'Mantenimiento automático':'Automatic maintenance'} ${MT?`<span class="tag ${MT.ok===MT.total?'ok':'warn'}">${MT.ok}/${MT.total}</span>`:''}</h3>${MT?MT.checks.map(c=>`<div class="prow"><span>${c.ok?'✅':'🛠️'}</span><span>${esc(c[lang])}</span><span class="small muted">${esc(c.ok?'':c.detail)}</span></div>`).join('')+(MT.fixes.length?`<p class="small" style="margin-top:8px">${lang==='es'?'Reparado hoy':'Fixed today'}: ${MT.fixes.map(f=>esc(f[lang])).join(' · ')}</p>`:''):nd()}</div>
+  <div class="card"><h3>${lang==='es'?'Mejora diaria':'Daily improvement'} ${IM?`<span class="tag ok">${IM.reports} ${lang==='es'?'informes':'reports'}</span>`:''}</h3>${IM?IM.improvements.map(i=>`<div class="prow"><span>📈</span><span>${esc(i[lang])}</span><span></span></div>`).join('')+`<p style="margin-top:8px"><a href="${esc(IM.latest_report)}" target="_blank">${lang==='es'?'Ver el informe de hoy':'See today\'s report'} ↗</a></p>`:nd()}</div></div>`;
   el.innerHTML=S.engines.map(e=>`<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><h3 style="margin:0">${esc(e[lang])}</h3><span class="tag ${cls[e.state]||'warn'}">${esc(t('st_'+e.state))}</span></div><p>${esc(e['job_'+lang])}</p><div class="small muted">${e.updated?`${t('lastrun')}: ${esc(e.updated)}`:''}${e.items!=null?` · ${t('items')}: ${e.items}`:''}</div></div>`).join('');
 }
 function toggleBot(){const b=document.getElementById('bot');b.classList.toggle('open');if(b.classList.contains('open')&&!document.getElementById('msgs').children.length)resetBot()}
@@ -297,5 +314,6 @@ async function loadData(){[M,G,N]=await Promise.all([getJSON('data/market_intell
 document.getElementById('year').textContent=new Date().getFullYear();
 applyTheme();applyLang();
 go(location.hash.replace('#','')||'inicio',null,false);
+premiumReturn();
 setInterval(renderClocks,15000);
 loadData();
