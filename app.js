@@ -28,7 +28,7 @@ unmet_lead:"Países donde un grupo de productos pesa en sus importaciones mucho 
 gap:"Veces la media",avg:"Media",group:"Grupo de productos",share:"Cuota de importación",best_in:"Mejores países para este sector",
 meth_t:"Cómo calculamos el Índice de Viabilidad",meth_1:"1. Descargamos cada día los últimos datos oficiales del Banco Mundial para cada país (se muestra el año de cada dato).",
 meth_2:"2. Cada indicador se convierte en una nota de 0 a 100 según la posición del país frente al resto (100 = el mejor). En inflación y desempleo, cuanto más bajo, mejor nota.",
-meth_3:"3. La nota de cada sector es la media ponderada de sus indicadores con los pesos de la tabla. Solo se publica si hay datos reales para al menos el 70 % del peso.",
+meth_3:"3. La nota de cada sector es la media ponderada de sus indicadores con los pesos de la tabla. Solo se publica si hay datos reales para al menos el 50 % del peso.",
 meth_4:"4. El Índice del país es la media de sus sectores. El Riesgo combina inflación, desempleo y crecimiento débil.",weights:"Pesos por sector",indicator:"Indicador",
 login_t:"Crea tu espacio",login_p:"Guarda tus países, sectores y jurisdicciones favoritos y elige el idioma de tus alertas.",name:"Nombre",email:"Correo electrónico",create:"Crear mi espacio",logout:"Salir",
 hello:"Hola",plan:"Plan",favs:"Mis favoritos",nofavs:"Aún no tienes favoritos. Pulsa la estrella ☆ en cualquier país o jurisdicción.",
@@ -68,7 +68,7 @@ unmet_lead:"Countries where a product group weighs much more than average in the
 gap:"Times the average",avg:"Average",group:"Product group",share:"Import share",best_in:"Best countries for this sector",
 meth_t:"How we compute the Viability Index",meth_1:"1. Every day we download the latest official World Bank data for each country (the year of each data point is shown).",
 meth_2:"2. Each indicator becomes a 0–100 score based on the country's position versus the rest (100 = best). For inflation and unemployment, lower is better.",
-meth_3:"3. Each sector score is the weighted average of its indicators using the weights below. It is only published if real data covers at least 70% of the weight.",
+meth_3:"3. Each sector score is the weighted average of its indicators using the weights below. It is only published if real data covers at least 50% of the weight.",
 meth_4:"4. The country Index is the average of its sectors. Risk combines inflation, unemployment and weak growth.",weights:"Sector weights",indicator:"Indicator",
 login_t:"Create your space",login_p:"Save your favourite countries, sectors and jurisdictions and choose the language of your alerts.",name:"Name",email:"Email",create:"Create my space",logout:"Sign out",
 hello:"Hello",plan:"Plan",favs:"My favourites",nofavs:"No favourites yet. Tap the star ☆ on any country or jurisdiction.",
@@ -146,7 +146,7 @@ function renderHome(){
   document.getElementById('footStatus').textContent=`${t('updated')}: ${M?.updated||t('nodata')}`;
 }
 function renderMarket(){
-  if(!M){['m-indice','m-sectores','m-paises','m-productos','m-demanda'].forEach(id=>document.getElementById(id).innerHTML=`<div class="empty"><p class="muted">${t('loading')}</p></div>`);renderMethod();return}
+  if(!M){document.getElementById('podium').innerHTML=`<p class="muted">${lang==='es'?'El motor está calculando el ranking de hoy.':'The engine is computing today\'s ranking.'}</p>`;['m-indice','m-sectores','m-paises','m-productos','m-demanda'].forEach(id=>document.getElementById(id).innerHTML=`<div class="empty"><p class="muted">${t('loading')}</p></div>`);renderMethod();return}
   const secs=M.sectors;
   const rows=M.countries.filter(c=>c.index!=null).sort((a,b)=>a.rank-b.rank);
   document.getElementById('m-indice').innerHTML=`<div class="toolbar"><input id="fSearch" placeholder="${t('search')}" oninput="filterRank()"><span class="small muted">${t('source')}: ${esc(M.source)} · ${t('updated')}: ${esc(M.updated)}</span></div>
