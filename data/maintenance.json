@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29 14:17 UTC",
- "ok": 6,
+ "updated": "2026-11-29 16:32 UTC",
+ "ok": 5,
  "total": 6,
  "checks": [
   {
@@ -36,16 +36,18 @@
    "es": "Datos publicados recientes (menos de 36 h)",
    "en": "Published data is recent (under 36 h)",
    "ok": true,
-   "detail": "2026-11-29 02:14 UTC"
+   "detail": "2026-11-29 14:16 UTC"
   },
   {
    "id": "links",
-   "es": "Enlaces oficiales revisados (25)",
-   "en": "Official links checked (25)",
-   "ok": true,
-   "detail": ""
+   "es": "Enlaces oficiales revisados (63)",
+   "en": "Official links checked (63)",
+   "ok": false,
+   "detail": "https://ettevotjaportaal.rik.ee/ (0)"
   }
  ],
  "fixes": [],
- "broken_links": []
+ "broken_links": [
+  "https://ettevotjaportaal.rik.ee/ (0)"
+ ]
 }
