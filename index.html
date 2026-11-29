@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Predecir Negocios · Inteligencia de negocio global con datos oficiales</title>
+<meta name="description" content="Índice de Viabilidad propio por país y sector, productos más demandados, guía para crear tu empresa en el extranjero (LLC, S.L., LTD) y noticias fiscales. Datos oficiales actualizados cada día.">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/logo-48.png">
+<link rel="apple-touch-icon" href="assets/logo-180.png">
+<link rel="alternate" type="application/rss+xml" title="Predecir Negocios" href="feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Predecir Negocios">
+<meta property="og:title" content="Predecir Negocios · Dónde y cómo emprender con datos reales">
+<meta property="og:description" content="Índice de Viabilidad por país y sector, guía de empresas en el extranjero y noticias clave. Datos oficiales cada día.">
+<meta property="og:image" content="https://ivanjalda.github.io/Negocios-An-lisis-y-Predicci-n/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","name":"Predecir Negocios","legalName":"Community16 LLC","url":"https://ivanjalda.github.io/Negocios-An-lisis-y-Predicci-n/","logo":"https://ivanjalda.github.io/Negocios-An-lisis-y-Predicci-n/assets/logo-512.png","email":"community16jalda@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Albuquerque","addressRegion":"NM","addressCountry":"US"}},
+{"@type":"WebSite","name":"Predecir Negocios","url":"https://ivanjalda.github.io/Negocios-An-lisis-y-Predicci-n/","inLanguage":["es","en"]}]}
+</script>
+<style>
+:root{
+  --bg:#0b0f14;--panel:#111821;--panel2:#16202c;--line:#223041;
+  --text:#e6edf3;--muted:#8b9bb0;--accent:#2fd4a7;--accent2:#4da3ff;--warn:#f5b84d;--bad:#ff6b6b;--gold:#e8c26a;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+[data-theme="light"]{
+  --bg:#f4f6f9;--panel:#ffffff;--panel2:#eef2f7;--line:#d8e0ea;
+  --text:#13202e;--muted:#5b6b7f;--accent:#0f9d77;--accent2:#1f6fd1;--warn:#b7791f;--bad:#c53030;--gold:#a07a1f;
+  --shadow:0 10px 30px rgba(20,40,70,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;min-height:100vh;display:flex;flex-direction:column;transition:background .25s,color .25s}
+a{color:var(--accent2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:100%;padding:0 clamp(16px,3vw,48px)}
+button{font-family:inherit}
+.clocks{background:var(--panel2);border-bottom:1px solid var(--line);font-family:var(--mono);font-size:12px}
+.clocks .wrap{display:flex;gap:24px;overflow-x:auto;padding-top:7px;padding-bottom:7px;scrollbar-width:none;justify-content:space-between}
+.clocks .wrap::-webkit-scrollbar{display:none}
+.clock{white-space:nowrap;color:var(--muted)}
+.clock b{color:var(--text);font-weight:600;margin-left:6px}
+.dot{display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:6px;vertical-align:middle;background:var(--muted)}
+.dot.on{background:var(--accent)}
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:11px;cursor:pointer;min-width:0}
+.brand img{width:38px;height:38px;border-radius:10px;flex:none}
+.brand strong{display:block;font-size:17px;letter-spacing:.2px;white-space:nowrap}
+.brand span{display:block;font-size:10.5px;color:var(--muted);font-family:var(--mono);letter-spacing:1.4px;text-transform:uppercase;white-space:nowrap}
+.tools{display:flex;gap:8px;flex:none;align-items:center}
+.btn{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:9px;padding:8px 12px;font-size:13px;cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#04120d;font-weight:650}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#1a1205;font-weight:650}
+.btn.mono{font-family:var(--mono)}
+nav.main{border-bottom:1px solid var(--line);background:var(--bg)}
+nav.main .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav.main .wrap::-webkit-scrollbar{display:none}
+.tab{background:none;border:none;color:var(--muted);padding:13px 15px;font-size:14px;cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent}
+.tab:hover{color:var(--text)}
+.tab.active{color:var(--text);border-bottom-color:var(--accent)}
+.tab.premium{color:var(--gold)}
+main{flex:1;padding:26px 0 60px}
+.section{display:none;animation:fade .3s ease}
+.section.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.kicker{font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+h1{font-size:clamp(30px,4.6vw,56px);line-height:1.1;letter-spacing:-.6px}
+h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:6px}
+h3{font-size:17px;margin-bottom:6px}
+.lead{color:var(--muted);font-size:clamp(15px,1.6vw,19px);max-width:860px;margin-top:14px}
+.sec-head{margin-bottom:16px}
+.sec-head p{color:var(--muted);max-width:900px}
+.muted{color:var(--muted)}
+.small{font-size:12.5px}
+.hero{position:relative;padding:clamp(28px,4vw,56px);border:1px solid var(--line);border-radius:20px;overflow:hidden;background:
+  radial-gradient(800px 360px at 90% 0%,color-mix(in srgb,var(--accent2) 18%,transparent),transparent 70%),
+  radial-gradient(700px 320px at 0% 100%,color-mix(in srgb,var(--accent) 16%,transparent),transparent 70%),var(--panel);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.25fr 1fr;gap:34px;align-items:center}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.3;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+.hero>*{position:relative;z-index:1}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.cta .btn{padding:12px 18px;font-size:14.5px}
+.podium{background:color-mix(in srgb,var(--panel2) 85%,transparent);border:1px solid var(--line);border-radius:16px;padding:18px}
+.podium h3{display:flex;justify-content:space-between;align-items:center}
+.prow{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.prow:last-child{border-bottom:none}
+.prow .n{font-family:var(--mono);color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:18px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.stat .v{font-family:var(--mono);font-size:22px;font-weight:700}
+.stat .l{font-size:12px;color:var(--muted)}
+.grid{display:grid;gap:14px}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;transition:border-color .2s,transform .2s;min-width:0}
+.card.link{cursor:pointer}
+.card.link:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card p{color:var(--muted);font-size:14px}
+.card .num{font-family:var(--mono);font-size:12px;color:var(--accent);margin-bottom:10px}
+.block{margin-top:34px}
+.block>h2{margin-bottom:14px}
+.subtabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}
+.chip{background:var(--panel);border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:7px 14px;font-size:13px;cursor:pointer}
+.chip:hover{color:var(--text)}
+.chip.active{background:color-mix(in srgb,var(--accent) 14%,var(--panel));color:var(--text);border-color:var(--accent)}
+.sub{display:none}
+.sub.active{display:block;animation:fade .25s ease}
+.empty{border:1px dashed var(--line);border-radius:14px;padding:34px 20px;text-align:center;background:var(--panel)}
+.tag{display:inline-block;font-family:var(--mono);font-size:11.5px;border:1px solid currentColor;border-radius:6px;padding:1px 7px}
+.tag.ok{color:var(--accent)}.tag.warn{color:var(--warn)}.tag.bad{color:var(--bad)}.tag.gold{color:var(--gold)}.tag.blue{color:var(--accent2)}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.6px;background:var(--panel2);position:sticky;top:0}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:var(--panel2)}
+.bar{height:8px;border-radius:5px;background:var(--panel2);overflow:hidden;min-width:90px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.score{font-family:var(--mono);font-weight:700}
+.star{background:none;border:none;cursor:pointer;font-size:17px;color:var(--muted);line-height:1}
+.star.on{color:var(--gold)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
+input,select{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:9px;padding:9px 12px;font-size:14px;font-family:inherit}
+input:focus,select:focus{outline:none;border-color:var(--accent)}
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.nitem{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.nitem a{color:var(--text);font-weight:600;line-height:1.35}
+.nitem .meta{font-size:12px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,520px));gap:18px;justify-content:center}
+.plan{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.plan.pro{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),var(--shadow)}
+.price{font-size:42px;font-weight:800}
+.price small{font-size:15px;color:var(--muted);font-weight:500}
+.plan ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+.plan li::before{content:"✓";color:var(--accent);font-weight:700;margin-right:9px}
+.plan.pro li::before{color:var(--gold)}
+.space{display:grid;grid-template-columns:320px 1fr;gap:18px;align-items:start}
+.avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:26px;font-weight:800;color:#04120d;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.form{display:flex;flex-direction:column;gap:10px}
+.eng{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.eng .card{display:flex;flex-direction:column;gap:6px}
+.owner-banner{border:1px solid var(--gold);background:color-mix(in srgb,var(--gold) 10%,var(--panel));border-radius:16px;padding:18px 20px;margin-bottom:16px}
+.subscribe{margin-top:34px;border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;
+  background:linear-gradient(120deg,color-mix(in srgb,var(--accent) 12%,var(--panel)),color-mix(in srgb,var(--accent2) 12%,var(--panel)))}
+#botBtn{position:fixed;right:18px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;border:none;cursor:pointer;
+  background:linear-gradient(135deg,var(--accent),var(--accent2));color:#04120d;font-size:26px;box-shadow:var(--shadow)}
+#bot{position:fixed;right:18px;bottom:88px;z-index:50;width:min(380px,calc(100vw - 32px));height:min(520px,calc(100vh - 120px));
+  background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);display:none;flex-direction:column;overflow:hidden}
+#bot.open{display:flex}
+#bot .bh{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:center}
+#bot .bh img{width:30px;height:30px;border-radius:8px}
+#msgs{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
+.m{max-width:88%;padding:10px 13px;border-radius:14px;font-size:14px;line-height:1.45}
+.m.b{background:var(--panel2);align-self:flex-start;border-top-left-radius:4px}
+.m.u{background:var(--accent);color:#04120d;align-self:flex-end;border-top-right-radius:4px}
+.quick{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 10px}
+.quick button{font-size:12px;padding:5px 10px;border-radius:999px;border:1px solid var(--line);background:var(--panel2);color:var(--text);cursor:pointer}
+#bot form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+#bot form input{flex:1}
+footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 26px;font-size:13.5px;color:var(--muted)}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:24px}
+.foot h4{color:var(--text);font-size:14px;margin-bottom:10px}
+.foot ul{list-style:none;display:flex;flex-direction:column;gap:7px}
+.foot a{color:var(--muted)}
+.foot a:hover{color:var(--text)}
+.copy{margin-top:24px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12.5px}
+@media (max-width:1100px){
+  .hero{grid-template-columns:1fr}
+  .g4,.stats{grid-template-columns:repeat(2,1fr)}
+  .news,.eng{grid-template-columns:repeat(2,1fr)}
+  .foot{grid-template-columns:1fr 1fr}
+  .space{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .g4,.g3,.g2,.news,.eng,.stats{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .plans{grid-template-columns:1fr}
+  .brand span{display:none}
+  .head{height:58px}
+  .foot{grid-template-columns:1fr}
+  #acctBtn .t{display:none}
+}
+</style>
+</head>
+<body>
+<div class="clocks"><div class="wrap" id="clocks"></div></div>
+<header>
+  <div class="wrap head">
+    <div class="brand" onclick="go('inicio')">
+      <img src="assets/logo.svg" alt="Predecir Negocios">
+      <div><strong>Predecir Negocios</strong><span data-i="tagline">Inteligencia de negocio global</span></div>
+    </div>
+    <div class="tools">
+      <button class="btn" id="acctBtn" onclick="go('espacio')">👤 <span class="t" data-i="myspace">Mi espacio</span></button>
+      <button class="btn mono" id="langBtn" onclick="toggleLang()">EN</button>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()" aria-label="Modo noche">☀</button>
+    </div>
+  </div>
+</header>
+<nav class="main">
+  <div class="wrap">
+    <button class="tab" data-go="inicio" data-i="t_home">Inicio</button>
+    <button class="tab" data-go="mercado" data-i="t_market">Análisis de mercado</button>
+    <button class="tab" data-go="estructura" data-i="t_setup">Estructuración</button>
+    <button class="tab" data-go="noticias" data-i="t_news">Noticias</button>
+    <button class="tab" data-go="calculadora" data-i="t_calc">Calculadora</button>
+    <button class="tab premium" data-go="planes" data-i="t_plans">★ Premium</button>
+    <button class="tab" data-go="espacio" data-i="myspace">Mi espacio</button>
+  </div>
+</nav>
+<main><div class="wrap">
+<section class="section" id="inicio">
+  <div class="hero">
+    <div>
+      <div class="kicker" data-i="h_kick">Inteligencia de negocio · Datos oficiales</div>
+      <h1 data-i="h_title">Decide dónde y cómo emprender con datos reales</h1>
+      <p class="lead" data-i="h_lead">Nuestro motor analiza cada día datos oficiales de más de 50 países y calcula un Índice de Viabilidad propio por país y sector.</p>
+      <div class="cta">
+        <button class="btn primary" onclick="go('mercado')" data-i="h_cta1">Ver el ranking de oportunidades</button>
+        <button class="btn" onclick="go('estructura')" data-i="h_cta2">Crear empresa en el extranjero</button>
+        <button class="btn gold" onclick="go('planes')" data-i="h_cta3">★ Alertas Premium</button>
+      </div>
+    </div>
+    <div class="podium">
+      <h3><span data-i="h_top">Top oportunidades de hoy</span><span class="tag ok">LIVE</span></h3>
+      <div id="podium"></div>
+      <p class="small muted" style="margin-top:10px" id="podiumSrc"></p>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="v" id="stC">—</div><div class="l" data-i="s_c">Países analizados</div></div>
+    <div class="stat"><div class="v" id="stS">—</div><div class="l" data-i="s_s">Sectores</div></div>
+    <div class="stat"><div class="v" id="stD">—</div><div class="l" data-i="s_d">Datos oficiales</div></div>
+    <div class="stat"><div class="v" id="stN">—</div><div class="l" data-i="s_n">Noticias hoy</div></div>
+    <div class="stat"><div class="v" id="stU">—</div><div class="l" data-i="s_u">Última actualización</div></div>
+  </div>
+  <div class="block">
+    <h2 data-i="b_what">Todo lo que necesitas, ordenado</h2>
+    <div class="grid g4">
+      <div class="card link" onclick="go('mercado')"><div class="num">01</div><h3 data-i="c1t">Motor de viabilidad</h3><p data-i="c1p"></p></div>
+      <div class="card link" onclick="go('mercado','m-productos')"><div class="num">02</div><h3 data-i="c2t">Productos más demandados</h3><p data-i="c2p"></p></div>
+      <div class="card link" onclick="go('estructura')"><div class="num">03</div><h3 data-i="c3t">Estructuración</h3><p data-i="c3p"></p></div>
+      <div class="card link" onclick="go('noticias')"><div class="num">04</div><h3 data-i="c4t">Noticias</h3><p data-i="c4p"></p></div>
+    </div>
+  </div>
+  <div class="block">
+    <h2 data-i="b_news">Últimas noticias</h2>
+    <div class="news" id="homeNews"></div>
+  </div>
+  <div class="block">
+    <h2 data-i="b_how">Cómo trabajamos</h2>
+    <div class="grid g3">
+      <div class="card"><h3 data-i="w1t">Fuentes oficiales</h3><p data-i="w1p"></p></div>
+      <div class="card"><h3 data-i="w2t">Actualización automática</h3><p data-i="w2p"></p></div>
+      <div class="card"><h3 data-i="w3t">Transparencia total</h3><p data-i="w3p"></p></div>
+    </div>
+  </div>
+  <div class="subscribe">
+    <div><h2 data-i="sub_t">Recibe las 3 mejores oportunidades cada mañana</h2><p class="muted" data-i="sub_p"></p></div>
+    <button class="btn gold" style="padding:13px 20px" onclick="go('planes')" data-i="sub_b">Ver planes</button>
+  </div>
+</section>
+<section class="section" id="mercado">
+  <div class="sec-head"><div class="kicker" data-i="p1">Pilar 01</div><h2 data-i="t_market">Análisis de mercado</h2>
+  <p data-i="m_lead"></p></div>
+  <div class="subtabs">
+    <button class="chip" data-sub="m-indice" data-i="m1">Ranking global</button>
+    <button class="chip" data-sub="m-sectores" data-i="m3">Por sector</button>
+    <button class="chip" data-sub="m-paises" data-i="m2">Ficha de país</button>
+    <button class="chip" data-sub="m-productos" data-i="m4">Productos más demandados</button>
+    <button class="chip" data-sub="m-demanda" data-i="m5">Demanda insatisfecha</button>
+    <button class="chip" data-sub="m-metodo" data-i="m6">Metodología</button>
+  </div>
+  <div class="sub" id="m-indice"></div>
+  <div class="sub" id="m-sectores"></div>
+  <div class="sub" id="m-paises"></div>
+  <div class="sub" id="m-productos"></div>
+  <div class="sub" id="m-demanda"></div>
+  <div class="sub" id="m-metodo"></div>
+</section>
+<section class="section" id="estructura">
+  <div class="sec-head"><div class="kicker" data-i="p2">Pilar 02</div><h2 data-i="e_title">Guía de estructuración internacional</h2>
+  <p data-i="e_lead"></p></div>
+  <div class="subtabs">
+    <button class="chip" data-sub="e-jur" data-i="e1">Jurisdicciones</button>
+    <button class="chip" data-sub="e-bancos" data-i="e2">Bancos y pagos</button>
+    <button class="chip" data-sub="e-dir" data-i="e3">Direcciones y agentes</button>
+    <button class="chip" data-sub="e-tel" data-i="e4">Telefonía virtual</button>
+    <button class="chip" data-sub="e-rec" data-i="e5">Recursos oficiales</button>
+  </div>
+  <div class="sub" id="e-jur"></div>
+  <div class="sub" id="e-bancos"></div>
+  <div class="sub" id="e-dir"></div>
+  <div class="sub" id="e-tel"></div>
+  <div class="sub" id="e-rec"></div>
+</section>
+<section class="section" id="noticias">
+  <div class="sec-head"><div class="kicker" data-i="p3">Pilar 03</div><h2 data-i="n_title">Noticias e inteligencia empresarial</h2>
+  <p data-i="n_lead"></p></div>
+  <div class="subtabs">
+    <button class="chip" data-sub="n-all" data-i="n0">Todas</button>
+    <button class="chip" data-sub="n-fiscal" data-i="n1">Fiscalidad</button>
+    <button class="chip" data-sub="n-soc" data-i="n2">Normativa societaria</button>
+    <button class="chip" data-sub="n-banca" data-i="n5">Banca y pagos</button>
+    <button class="chip" data-sub="n-tend" data-i="n3">Tendencias</button>
+    <button class="chip" data-sub="n-opor" data-i="n4">Oportunidades</button>
+  </div>
+  <div class="sub" id="n-all"></div><div class="sub" id="n-fiscal"></div><div class="sub" id="n-soc"></div>
+  <div class="sub" id="n-banca"></div><div class="sub" id="n-tend"></div><div class="sub" id="n-opor"></div>
+</section>
+<section class="section" id="calculadora">
+  <div class="sec-head"><div class="kicker" data-i="p4">Pilar 04</div><h2 data-i="k_title">Calculadora de viabilidad</h2>
+  <p data-i="k_lead"></p></div>
+  <div class="toolbar"><select id="kCountry"></select><select id="kSector"></select></div>
+  <div id="kOut"></div>
+</section>
+<section class="section" id="planes">
+  <div class="sec-head" style="text-align:center"><div class="kicker" data-i="pl_k">Planes</div><h2 data-i="pl_t">Elige cómo quieres recibir las oportunidades</h2>
+  <p style="margin:0 auto" data-i="pl_p"></p></div>
+  <div class="plans">
+    <div class="plan">
+      <span class="tag ok" data-i="free">GRATIS</span>
+      <div class="price">0 € <small data-i="pm">/ mes</small></div>
+      <ul><li data-i="f1"></li><li data-i="f2"></li><li data-i="f3"></li><li data-i="f4"></li><li data-i="f5"></li></ul>
+      <button class="btn" onclick="go('espacio')" data-i="f_b">Crear mi espacio gratis</button>
+    </div>
+    <div class="plan pro">
+      <span class="tag gold">PREMIUM</span>
+      <div class="price">5 € <small data-i="pm">/ mes</small></div>
+      <ul><li data-i="p_1"></li><li data-i="p_2"></li><li data-i="p_3"></li><li data-i="p_4"></li><li data-i="p_5"></li><li data-i="p_6"></li></ul>
+      <button class="btn gold" onclick="wantPremium()" data-i="p_b">Quiero Premium</button>
+      <p class="small muted" data-i="p_note"></p>
+    </div>
+  </div>
+</section>
+<section class="section" id="espacio">
+  <div class="sec-head"><div class="kicker" data-i="sp_k">Tu cuenta</div><h2 data-i="myspace">Mi espacio</h2></div>
+  <div id="spaceBox"></div>
+</section>
+</div></main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="brand" onclick="go('inicio')" style="margin-bottom:10px"><img src="assets/logo.svg" alt=""><div><strong style="color:var(--text)">Predecir Negocios</strong></div></div>
+        <p data-i="ft_about"></p>
+        <p class="small" id="footStatus" style="margin-top:8px;font-family:var(--mono)"></p>
+      </div>
+      <div><h4 data-i="ft_sec">Secciones</h4><ul>
+        <li><a href="#mercado" onclick="go('mercado');return false" data-i="t_market">Análisis de mercado</a></li>
+        <li><a href="#estructura" onclick="go('estructura');return false" data-i="t_setup">Estructuración</a></li>
+        <li><a href="#noticias" onclick="go('noticias');return false" data-i="t_news">Noticias</a></li>
+        <li><a href="#planes" onclick="go('planes');return false">Premium</a></li></ul></div>
+      <div><h4 data-i="ft_legal">Legal</h4><ul>
+        <li><a href="legal.html#aviso" data-i="l1">Aviso legal</a></li>
+        <li><a href="legal.html#privacidad" data-i="l2">Política de privacidad</a></li>
+        <li><a href="legal.html#cookies" data-i="l3">Política de cookies</a></li>
+        <li><a href="legal.html#terminos" data-i="l4">Términos y suscripciones</a></li></ul></div>
+      <div><h4 data-i="ft_contact">Contacto</h4><ul>
+        <li><a href="mailto:community16jalda@gmail.com">community16jalda@gmail.com</a></li>
+        <li>Albuquerque, New Mexico, USA</li>
+        <li><a href="feed.xml">RSS</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© <span id="year"></span> Community16 LLC · Predecir Negocios</span><span data-i="ft_nocookies">Sin cookies de seguimiento</span></div>
+  </div>
+</footer>
+<button id="botBtn" onclick="toggleBot()" aria-label="Asistente">💬</button>
+<div id="bot">
+  <div class="bh"><img src="assets/logo.svg" alt=""><div><strong data-i="bot_n">Asistente de Predecir Negocios</strong><div class="small muted" data-i="bot_s"></div></div>
+  <button class="btn" style="margin-left:auto;padding:4px 10px" onclick="toggleBot()">✕</button></div>
+  <div id="msgs"></div>
+  <div class="quick" id="quick"></div>
+  <form onsubmit="ask(event)"><input id="q" autocomplete="off"><button class="btn primary" data-i="send">Enviar</button></form>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
