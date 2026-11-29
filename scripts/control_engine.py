@@ -45,6 +45,10 @@ ENGINES = [
      "es": "Correo diario Premium", "en": "Premium daily email",
      "job_es": "Envía a cada suscriptor de pago el resumen diario con gráficos y acceso a Telegram",
      "job_en": "Sends every paying subscriber the daily briefing with charts and Telegram access"},
+    {"id": "growth", "file": "growth.json", "max_age_h": 30,
+     "es": "Crecimiento diario", "en": "Daily growth",
+     "job_es": "Añade países nuevos y publica guías nuevas cada día para crecer en Google",
+     "job_en": "Adds new countries and publishes new guides every day to grow on Google"},
 ]
 
 
@@ -105,7 +109,8 @@ def main():
     # ---- Distribucion: sitemap, robots y feed diario ----
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     reports = [f"informes/{os.path.basename(x)}" for x in sorted(glob.glob(os.path.join(ROOT, "informes", "20*.html")))[-400:]]
-    for p in ["", "legal.html", "informes/"] + reports:
+    reports += [f"guias/{os.path.basename(x)}" for x in sorted(glob.glob(os.path.join(ROOT, "guias", "*-*.html")))]
+    for p in ["", "legal.html", "informes/", "guias/"] + reports:
         sm.append(f"<url><loc>{SITE}/{p}</loc><lastmod>{NOW:%Y-%m-%d}</lastmod></url>")
     sm.append("</urlset>")
     write("sitemap.xml", "\n".join(sm))
