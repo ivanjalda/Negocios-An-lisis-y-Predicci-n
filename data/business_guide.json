@@ -33,7 +33,7 @@
    "steps": [
     {"es": "Solicita la e-Residency", "en": "Apply for e-Residency", "d_es": "Identidad digital estonia para firmar y gestionar la empresa en línea.", "d_en": "Estonian digital ID to sign and run the company online.", "url": "https://www.e-resident.gov.ee/", "form": "Solicitud en línea"},
     {"es": "Contrata dirección legal y persona de contacto", "en": "Get a legal address and contact person", "d_es": "Obligatorio cuando los administradores viven fuera de Estonia.", "d_en": "Mandatory when directors live outside Estonia.", "url": "https://www.e-resident.gov.ee/", "form": "—"},
-    {"es": "Registra la OÜ en el portal del Registro Mercantil", "en": "Register the OÜ in the Company Registration Portal", "d_es": "Se completa en línea con la tarjeta de e-Residency.", "d_en": "Completed online with the e-Residency card.", "url": "https://ettevotjaportaal.rik.ee/", "form": "Portal RIK"}
+    {"es": "Registra la OÜ en el portal del Registro Mercantil", "en": "Register the OÜ in the Company Registration Portal", "d_es": "Se completa en línea con la tarjeta de e-Residency.", "d_en": "Completed online with the e-Residency card.", "url": "https://www.rik.ee/en", "form": "Portal RIK"}
    ]}
  ],
  "amazon_bestsellers": [
