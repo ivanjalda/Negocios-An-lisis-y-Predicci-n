@@ -1,0 +1,70 @@
+{
+ "updated": "2026-11-29 01:50 UTC",
+ "engines": [
+  {
+   "id": "market",
+   "es": "Analista de mercado",
+   "en": "Market analyst",
+   "job_es": "Calcula el Índice de Viabilidad con datos del Banco Mundial",
+   "job_en": "Computes the Viability Index with World Bank data",
+   "file": "market_intelligence.json",
+   "updated": "2026-11-29 01:49 UTC",
+   "items": 54,
+   "errors": 0,
+   "state": "ok"
+  },
+  {
+   "id": "news",
+   "es": "Redacción de noticias",
+   "en": "Newsroom",
+   "job_es": "Recoge titulares de varias fuentes cada día",
+   "job_en": "Collects headlines from several sources every day",
+   "file": "news.json",
+   "updated": "2026-11-29 01:50 UTC",
+   "items": 104,
+   "errors": 3,
+   "state": "ok"
+  },
+  {
+   "id": "guide",
+   "es": "Guía de estructuración",
+   "en": "Corporate setup guide",
+   "job_es": "Jurisdicciones, bancos, direcciones y telefonía con enlaces oficiales",
+   "job_en": "Jurisdictions, banks, addresses and phones with official links",
+   "file": "corporate_guide.json",
+   "updated": "2026-11-29 00:00 UTC",
+   "items": 6,
+   "errors": 0,
+   "state": "ok"
+  },
+  {
+   "id": "distribution",
+   "es": "Distribución y escaparate",
+   "en": "Distribution & showcase",
+   "job_es": "Sitemap para Google y Bing y feed diario para Pinterest",
+   "job_en": "Sitemap for Google and Bing and daily feed for Pinterest",
+   "state": "ok",
+   "updated": "2026-11-29 01:50 UTC",
+   "items": 8
+  },
+  {
+   "id": "telegram",
+   "es": "Ventas y avisos por Telegram",
+   "en": "Sales & Telegram alerts",
+   "job_es": "Envía las 3 mejores oportunidades y noticias clave cada día",
+   "job_en": "Sends the top 3 opportunities and key news every day",
+   "state": "waiting",
+   "updated": "2026-11-29 01:50 UTC"
+  },
+  {
+   "id": "quality",
+   "es": "Control de calidad",
+   "en": "Quality control",
+   "job_es": "Revisa toda la web a diario y repara sola los datos dañados",
+   "job_en": "Checks the whole site daily and self-repairs damaged data",
+   "state": "ok",
+   "updated": "2026-11-29 01:50 UTC",
+   "items": 5
+  }
+ ]
+}

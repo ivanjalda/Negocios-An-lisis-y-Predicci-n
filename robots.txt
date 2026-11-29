@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ivanjalda.github.io/Negocios-An-lisis-y-Predicci-n/sitemap.xml
