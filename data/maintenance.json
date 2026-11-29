@@ -1,0 +1,54 @@
+{
+ "updated": "2026-11-29 02:11 UTC",
+ "ok": 5,
+ "total": 6,
+ "checks": [
+  {
+   "id": "code",
+   "es": "Código de la web sin errores",
+   "en": "Website code without errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "files",
+   "es": "Archivos de la portada completos (5)",
+   "en": "Homepage files complete (5)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "data",
+   "es": "Datos válidos",
+   "en": "Valid data",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "live",
+   "es": "Web publicada y respondiendo",
+   "en": "Website live and responding",
+   "ok": true,
+   "detail": "HTTP 200"
+  },
+  {
+   "id": "fresh",
+   "es": "Datos publicados recientes (menos de 36 h)",
+   "en": "Published data is recent (under 36 h)",
+   "ok": true,
+   "detail": "2026-11-29 01:49 UTC"
+  },
+  {
+   "id": "links",
+   "es": "Enlaces oficiales revisados (25)",
+   "en": "Official links checked (25)",
+   "ok": false,
+   "detail": "https://paeelectronico.es/es-es/CanalPAE/Paginas/QueEsCIRCE.aspx (404); https://www.gov.uk/government/publications/registered-office-address-for-companies (404)"
+  }
+ ],
+ "fixes": [],
+ "broken_links": [
+  "https://paeelectronico.es/es-es/CanalPAE/Paginas/QueEsCIRCE.aspx (404)",
+  "https://www.gov.uk/government/publications/registered-office-address-for-companies (404)"
+ ]
+}
