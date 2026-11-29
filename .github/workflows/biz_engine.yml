@@ -52,6 +52,10 @@ jobs:
         continue-on-error: true
         run: python scripts/improve_engine.py
 
+      - name: Crecimiento diario (mas paises y guias nuevas)
+        continue-on-error: true
+        run: python scripts/growth_engine.py
+
       - name: Correo diario Premium (suscriptores de Stripe)
         continue-on-error: true
         env:
@@ -78,7 +82,7 @@ jobs:
         run: |
           git config user.name "predecir-negocios-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data informes sitemap.xml robots.txt feed.xml app.js index.html assets
+          git add -A data informes guias sitemap.xml robots.txt feed.xml app.js index.html assets
           git diff --cached --quiet || git commit -m "Actualizacion automatica $(date -u '+%Y-%m-%d %H:%M')"
           git pull --rebase origin main || true
           git push
