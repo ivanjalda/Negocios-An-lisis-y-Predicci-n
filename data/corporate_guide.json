@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 00:00 UTC",
+ "updated": "2026-11-29 02:30 UTC",
  "note_es": "Datos tomados de los organismos oficiales enlazados. Las tasas pueden cambiar: confirma siempre en la fuente oficial antes de pagar.",
  "note_en": "Data taken from the linked official bodies. Fees may change: always confirm with the official source before paying.",
  "jurisdictions": [
@@ -34,7 +34,7 @@
    "tax_en":"General corporate income tax of 25% (reduced rates for new companies).",
    "pros_es":["Acceso directo al mercado de la UE","Constitución telemática con CIRCE","Extranjeros necesitan NIE"],
    "pros_en":["Direct access to the EU market","Online formation via CIRCE","Foreigners need an NIE"],
-   "source":"https://paeelectronico.es/es-es/CanalPAE/Paginas/QueEsCIRCE.aspx"},
+   "source":"https://paeelectronico.es/"},
   {"id":"uk-ltd","flag":"🇬🇧","es":"Reino Unido · Private Limited (LTD)","en":"United Kingdom · Private Limited (LTD)","type":"LTD",
    "remote":"yes","formation_fee":"50 £","annual_fee_es":"Declaración anual de confirmación (34 £)","annual_fee_en":"Annual confirmation statement (34 £)",
    "min_capital_es":"Sin capital mínimo","min_capital_en":"No minimum capital",
@@ -63,7 +63,7 @@
  "addresses": [
   {"es":"Agente registrado (EE. UU.)","en":"Registered agent (USA)","desc_es":"Cada estado exige un agente con dirección física en el estado para recibir notificaciones legales.","desc_en":"Each state requires an agent with a physical in-state address to receive legal notices.","url":"https://www.sos.nm.gov/business-services/"},
   {"es":"Buzón comercial (EE. UU.)","en":"Commercial mailbox (USA)","desc_es":"Para recibir correo en un buzón comercial hay que firmar el Formulario PS 1583 de USPS.","desc_en":"Receiving mail at a commercial mailbox requires signing USPS Form PS 1583.","url":"https://www.usps.com/manage/forward.htm"},
-  {"es":"Domicilio social (Reino Unido)","en":"Registered office (UK)","desc_es":"La LTD necesita una dirección en el Reino Unido que Companies House acepte como domicilio social.","desc_en":"An LTD needs a UK address that Companies House accepts as registered office.","url":"https://www.gov.uk/government/publications/registered-office-address-for-companies"},
+  {"es":"Domicilio social (Reino Unido)","en":"Registered office (UK)","desc_es":"La LTD necesita una dirección en el Reino Unido que Companies House acepte como domicilio social.","desc_en":"An LTD needs a UK address that Companies House accepts as registered office.","url":"https://www.gov.uk/limited-company-formation/company-address"},
   {"es":"Dirección legal (Estonia)","en":"Legal address (Estonia)","desc_es":"Las OÜ gestionadas desde el extranjero necesitan dirección legal y persona de contacto autorizada.","desc_en":"OÜs managed from abroad need a legal address and an authorised contact person.","url":"https://www.e-resident.gov.ee/"}
  ],
  "phones": [
