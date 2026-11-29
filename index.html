@@ -212,7 +212,10 @@ footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 
   <div class="wrap">
     <button class="tab" data-go="inicio" data-i="t_home">Inicio</button>
     <button class="tab" data-go="mercado" data-i="t_market">Análisis de mercado</button>
-    <button class="tab" data-go="estructura" data-i="t_setup">Estructuración</button>
+    <button class="tab" data-go="plan" data-i="t_plan">Plan de negocio</button>
+    <button class="tab" data-go="estructura" data-i="t_setup">Crear empresa</button>
+    <button class="tab" data-go="productos" data-i="t_prod">Productos y Amazon</button>
+    <button class="tab" data-go="servicios" data-i="t_serv">Servicios</button>
     <button class="tab" data-go="noticias" data-i="t_news">Noticias</button>
     <button class="tab" data-go="calculadora" data-i="t_calc">Calculadora</button>
     <button class="tab premium" data-go="planes" data-i="t_plans">★ Premium</button>
@@ -254,6 +257,7 @@ footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 
       <div class="card link" onclick="go('noticias')"><div class="num">04</div><h3 data-i="c4t">Noticias</h3><p data-i="c4p"></p></div>
     </div>
   </div>
+  <div class="block" id="featured"></div>
   <div class="block">
     <h2 data-i="b_news">Últimas noticias</h2>
     <div class="news" id="homeNews"></div>
@@ -276,6 +280,7 @@ footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 
   <p data-i="m_lead"></p></div>
   <div class="subtabs">
     <button class="chip" data-sub="m-indice" data-i="m1">Ranking global</button>
+    <button class="chip" data-sub="m-zonas" data-i="m_zonas">Zonas más rentables</button>
     <button class="chip" data-sub="m-sectores" data-i="m3">Por sector</button>
     <button class="chip" data-sub="m-paises" data-i="m2">Ficha de país</button>
     <button class="chip" data-sub="m-productos" data-i="m4">Productos más demandados</button>
@@ -283,6 +288,7 @@ footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 
     <button class="chip" data-sub="m-metodo" data-i="m6">Metodología</button>
   </div>
   <div class="sub" id="m-indice"></div>
+  <div class="sub" id="m-zonas"></div>
   <div class="sub" id="m-sectores"></div>
   <div class="sub" id="m-paises"></div>
   <div class="sub" id="m-productos"></div>
@@ -293,17 +299,43 @@ footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 
   <div class="sec-head"><div class="kicker" data-i="p2">Pilar 02</div><h2 data-i="e_title">Guía de estructuración internacional</h2>
   <p data-i="e_lead"></p></div>
   <div class="subtabs">
+    <button class="chip" data-sub="e-pasos" data-i="e_pasos">Paso a paso</button>
     <button class="chip" data-sub="e-jur" data-i="e1">Jurisdicciones</button>
     <button class="chip" data-sub="e-bancos" data-i="e2">Bancos y pagos</button>
     <button class="chip" data-sub="e-dir" data-i="e3">Direcciones y agentes</button>
     <button class="chip" data-sub="e-tel" data-i="e4">Telefonía virtual</button>
     <button class="chip" data-sub="e-rec" data-i="e5">Recursos oficiales</button>
   </div>
+  <div class="sub" id="e-pasos"></div>
   <div class="sub" id="e-jur"></div>
   <div class="sub" id="e-bancos"></div>
   <div class="sub" id="e-dir"></div>
   <div class="sub" id="e-tel"></div>
   <div class="sub" id="e-rec"></div>
+</section>
+<section class="section" id="plan">
+  <div class="sec-head"><div class="kicker" data-i="t_plan">Plan de negocio</div><h2 data-i="pl_title">Crea tu plan de negocio</h2><p data-i="pl_lead"></p></div>
+  <div id="planForm"></div>
+</section>
+<section class="section" id="productos">
+  <div class="sec-head"><div class="kicker" data-i="t_prod">Productos y Amazon</div><h2 data-i="t_prod">Productos y Amazon</h2></div>
+  <div class="subtabs">
+    <button class="chip" data-sub="pr-dem" data-i="pr_dem">Más demandados por país</button>
+    <button class="chip" data-sub="pr-amz" data-i="pr_amz">Más vendidos en Amazon</button>
+    <button class="chip" data-sub="pr-how" data-i="pr_how">Cómo publicar en Amazon</button>
+    <button class="chip" data-sub="pr-src" data-i="pr_src">Dónde conseguir productos</button>
+    <button class="chip" data-sub="pr-mk" data-i="pr_mk">Otros marketplaces</button>
+  </div>
+  <div class="sub" id="pr-dem"></div><div class="sub" id="pr-amz"></div><div class="sub" id="pr-how"></div><div class="sub" id="pr-src"></div><div class="sub" id="pr-mk"></div>
+</section>
+<section class="section" id="servicios">
+  <div class="sec-head"><div class="kicker" data-i="t_serv">Servicios</div><h2 data-i="t_serv">Servicios</h2></div>
+  <div class="subtabs">
+    <button class="chip" data-sub="sv-dem" data-i="sv_dem">Servicios más demandados</button>
+    <button class="chip" data-sub="sv-how" data-i="sv_how">Cómo venderlos</button>
+    <button class="chip" data-sub="sv-pl" data-i="sv_pl">Dónde ofrecerlos</button>
+  </div>
+  <div class="sub" id="sv-dem"></div><div class="sub" id="sv-how"></div><div class="sub" id="sv-pl"></div>
 </section>
 <section class="section" id="noticias">
   <div class="sec-head"><div class="kicker" data-i="p3">Pilar 03</div><h2 data-i="n_title">Noticias e inteligencia empresarial</h2>
@@ -315,7 +347,9 @@ footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 
     <button class="chip" data-sub="n-banca" data-i="n5">Banca y pagos</button>
     <button class="chip" data-sub="n-tend" data-i="n3">Tendencias</button>
     <button class="chip" data-sub="n-opor" data-i="n4">Oportunidades</button>
+    <button class="chip" data-sub="n-amazon" data-i="pr_amz">Amazon</button>
   </div>
+  <div class="sub" id="n-amazon"></div>
   <div class="sub" id="n-all"></div><div class="sub" id="n-fiscal"></div><div class="sub" id="n-soc"></div>
   <div class="sub" id="n-banca"></div><div class="sub" id="n-tend"></div><div class="sub" id="n-opor"></div>
 </section>
@@ -349,6 +383,7 @@ footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 
   <div id="spaceBox"></div>
 </section>
 </div></main>
+<section id="partners-band"><div class="wrap"><h3 style="margin-bottom:12px" data-i="partners_t">Nuestras webs y tiendas</h3><div id="partnersBand"></div></div></section>
 <footer>
   <div class="wrap">
     <div class="foot">
@@ -385,5 +420,6 @@ footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 
   <form onsubmit="ask(event)"><input id="q" autocomplete="off"><button class="btn primary" data-i="send">Enviar</button></form>
 </div>
 <script src="app.js"></script>
+<script src="app2.js"></script>
 </body>
 </html>
