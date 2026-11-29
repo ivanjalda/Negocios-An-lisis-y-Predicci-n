@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29 02:11 UTC",
- "ok": 5,
+ "updated": "2026-11-29 02:14 UTC",
+ "ok": 6,
  "total": 6,
  "checks": [
   {
@@ -36,19 +36,16 @@
    "es": "Datos publicados recientes (menos de 36 h)",
    "en": "Published data is recent (under 36 h)",
    "ok": true,
-   "detail": "2026-11-29 01:49 UTC"
+   "detail": "2026-11-29 02:10 UTC"
   },
   {
    "id": "links",
    "es": "Enlaces oficiales revisados (25)",
    "en": "Official links checked (25)",
-   "ok": false,
-   "detail": "https://paeelectronico.es/es-es/CanalPAE/Paginas/QueEsCIRCE.aspx (404); https://www.gov.uk/government/publications/registered-office-address-for-companies (404)"
+   "ok": true,
+   "detail": ""
   }
  ],
  "fixes": [],
- "broken_links": [
-  "https://paeelectronico.es/es-es/CanalPAE/Paginas/QueEsCIRCE.aspx (404)",
-  "https://www.gov.uk/government/publications/registered-office-address-for-companies (404)"
- ]
+ "broken_links": []
 }
