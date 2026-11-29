@@ -132,6 +132,23 @@ def main():
         with open(os.path.join(ROOT, "data", "corporate_guide.json"), encoding="utf-8") as f:
             g = json.load(f)
         urls = [j["source"] for j in g.get("jurisdictions", [])] + [x["url"] for k in ("banks", "addresses", "phones", "resources") for x in g.get(k, [])]
+        try:
+            with open(os.path.join(ROOT, "data", "business_guide.json"), encoding="utf-8") as f:
+                bg = json.load(f)
+
+            def walk(o):
+                if isinstance(o, dict):
+                    for k, v in o.items():
+                        if k in ("url", "sell") and isinstance(v, str) and v.startswith("http"):
+                            urls.append(v)
+                        else:
+                            walk(v)
+                elif isinstance(o, list):
+                    for v in o:
+                        walk(v)
+            walk(bg)
+        except Exception:
+            pass
         for u in sorted(set(urls)):
             code, _ = http(u, timeout=15)
             # 401/403/405/429 = la web existe pero bloquea robots: se considera correcta
