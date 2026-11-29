@@ -81,15 +81,21 @@ PRODUCT_GROUPS = {
     "imp_ict": ("Tecnología y electrónica", "Technology and electronics"),
 }
 
-API = "https://api.worldbank.org/v2/country/{c}/indicator/{i}?format=json&per_page=200&date=2015:2026"
+API = "https://api.worldbank.org/v2/country/{c}/indicator/{i}?format=json&per_page=1000&date=2016:2026"
+IMF = "https://www.imf.org/external/datamapper/api/v1/{i}"
+# Fuente alternativa oficial (FMI) si el Banco Mundial no responde: clave -> (codigo FMI, multiplicador)
+IMF_FALLBACK = {"gdp_pc": ("NGDPDPC", 1), "gdp": ("NGDPD", 1e9), "growth": ("NGDP_RPCH", 1),
+                "inflation": ("PCPIPCH", 1), "unemployment": ("LUR", 1), "population": ("LP", 1e6)}
+START = time.time()
+BUDGET = 14 * 60  # tiempo maximo para el Banco Mundial (segundos)
 
 
-def fetch(url, tries=4):
+def fetch(url, tries=3):
     last = None
     for n in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "PredecirNegocios/1.0"})
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=25) as r:
                 return json.loads(r.read().decode("utf-8"))
         except Exception as e:  # reintento automatico
             last = e
@@ -99,6 +105,8 @@ def fetch(url, tries=4):
 
 def latest_values(code):
     """Devuelve {pais: (valor, año)} con el dato mas reciente disponible."""
+    if time.time() - START > BUDGET:
+        raise RuntimeError("tiempo agotado")
     url = API.format(c=";".join(COUNTRIES), i=code)
     data = fetch(url)
     out = {}
@@ -120,6 +128,21 @@ def latest_values(code):
     return out
 
 
+def imf_values(code, mult):
+    """Ultimo dato real (año ya cerrado) del FMI DataMapper."""
+    this_year = datetime.now(timezone.utc).year
+    data = fetch(IMF.format(i=code))
+    series = (data.get("values") or {}).get(code) or {}
+    out = {}
+    for iso in COUNTRIES:
+        ys = series.get(iso) or {}
+        years = sorted(int(y) for y, v in ys.items() if v is not None and int(y) < this_year)
+        if years:
+            y = years[-1]
+            out[iso] = (float(ys[str(y)]) * mult, y)
+    return out
+
+
 def scale(values, higher_better):
     """Nota 0-100 por posicion (percentil) entre los paises con dato."""
     items = sorted(values.items(), key=lambda kv: kv[1])
@@ -132,18 +155,25 @@ def scale(values, higher_better):
 
 
 def main():
-    raw, years, errors = {}, {}, []
+    raw, years, errors, src = {}, {}, [], {}
     for code, (key, _, _, _) in INDICATORS.items():
+        vals = {}
         try:
             vals = latest_values(code)
-            raw[key] = {k: v for k, (v, _) in vals.items()}
-            years[key] = {k: y for k, (_, y) in vals.items()}
+            src[key] = "wb"
         except Exception as e:
-            errors.append(str(e))
-            raw[key], years[key] = {}, {}
+            errors.append(f"WB {code}: {str(e)[:120]}")
+        if len(vals) < 10 and key in IMF_FALLBACK:
+            try:
+                vals = imf_values(*IMF_FALLBACK[key])
+                src[key] = "imf"
+            except Exception as e:
+                errors.append(f"IMF {key}: {str(e)[:120]}")
+        raw[key] = {k: v for k, (v, _) in vals.items()}
+        years[key] = {k: y for k, (_, y) in vals.items()}
 
     have = sum(len(v) for v in raw.values())
-    if have < 100:  # proteccion: no sobrescribir con datos pobres
+    if have < 60:  # proteccion: no sobrescribir con datos pobres
         print("Datos insuficientes, se conserva el archivo anterior.", errors, file=sys.stderr)
         sys.exit(1)
 
@@ -155,7 +185,8 @@ def main():
         for code, (key, les, len_, hb) in INDICATORS.items():
             v = raw[key].get(iso)
             indic[key] = {"value": v, "year": years[key].get(iso), "score": scores.get(key, {}).get(iso),
-                          "es": les, "en": len_, "source": f"https://data.worldbank.org/indicator/{code}?locations={iso}"}
+                          "es": les, "en": len_, "source": (f"https://www.imf.org/external/datamapper/{IMF_FALLBACK[key][0]}@WEO/{iso}"
+                                     if src.get(key) == "imf" else f"https://data.worldbank.org/indicator/{code}?locations={iso}")}
         sectors = {}
         for sk, s in SECTORS.items():
             tot, wsum = 0.0, 0.0
@@ -164,8 +195,8 @@ def main():
                 if sc is not None:
                     tot += sc * w
                     wsum += w
-            # solo se publica si hay al menos el 70 % del peso con datos reales
-            sectors[sk] = round(tot / wsum, 1) if wsum >= 0.7 else None
+            # solo se publica si hay al menos el 50 % del peso con datos reales
+            sectors[sk] = round(tot / wsum, 1) if wsum >= 0.5 else None
         valid = [v for v in sectors.values() if v is not None]
         overall = round(sum(valid) / len(valid), 1) if len(valid) >= 3 else None
         # riesgo: inflacion y desempleo altos, crecimiento bajo
@@ -209,7 +240,7 @@ def main():
 
     out = {
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-        "source": "World Bank Open Data (api.worldbank.org)",
+        "source": " + ".join(sorted({"World Bank Open Data" if v == "wb" else "IMF DataMapper" for v in src.values()})) or "—",
         "sectors": [{"key": k, "es": s["es"], "en": s["en"], "weights": s["w"]} for k, s in SECTORS.items()],
         "indicators": [{"code": c, "key": k, "es": a, "en": b, "higher_is_better": h} for c, (k, a, b, h) in INDICATORS.items()],
         "countries": countries,
