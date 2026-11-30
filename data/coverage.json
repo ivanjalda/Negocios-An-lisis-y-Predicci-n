@@ -20,6 +20,27 @@
    "en": "Hungary",
    "region": "Europa",
    "since": "2026-11-29"
+  },
+  {
+   "iso": "SVK",
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "region": "Europa",
+   "since": "2026-11-30"
+  },
+  {
+   "iso": "SVN",
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "region": "Europa",
+   "since": "2026-11-30"
+  },
+  {
+   "iso": "LTU",
+   "es": "Lituania",
+   "en": "Lithuania",
+   "region": "Europa",
+   "since": "2026-11-30"
   }
  ]
 }

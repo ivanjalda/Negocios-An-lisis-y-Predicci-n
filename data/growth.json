@@ -23,17 +23,33 @@
   "usa-b2b": "2026-11-29",
   "sgp-retail": "2026-11-29",
   "usa-ecommerce": "2026-11-29",
-  "dnk-digital": "2026-11-29"
+  "dnk-digital": "2026-11-29",
+  "nld-ecommerce": "2026-11-30",
+  "sau-ecommerce": "2026-11-30",
+  "sgp-digital": "2026-11-30",
+  "deu-retail": "2026-11-30",
+  "dnk-automation": "2026-11-30",
+  "isr-automation": "2026-11-30",
+  "sau-b2b": "2026-11-30",
+  "kor-automation": "2026-11-30",
+  "che-b2b": "2026-11-30",
+  "gbr-retail": "2026-11-30",
+  "are-digital": "2026-11-30",
+  "mys-digital": "2026-11-30"
  },
- "total_guides": 24,
- "updated": "2026-11-29 23:12 UTC",
+ "total_guides": 36,
+ "updated": "2026-11-30 16:58 UTC",
  "improvements": [
+  {
+   "es": "Cobertura ampliada: Eslovaquia, Eslovenia, Lituania",
+   "en": "Coverage expanded: Slovakia, Slovenia, Lithuania"
+  },
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"
   }
  ],
- "countries_covered": 57,
- "queue_left": 45,
+ "countries_covered": 60,
+ "queue_left": 42,
  "latest_report": "guias/"
 }
