@@ -41,6 +41,27 @@
    "en": "Lithuania",
    "region": "Europa",
    "since": "2026-11-30"
+  },
+  {
+   "iso": "LVA",
+   "es": "Letonia",
+   "en": "Latvia",
+   "region": "Europa",
+   "since": "2026-12-01"
+  },
+  {
+   "iso": "LUX",
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "region": "Europa",
+   "since": "2026-12-01"
+  },
+  {
+   "iso": "MLT",
+   "es": "Malta",
+   "en": "Malta",
+   "region": "Europa",
+   "since": "2026-12-01"
   }
  ]
 }
