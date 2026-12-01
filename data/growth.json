@@ -47,15 +47,23 @@
   "gbr-ecommerce": "2026-12-01",
   "can-b2b": "2026-12-01",
   "esp-b2b": "2026-12-01",
-  "fin-digital": "2026-12-01"
+  "fin-digital": "2026-12-01",
+  "lux-ecommerce": "2026-12-01",
+  "mlt-automation": "2026-12-01",
+  "lux-automation": "2026-12-01",
+  "mlt-ecommerce": "2026-12-01",
+  "swe-b2b": "2026-12-01",
+  "dnk-b2b": "2026-12-01",
+  "bel-digital": "2026-12-01",
+  "sau-digital": "2026-12-01",
+  "isr-retail": "2026-12-01",
+  "aus-b2b": "2026-12-01",
+  "deu-b2b": "2026-12-01",
+  "kor-ecommerce": "2026-12-01"
  },
- "total_guides": 48,
- "updated": "2026-12-01 07:47 UTC",
+ "total_guides": 60,
+ "updated": "2026-12-01 23:56 UTC",
  "improvements": [
-  {
-   "es": "Cobertura ampliada: Letonia, Luxemburgo, Malta",
-   "en": "Coverage expanded: Latvia, Luxembourg, Malta"
-  },
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"
