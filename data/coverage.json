@@ -62,6 +62,27 @@
    "en": "Malta",
    "region": "Europa",
    "since": "2026-12-01"
+  },
+  {
+   "iso": "CYP",
+   "es": "Chipre",
+   "en": "Cyprus",
+   "region": "Europa",
+   "since": "2026-12-02"
+  },
+  {
+   "iso": "ISL",
+   "es": "Islandia",
+   "en": "Iceland",
+   "region": "Europa",
+   "since": "2026-12-02"
+  },
+  {
+   "iso": "SRB",
+   "es": "Serbia",
+   "en": "Serbia",
+   "region": "Europa",
+   "since": "2026-12-02"
   }
  ]
 }
