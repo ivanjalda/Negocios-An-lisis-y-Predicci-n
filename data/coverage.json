@@ -83,6 +83,27 @@
    "en": "Serbia",
    "region": "Europa",
    "since": "2026-12-02"
+  },
+  {
+   "iso": "UKR",
+   "es": "Ucrania",
+   "en": "Ukraine",
+   "region": "Europa",
+   "since": "2026-12-03"
+  },
+  {
+   "iso": "GEO",
+   "es": "Georgia",
+   "en": "Georgia",
+   "region": "Europa",
+   "since": "2026-12-03"
+  },
+  {
+   "iso": "ALB",
+   "es": "Albania",
+   "en": "Albania",
+   "region": "Europa",
+   "since": "2026-12-03"
   }
  ]
 }

@@ -71,21 +71,33 @@
   "nor-digital": "2026-12-02",
   "kor-digital": "2026-12-02",
   "fra-b2b": "2026-12-02",
-  "esp-ecommerce": "2026-12-02"
+  "esp-ecommerce": "2026-12-02",
+  "isl-ecommerce": "2026-12-03",
+  "cyp-digital": "2026-12-03",
+  "dnk-retail": "2026-12-03",
+  "lux-retail": "2026-12-03",
+  "che-automation": "2026-12-03",
+  "usa-automation": "2026-12-03",
+  "kor-b2b": "2026-12-03",
+  "hkg-b2b": "2026-12-03",
+  "nld-digital": "2026-12-03",
+  "hkg-digital": "2026-12-03",
+  "isl-digital": "2026-12-03",
+  "svn-automation": "2026-12-03"
  },
- "total_guides": 72,
- "updated": "2026-12-02 14:29 UTC",
+ "total_guides": 84,
+ "updated": "2026-12-03 05:05 UTC",
  "improvements": [
   {
-   "es": "Cobertura ampliada: Chipre, Islandia, Serbia",
-   "en": "Coverage expanded: Cyprus, Iceland, Serbia"
+   "es": "Cobertura ampliada: Ucrania, Georgia, Albania",
+   "en": "Coverage expanded: Ukraine, Georgia, Albania"
   },
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"
   }
  ],
- "countries_covered": 66,
- "queue_left": 36,
+ "countries_covered": 69,
+ "queue_left": 33,
  "latest_report": "guias/"
 }
