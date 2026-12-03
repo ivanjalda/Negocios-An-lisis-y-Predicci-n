@@ -83,15 +83,23 @@
   "nld-digital": "2026-12-03",
   "hkg-digital": "2026-12-03",
   "isl-digital": "2026-12-03",
-  "svn-automation": "2026-12-03"
+  "svn-automation": "2026-12-03",
+  "fin-ecommerce": "2026-12-03",
+  "deu-ecommerce": "2026-12-03",
+  "mys-b2b": "2026-12-03",
+  "chn-automation": "2026-12-03",
+  "nzl-ecommerce": "2026-12-03",
+  "fra-retail": "2026-12-03",
+  "mlt-retail": "2026-12-03",
+  "are-automation": "2026-12-03",
+  "lux-digital": "2026-12-03",
+  "esp-digital": "2026-12-03",
+  "aus-retail": "2026-12-03",
+  "ita-b2b": "2026-12-03"
  },
- "total_guides": 84,
- "updated": "2026-12-03 05:05 UTC",
+ "total_guides": 96,
+ "updated": "2026-12-03 18:55 UTC",
  "improvements": [
-  {
-   "es": "Cobertura ampliada: Ucrania, Georgia, Albania",
-   "en": "Coverage expanded: Ukraine, Georgia, Albania"
-  },
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"
