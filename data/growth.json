@@ -107,15 +107,23 @@
   "isr-b2b": "2026-12-04",
   "sau-automation": "2026-12-04",
   "bel-automation": "2026-12-04",
-  "isl-automation": "2026-12-04"
+  "isl-automation": "2026-12-04",
+  "jpn-automation": "2026-12-04",
+  "cyp-ecommerce": "2026-12-04",
+  "nor-b2b": "2026-12-04",
+  "jpn-b2b": "2026-12-04",
+  "isr-ecommerce": "2026-12-04",
+  "aut-automation": "2026-12-04",
+  "gbr-automation": "2026-12-04",
+  "swe-automation": "2026-12-04",
+  "nga-retail": "2026-12-04",
+  "idn-b2b": "2026-12-04",
+  "nor-automation": "2026-12-04",
+  "aut-ecommerce": "2026-12-04"
  },
- "total_guides": 108,
- "updated": "2026-12-04 05:59 UTC",
+ "total_guides": 120,
+ "updated": "2026-12-04 23:58 UTC",
  "improvements": [
-  {
-   "es": "Cobertura ampliada: Ecuador, Bolivia, Paraguay",
-   "en": "Coverage expanded: Ecuador, Bolivia, Paraguay"
-  },
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"
