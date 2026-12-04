@@ -104,6 +104,27 @@
    "en": "Albania",
    "region": "Europa",
    "since": "2026-12-03"
+  },
+  {
+   "iso": "ECU",
+   "es": "Ecuador",
+   "en": "Ecuador",
+   "region": "Latinoamérica",
+   "since": "2026-12-04"
+  },
+  {
+   "iso": "BOL",
+   "es": "Bolivia",
+   "en": "Bolivia",
+   "region": "Latinoamérica",
+   "since": "2026-12-04"
+  },
+  {
+   "iso": "PRY",
+   "es": "Paraguay",
+   "en": "Paraguay",
+   "region": "Latinoamérica",
+   "since": "2026-12-04"
   }
  ]
 }

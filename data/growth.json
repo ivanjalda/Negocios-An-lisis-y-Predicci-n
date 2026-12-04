@@ -95,17 +95,33 @@
   "lux-digital": "2026-12-03",
   "esp-digital": "2026-12-03",
   "aus-retail": "2026-12-03",
-  "ita-b2b": "2026-12-03"
+  "ita-b2b": "2026-12-03",
+  "ind-b2b": "2026-12-04",
+  "isr-digital": "2026-12-04",
+  "ita-retail": "2026-12-04",
+  "usa-digital": "2026-12-04",
+  "bel-b2b": "2026-12-04",
+  "mys-ecommerce": "2026-12-04",
+  "mys-automation": "2026-12-04",
+  "pol-automation": "2026-12-04",
+  "isr-b2b": "2026-12-04",
+  "sau-automation": "2026-12-04",
+  "bel-automation": "2026-12-04",
+  "isl-automation": "2026-12-04"
  },
- "total_guides": 96,
- "updated": "2026-12-03 18:55 UTC",
+ "total_guides": 108,
+ "updated": "2026-12-04 05:59 UTC",
  "improvements": [
+  {
+   "es": "Cobertura ampliada: Ecuador, Bolivia, Paraguay",
+   "en": "Coverage expanded: Ecuador, Bolivia, Paraguay"
+  },
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"
   }
  ],
- "countries_covered": 69,
- "queue_left": 33,
+ "countries_covered": 72,
+ "queue_left": 30,
  "latest_report": "guias/"
 }
