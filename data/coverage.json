@@ -125,6 +125,27 @@
    "en": "Paraguay",
    "region": "Latinoamérica",
    "since": "2026-12-04"
+  },
+  {
+   "iso": "GTM",
+   "es": "Guatemala",
+   "en": "Guatemala",
+   "region": "Latinoamérica",
+   "since": "2026-12-05"
+  },
+  {
+   "iso": "HND",
+   "es": "Honduras",
+   "en": "Honduras",
+   "region": "Latinoamérica",
+   "since": "2026-12-05"
+  },
+  {
+   "iso": "SLV",
+   "es": "El Salvador",
+   "en": "El Salvador",
+   "region": "Latinoamérica",
+   "since": "2026-12-05"
   }
  ]
 }
