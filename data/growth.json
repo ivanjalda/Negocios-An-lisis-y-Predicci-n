@@ -131,15 +131,23 @@
   "sau-retail": "2026-12-05",
   "lva-digital": "2026-12-05",
   "svk-automation": "2026-12-05",
-  "gbr-digital": "2026-12-05"
+  "gbr-digital": "2026-12-05",
+  "fra-ecommerce": "2026-12-05",
+  "mex-retail": "2026-12-05",
+  "tur-retail": "2026-12-05",
+  "mlt-digital": "2026-12-05",
+  "tha-b2b": "2026-12-05",
+  "hun-automation": "2026-12-05",
+  "esp-retail": "2026-12-05",
+  "aut-digital": "2026-12-05",
+  "tha-retail": "2026-12-05",
+  "cze-digital": "2026-12-05",
+  "mys-retail": "2026-12-05",
+  "aus-automation": "2026-12-05"
  },
- "total_guides": 132,
- "updated": "2026-12-05 14:24 UTC",
+ "total_guides": 144,
+ "updated": "2026-12-05 23:20 UTC",
  "improvements": [
-  {
-   "es": "Cobertura ampliada: Guatemala, Honduras, El Salvador",
-   "en": "Coverage expanded: Guatemala, Honduras, El Salvador"
-  },
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"
