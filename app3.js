@@ -1,6 +1,7 @@
 /* NichoPro · app3.js — Guías clave, atención al cliente y Telegram personal.
    Todo con fuentes oficiales; si falta un dato se muestra «Sin datos». */
 const SUPPORT='info@nichopro.com';
+(function(){const q=new URLSearchParams(location.search).get('lang');if(q==='es'||q==='en'){lang=q;save('pn-lang',lang)}})();
 /* Telegram personal: se rellena cuando exista el bot propio de NichoPro y su servidor gratuito de Cloudflare. */
 const TG_BOT='';            // p. ej. 'NichoProBot'
 const TG_API='';            // p. ej. 'https://nichopro-telegram.<cuenta>.workers.dev'
@@ -12,6 +13,7 @@ offer_free:"Gratis: ranking, plan de negocio, guías y noticias",offer_paid:"Pre
 p_2:"Informe diario personal en tu Telegram privado",
 tg_t:"Tu Telegram personal",tg_p:"Recibe cada mañana tu informe en privado: oportunidades del día, noticias clave y, con Premium, el informe completo.",tg_b:"Conectar mi Telegram",tg_soon:"Muy pronto: estamos activando el bot de NichoPro. Mientras tanto recibirás tu informe por correo.",
 bot_dk:"Puedo ayudarte con: mejores países por sector, una ficha de país, dónde abrir tu empresa, residente o extranjero, Amazon y AliExpress, productos de lujo, bancos y el plan Premium. Si no lo resuelvo, escríbenos a info@nichopro.com y te respondemos.",
+trust:"🔒 Pago seguro con Stripe · Cancela cuando quieras · Se cobra en euros (5 €) y tu tarjeta lo convierte sola",sample:"Ver un ejemplo del informe Premium",usg:"Guías para emprender en EE. UU.",
 bot_q:["¿Dónde abro mi empresa?","Soy extranjero, ¿qué necesito?","¿Qué se vende más en Amazon?","¿Qué incluye Premium?","¿Cómo cancelo?"]});
 Object.assign(T.en,{t_keys:"Key guides",k_kick:"Key guides",k_title:"The answers founders are looking for",
 k_lead:"Where to open your company, how to do it if you don't live there, what sells most on each platform, what is most profitable for an online store and how selling luxury differs from selling regular products. With official links.",
@@ -20,6 +22,7 @@ offer_free:"Free: rankings, business plan, guides and news",offer_paid:"Premium 
 p_2:"Personal daily report in your private Telegram",
 tg_t:"Your personal Telegram",tg_p:"Get your report privately every morning: today's opportunities, key news and, with Premium, the full report.",tg_b:"Connect my Telegram",tg_soon:"Coming soon: we're switching on the NichoPro bot. Meanwhile you'll get your report by email.",
 bot_dk:"I can help with: best countries by sector, a country profile, where to open your company, resident or foreigner, Amazon and AliExpress, luxury products, banks and the Premium plan. If I can't solve it, write to info@nichopro.com and we'll reply.",
+trust:"🔒 Secure payment with Stripe · Cancel anytime · Billed in euros (€5); your card converts it automatically",sample:"See a sample Premium report",usg:"Guides to start a business in the US",
 bot_q:["Where should I open my company?","I'm a foreigner, what do I need?","What sells most on Amazon?","What's in Premium?","How do I cancel?"]});
 
 /* ---------- Contenido con fuentes oficiales ---------- */
@@ -96,6 +99,13 @@ function renderKeys(){
 /* Oferta clara en la portada */
 function renderOffer(){const el=document.getElementById('offerBar');if(!el)return;
   el.innerHTML=`<span>✅ ${esc(t('offer_free'))}</span><span>★ ${esc(t('offer_paid'))}</span><a class="btn gold" href="${PAY}" onclick="wantPremium();return false">${esc(t('offer_btn'))}</a>`}
+/* Confianza junto al botón de pago y guías de EE. UU. */
+const USG=[["us-llc-non-resident","llc-estados-unidos-extranjero","US LLC as a non-resident","LLC en EE. UU. siendo extranjero"],["best-state-to-form-llc","mejor-estado-para-abrir-llc","Best state to form an LLC","Mejor estado para abrir una LLC"],["florida-llc-miami","abrir-llc-florida-miami","Florida LLC (Miami)","LLC en Florida (Miami)"],["what-to-sell-online","que-vender-online","What to sell online","Qué vender online"],["best-countries-to-start-a-business","mejores-paises-para-emprender","Best countries to start a business","Mejores países para emprender"],["luxury-vs-regular-products","productos-lujo-vs-normales","Luxury vs. regular products","Lujo vs. productos normales"],["sell-on-amazon-us-from-abroad","vender-en-amazon-usa-desde-fuera","Sell on Amazon US from abroad","Vender en Amazon EE. UU. desde fuera"]];
+function usGuides(){const es=lang==='es';return `<div class="card" style="margin-top:16px"><h3>🇺🇸 ${t('usg')}</h3><div class="toolbar" style="margin-top:10px">${USG.map(g=>`<a class="btn" href="${es?'es/'+g[1]:'en/'+g[0]}.html">${esc(es?g[3]:g[2])}</a>`).join('')}</div></div>`}
+function renderTrust(){const pro=document.querySelector('#planes .plan.pro');if(pro){let el=document.getElementById('trustLine');if(!el){el=document.createElement('div');el.id='trustLine';el.className='small muted';el.style.marginTop='10px';pro.appendChild(el)}
+  el.innerHTML=`<p>${esc(t('trust'))}</p><p style="margin-top:6px"><a href="data/email_preview.html" target="_blank" rel="noopener">${esc(t('sample'))} ↗</a></p>`}
+  ['k-pais','k-tienda'].forEach(id=>{const b=document.getElementById(id);if(b&&!b.querySelector('.usg')){const d=document.createElement('div');d.className='usg';d.innerHTML=usGuides();b.appendChild(d)}});
+  const h=document.getElementById('usgHome');if(h)h.innerHTML=usGuides()}
 /* Telegram personal en Mi espacio */
 function tgCode(){if(!profile)return '';if(!profile.tg){profile.tg=Array.from(crypto.getRandomValues(new Uint8Array(9)),b=>b.toString(16).padStart(2,'0')).join('');save('pn-profile',JSON.stringify(profile))}return profile.tg}
 async function connectTelegram(){if(!profile)return go('espacio');const code=tgCode();
@@ -123,5 +133,5 @@ answer=function(text){const q=norm(text),es=lang==='es';let r=null;
   if(!r)return _ans(text);
   say(esc(text),'u');setTimeout(()=>say(r),250)};
 SECTIONS.push('claves');
-const _ra3=renderAll;renderAll=function(){_ra3();renderKeys();renderOffer()};
+const _ra3=renderAll;renderAll=function(){_ra3();renderKeys();renderOffer();renderTrust()};
 applyLang();
