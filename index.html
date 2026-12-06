@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Organization","name":"NichoPro","legalName":"Community16 LLC","url":"https://nichopro.com/","logo":"https://nichopro.com/assets/logo-512.png","email":"community16jalda@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Albuquerque","addressRegion":"NM","addressCountry":"US"}},
+{"@type":"Organization","name":"NichoPro","legalName":"Community16 LLC","url":"https://nichopro.com/","logo":"https://nichopro.com/assets/logo-512.png","email":"info@nichopro.com","address":{"@type":"PostalAddress","addressLocality":"Albuquerque","addressRegion":"NM","addressCountry":"US"}},
 {"@type":"WebSite","name":"NichoPro","url":"https://nichopro.com/","inLanguage":["es","en"]}]}
 </script>
 <style>
@@ -60,6 +60,8 @@ header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 8
 .btn.primary{background:var(--accent);border-color:var(--accent);color:#04120d;font-weight:650}
 .btn.gold{background:var(--gold);border-color:var(--gold);color:#1a1205;font-weight:650}
 .btn.mono{font-family:var(--mono)}
+.offer{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:16px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--panel);font-size:14px;color:var(--muted)}
+.offer .btn{margin-left:auto}
 nav.main{border-bottom:1px solid var(--line);background:var(--bg)}
 nav.main .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 nav.main .wrap::-webkit-scrollbar{display:none}
@@ -214,6 +216,7 @@ footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 
     <button class="tab" data-go="mercado" data-i="t_market">Análisis de mercado</button>
     <button class="tab" data-go="plan" data-i="t_plan">Plan de negocio</button>
     <button class="tab" data-go="estructura" data-i="t_setup">Crear empresa</button>
+    <button class="tab" data-go="claves" data-i="t_keys">Guías clave</button>
     <button class="tab" data-go="productos" data-i="t_prod">Productos y Amazon</button>
     <button class="tab" data-go="servicios" data-i="t_serv">Servicios</button>
     <button class="tab" data-go="noticias" data-i="t_news">Noticias</button>
@@ -234,6 +237,7 @@ footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 
         <button class="btn" onclick="go('estructura')" data-i="h_cta2">Crear empresa en el extranjero</button>
         <button class="btn gold" onclick="go('planes')" data-i="h_cta3">★ Alertas Premium</button>
       </div>
+      <div class="offer" id="offerBar"><a class="btn gold" href="https://buy.stripe.com/7sYbJ2cnqcKU1Ma7mu1gZ2K">★ Premium 5 €/mes</a></div>
     </div>
     <div class="podium">
       <h3><span data-i="h_top">Top oportunidades de hoy</span><span class="tag ok">LIVE</span></h3>
@@ -317,6 +321,17 @@ footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 
   <div class="sec-head"><div class="kicker" data-i="t_plan">Plan de negocio</div><h2 data-i="pl_title">Crea tu plan de negocio</h2><p data-i="pl_lead"></p></div>
   <div id="planForm"></div>
 </section>
+<section class="section" id="claves">
+  <div class="sec-head"><div class="kicker" data-i="k_kick">Guías clave</div><h2 data-i="k_title">Las respuestas que buscan los emprendedores</h2><p data-i="k_lead"></p></div>
+  <div class="subtabs">
+    <button class="chip" data-sub="k-pais" data-i="k_pais">Mejor país para tu empresa</button>
+    <button class="chip" data-sub="k-res" data-i="k_res">Residente o extranjero</button>
+    <button class="chip" data-sub="k-mk" data-i="k_mk">Más vendidos por plataforma</button>
+    <button class="chip" data-sub="k-tienda" data-i="k_tienda">Lo más rentable para tienda online</button>
+    <button class="chip" data-sub="k-lujo" data-i="k_lujo">Lujo vs. productos normales</button>
+  </div>
+  <div class="sub" id="k-pais"></div><div class="sub" id="k-res"></div><div class="sub" id="k-mk"></div><div class="sub" id="k-tienda"></div><div class="sub" id="k-lujo"></div>
+</section>
 <section class="section" id="productos">
   <div class="sec-head"><div class="kicker" data-i="t_prod">Productos y Amazon</div><h2 data-i="t_prod">Productos y Amazon</h2></div>
   <div class="subtabs">
@@ -395,7 +410,9 @@ footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 
       <div><h4 data-i="ft_sec">Secciones</h4><ul>
         <li><a href="#mercado" onclick="go('mercado');return false" data-i="t_market">Análisis de mercado</a></li>
         <li><a href="#estructura" onclick="go('estructura');return false" data-i="t_setup">Estructuración</a></li>
+        <li><a href="#claves" onclick="go('claves');return false" data-i="t_keys">Guías clave</a></li>
         <li><a href="#noticias" onclick="go('noticias');return false" data-i="t_news">Noticias</a></li>
+        <li><a href="mailto:info@nichopro.com">info@nichopro.com</a></li>
         <li><a href="#planes" onclick="go('planes');return false">Premium</a></li>
         <li><a href="informes/" data-i="reports">Informes diarios</a></li>
         <li><a href="guias/">Guías por país</a></li></ul></div>
@@ -405,7 +422,7 @@ footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 
         <li><a href="legal.html#cookies" data-i="l3">Política de cookies</a></li>
         <li><a href="legal.html#terminos" data-i="l4">Términos y suscripciones</a></li></ul></div>
       <div><h4 data-i="ft_contact">Contacto</h4><ul>
-        <li><a href="mailto:community16jalda@gmail.com">community16jalda@gmail.com</a></li>
+        <li><a href="mailto:info@nichopro.com">info@nichopro.com</a></li>
         <li>Albuquerque, New Mexico, USA</li>
         <li><a href="feed.xml">RSS</a></li></ul></div>
     </div>
@@ -422,5 +439,6 @@ footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 
 </div>
 <script src="app.js"></script>
 <script src="app2.js"></script>
+<script src="app3.js"></script>
 </body>
 </html>

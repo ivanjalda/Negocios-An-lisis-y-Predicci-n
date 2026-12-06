@@ -4,7 +4,7 @@
   "url": "https://nichopro.com/",
   "nombre": "NichoPro",
   "marca": {
-    "nombre": "Community16 LLC",
+    "nombre": "NichoPro",
     "logo": "assets/logo.svg",
     "colores": [
       "#0b0f14",
@@ -29,10 +29,12 @@
       "precio": 5,
       "moneda": "EUR",
       "periodo": "mes",
-      "enlace_pago": ""
+      "enlace_pago": "https://buy.stripe.com/7sYbJ2cnqcKU1Ma7mu1gZ2K"
     }
   ],
-  "enlaces_pago": [],
+  "enlaces_pago": [
+    "https://buy.stripe.com/7sYbJ2cnqcKU1Ma7mu1gZ2K"
+  ],
   "idiomas": [
     "es",
     "en"
@@ -61,5 +63,8 @@
     "noticias.yml"
   ],
   "creada": "2026-12-04",
-  "revisada_por_dueno": false
+  "revisada_por_dueno": false,
+  "empresa": "Community16 LLC",
+  "contacto": "info@nichopro.com",
+  "redes_correo": "social@nichopro.com"
 }
