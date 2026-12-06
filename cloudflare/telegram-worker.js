@@ -6,6 +6,7 @@
  *  - POST /tg    (webhook del bot): /start <código> une el chat del usuario con su correo.
  *                /plan muestra su plan · /stop deja de enviar · cualquier otro texto = atención al cliente:
  *                se le responde y se reenvía al Telegram del dueño (OWNER_CHAT).
+ *  - Botón «🚫 No publicar» de la publicación diaria (solo el dueño) · GET /veto/AAAA-MM-DD → «si»/«no».
  *  - Todos los días (cron): manda a cada usuario su informe privado.
  *       Gratis  → top 3 oportunidades + enlace.
  *       Premium → top 10, demanda sin cubrir, 3 noticias y el informe diario completo.
@@ -65,6 +66,14 @@ async function isPremium(env, email) {
 }
 
 async function handleUpdate(env, u) {
+  // Botón «🚫 No publicar» de la publicación diaria: solo vale si lo pulsa el dueño.
+  const cb = u.callback_query;
+  if (cb && /^veto:\d{4}-\d{2}-\d{2}$/.test(cb.data || "") && String(cb.from && cb.from.id) === String(env.OWNER_CHAT)) {
+    await env.USERS.put(cb.data, "1", { expirationTtl: 60 * 86400 });
+    await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Hecho: no se publicará." });
+    if (cb.message) await tg(env, "editMessageText", { chat_id: cb.message.chat.id, message_id: cb.message.message_id, text: (cb.message.text || "") + "\n\n🚫 Cancelada: no se publicará." });
+    return;
+  }
   const m = u.message;
   if (!m || !m.chat || m.chat.type !== "private") return;
   const chat = String(m.chat.id), text = (m.text || "").trim();
@@ -142,6 +151,8 @@ export default {
       await handleUpdate(env, await req.json().catch(() => ({})));
       return new Response("ok");
     }
+    const v = url.pathname.match(/^\/veto\/(\d{4}-\d{2}-\d{2})$/);
+    if (v) return new Response((await env.USERS.get(`veto:${v[1]}`)) ? "si" : "no", { headers: { "Access-Control-Allow-Origin": "*" } });
     return new Response("NichoPro Telegram", { status: 200 });
   },
   async scheduled(_e, env, ctx) { ctx.waitUntil(daily(env)); },

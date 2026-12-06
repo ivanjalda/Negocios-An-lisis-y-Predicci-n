@@ -69,6 +69,19 @@ jobs:
             python scripts/premium_engine.py
           fi
 
+      - name: Paginas de busqueda EE. UU. (ingles y espanol)
+        continue-on-error: true
+        run: python scripts/landing_engine.py
+
+      - name: Publicacion diaria lista (con veto por Telegram)
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_CHAT: ${{ secrets.TELEGRAM_OWNER_CHAT }}
+        run: |
+          pip install -q pillow || true
+          python scripts/social_posts.py
+
       - name: Mantenimiento automatico (busca y repara errores)
         continue-on-error: true
         run: python scripts/maintenance_engine.py
@@ -82,7 +95,11 @@ jobs:
         run: |
           git config user.name "predecir-negocios-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data informes guias sitemap.xml robots.txt feed.xml app.js app2.js app3.js index.html assets
+          git add -A data informes guias en es posts sitemap.xml robots.txt feed.xml app.js app2.js app3.js index.html assets
           git diff --cached --quiet || git commit -m "Actualizacion automatica $(date -u '+%Y-%m-%d %H:%M')"
           git pull --rebase origin main || true
           git push
+
+      - name: Aviso a Bing (IndexNow)
+        continue-on-error: true
+        run: python scripts/indexnow.py
