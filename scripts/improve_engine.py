@@ -54,9 +54,9 @@ def page(title, desc, body, depth=1):
 <link rel="icon" type="image/svg+xml" href="{pre}assets/logo.svg"><meta property="og:title" content="{escape(title)}">
 <meta property="og:description" content="{escape(desc)}"><meta property="og:image" content="{SITE}/assets/og-image.png"><meta name="twitter:card" content="summary_large_image">
 <style>{CSS}</style></head><body>
-<header><a class="b" href="{pre}"><img src="{pre}assets/logo.svg" alt="">Predecir Negocios</a><a href="{pre}informes/">Informes diarios</a></header>
+<header><a class="b" href="{pre}"><img src="{pre}assets/logo.svg" alt="">NichoPro</a><a href="{pre}informes/">Informes diarios</a></header>
 <main>{body}</main>
-<footer>© {NOW.year} Community16 LLC · Predecir Negocios · <a href="{pre}legal.html">Aviso legal</a> · Datos: Banco Mundial / FMI. Información orientativa, no es asesoramiento.</footer>
+<footer>© {NOW.year} Community16 LLC · NichoPro · <a href="{pre}legal.html">Aviso legal</a> · Datos: Banco Mundial / FMI. Información orientativa, no es asesoramiento.</footer>
 </body></html>"""
 
 
@@ -107,7 +107,7 @@ def main():
     news = [x for x in (n.get("items") or []) if x.get("lang") == "es"][:8]
     nrows = "".join(f'<div class="r"><a href="{escape(x["url"])}" rel="noopener" target="_blank">{escape(x["title"])}</a><span class="m">{escape(x["source"])}</span></div>' for x in news)
     nice = NOW.strftime("%d/%m/%Y")
-    title = f"Oportunidades de negocio del {nice} · Predecir Negocios"
+    title = f"Oportunidades de negocio del {nice} · NichoPro"
     desc = (f"Informe diario: la mejor oportunidad hoy es {top[0]['sector_es']} en {top[0]['country_es']} ({top[0]['score']}/100). "
             f"Ranking de {len(ranked)} países con datos oficiales.") if top else "Informe diario de oportunidades de negocio."
     body = (f'<div class="k">Informe diario · {nice}</div><h1>Oportunidades de negocio de hoy</h1>'
@@ -123,7 +123,7 @@ def main():
     files = sorted((os.path.basename(p)[:-5] for p in glob.glob(os.path.join(REP, "20*.html"))), reverse=True)
     items = "".join(f'<div class="r"><a href="{d}.html">Oportunidades de negocio del {d[8:10]}/{d[5:7]}/{d[:4]}</a></div>' for d in files)
     with open(os.path.join(REP, "index.html"), "w", encoding="utf-8") as f:
-        f.write(page("Informes diarios de oportunidades de negocio · Predecir Negocios",
+        f.write(page("Informes diarios de oportunidades de negocio · NichoPro",
                      "Archivo de informes diarios con las mejores oportunidades de negocio por país y sector.",
                      f'<div class="k">Archivo</div><h1>Informes diarios</h1><p class="m">{len(files)} informes publicados.</p><div class="c" style="margin-top:18px">{items}</div>'))
 

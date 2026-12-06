@@ -20,7 +20,7 @@ free:"GRATIS",pm:"/ mes",f1:"Ranking global de países y sectores",f2:"Guía com
 p_1:"Todo lo del plan gratis",p_2:"Alertas diarias por Telegram (canal privado)",p_3:"Resumen diario por correo en español o inglés",p_4:"Top 3 oportunidades del motor cada mañana",p_5:"Avisos de cambios fiscales y bancarios clave",p_6:"Prioridad en nuevas funciones",p_b:"Quiero Premium",p_note:"Cancela cuando quieras.",
 sp_k:"Tu cuenta",ft_about:"Inteligencia de negocio global con datos oficiales. Información orientativa: no constituye asesoramiento legal, fiscal ni financiero.",
 ft_sec:"Secciones",reports:"Informes diarios",ft_legal:"Legal",ft_contact:"Contacto",l1:"Aviso legal",l2:"Política de privacidad",l3:"Política de cookies",l4:"Términos y suscripciones",ft_nocookies:"Sin cookies de seguimiento",
-bot_n:"Asistente de Predecir Negocios",bot_s:"Respuestas al instante con nuestros datos",send:"Enviar",
+bot_n:"Asistente de NichoPro",bot_s:"Respuestas al instante con nuestros datos",send:"Enviar",
 nodata:"Sin datos",loading:"Cargando datos…",country:"País",index:"Índice",risk:"Riesgo",sector:"Sector",rank:"#",fav:"Favorito",search:"Buscar país…",updated:"Actualizado",source:"Fuente",year:"Año",value:"Valor",score:"Nota",
 low:"Bajo",mid:"Medio",high:"Alto",remote:"Gestión en remoto",yes:"Sí",partial:"Parcial",formation:"Alta",annual:"Mantenimiento anual",capital:"Capital mínimo",tax:"Fiscalidad",official:"Fuente oficial",open:"Abrir",
 see_official:"Ver tasa en la fuente oficial",prod_lead:"Qué tipo de productos compra cada país al exterior (porcentaje sobre el total de sus importaciones). Una cuota alta indica demanda que el mercado local cubre con productos de fuera.",
@@ -34,9 +34,9 @@ login_t:"Crea tu espacio",login_p:"Guarda tus países, sectores y jurisdicciones
 hello:"Hola",plan:"Plan",favs:"Mis favoritos",nofavs:"Aún no tienes favoritos. Pulsa la estrella ☆ en cualquier país o jurisdicción.",
 owner_t:"Panel del propietario",owner_p:"Estado en directo de todos los motores de la web. Se actualiza solo dos veces al día.",engines:"Motores activos",state:"Estado",
 st_ok:"Funcionando",st_stale:"Pendiente de actualizar",st_error:"Revisando",st_repaired:"Reparado automáticamente",st_waiting:"Listo, esperando conexión",st_warning:"Con avisos",
-quick_links:"Accesos rápidos",prem_mail:"Solicitud Premium - Predecir Negocios",premium_ok:"¡Gracias! Te enviaremos el acceso Premium a tu correo.",
+quick_links:"Accesos rápidos",prem_mail:"Solicitud Premium - NichoPro",premium_ok:"¡Gracias! Te enviaremos el acceso Premium a tu correo.",
 your_plan_free:"Gratis",upgrade:"Pasar a Premium",lastrun:"Última ejecución",items:"Elementos",
-bot_hi:"¡Hola! Soy el asistente de Predecir Negocios. Pregúntame por el mejor país para un sector, cómo crear una LLC, bancos o el plan Premium.",
+bot_hi:"¡Hola! Soy el asistente de NichoPro. Pregúntame por el mejor país para un sector, cómo crear una LLC, bancos o el plan Premium.",
 bot_q:["Mejor país para e-commerce","¿Cómo creo una LLC?","¿Qué banco uso?","¿Qué incluye Premium?"],
 bot_dk:"Puedo ayudarte con: mejores países por sector, una ficha de país, jurisdicciones (LLC, S.L., LTD, OÜ), bancos, teléfonos, noticias y el plan Premium. Prueba a escribir el nombre de un país."},
 en:{tagline:"Global business intelligence",myspace:"My space",t_home:"Home",t_market:"Market analysis",t_setup:"Corporate setup",t_news:"News",t_calc:"Calculator",t_plans:"★ Premium",
@@ -60,7 +60,7 @@ free:"FREE",pm:"/ month",f1:"Global ranking of countries and sectors",f2:"Full c
 p_1:"Everything in Free",p_2:"Daily Telegram alerts (private channel)",p_3:"Daily email briefing in English or Spanish",p_4:"Engine's top 3 opportunities every morning",p_5:"Alerts on key tax and banking changes",p_6:"Priority access to new features",p_b:"I want Premium",p_note:"Cancel anytime.",
 sp_k:"Your account",ft_about:"Global business intelligence with official data. For guidance only: not legal, tax or financial advice.",
 ft_sec:"Sections",reports:"Daily reports",ft_legal:"Legal",ft_contact:"Contact",l1:"Legal notice",l2:"Privacy policy",l3:"Cookie policy",l4:"Terms & subscriptions",ft_nocookies:"No tracking cookies",
-bot_n:"Predecir Negocios assistant",bot_s:"Instant answers from our data",send:"Send",
+bot_n:"NichoPro assistant",bot_s:"Instant answers from our data",send:"Send",
 nodata:"No data",loading:"Loading data…",country:"Country",index:"Index",risk:"Risk",sector:"Sector",rank:"#",fav:"Favourite",search:"Search country…",updated:"Updated",source:"Source",year:"Year",value:"Value",score:"Score",
 low:"Low",mid:"Medium",high:"High",remote:"Remote management",yes:"Yes",partial:"Partial",formation:"Formation",annual:"Annual upkeep",capital:"Minimum capital",tax:"Tax",official:"Official source",open:"Open",
 see_official:"See fee at the official source",prod_lead:"What kind of products each country buys from abroad (share of its total imports). A high share signals demand the local market covers with foreign products.",
@@ -74,9 +74,9 @@ login_t:"Create your space",login_p:"Save your favourite countries, sectors and 
 hello:"Hello",plan:"Plan",favs:"My favourites",nofavs:"No favourites yet. Tap the star ☆ on any country or jurisdiction.",
 owner_t:"Owner dashboard",owner_p:"Live status of every engine on the website. It updates itself twice a day.",engines:"Active engines",state:"Status",
 st_ok:"Running",st_stale:"Awaiting update",st_error:"Checking",st_repaired:"Auto-repaired",st_waiting:"Ready, awaiting connection",st_warning:"With warnings",
-quick_links:"Quick links",prem_mail:"Premium request - Predecir Negocios",premium_ok:"Thank you! We'll send your Premium access to your email.",
+quick_links:"Quick links",prem_mail:"Premium request - NichoPro",premium_ok:"Thank you! We'll send your Premium access to your email.",
 your_plan_free:"Free",upgrade:"Go Premium",lastrun:"Last run",items:"Items",
-bot_hi:"Hi! I'm the Predecir Negocios assistant. Ask me about the best country for a sector, how to set up an LLC, banks or the Premium plan.",
+bot_hi:"Hi! I'm the NichoPro assistant. Ask me about the best country for a sector, how to set up an LLC, banks or the Premium plan.",
 bot_q:["Best country for e-commerce","How do I form an LLC?","Which bank should I use?","What's in Premium?"],
 bot_dk:"I can help with: best countries by sector, a country profile, jurisdictions (LLC, S.L., LTD, OÜ), banks, phones, news and the Premium plan. Try typing a country name."}
 };
@@ -225,7 +225,7 @@ function wantPremium(){
 }
 function wantPremiumMail(){
   const em=profile?.email||'';
-  const body=lang==='es'?`Hola, quiero activar el plan Premium (5 €/mes) de Predecir Negocios.%0D%0ANombre: ${encodeURIComponent(profile?.name||'')}%0D%0ACorreo: ${encodeURIComponent(em)}%0D%0AIdioma de las alertas: Español`:`Hi, I'd like to activate the Premium plan (5 €/month) of Predecir Negocios.%0D%0AName: ${encodeURIComponent(profile?.name||'')}%0D%0AEmail: ${encodeURIComponent(em)}%0D%0AAlert language: English`;
+  const body=lang==='es'?`Hola, quiero activar el plan Premium (5 €/mes) de NichoPro.%0D%0ANombre: ${encodeURIComponent(profile?.name||'')}%0D%0ACorreo: ${encodeURIComponent(em)}%0D%0AIdioma de las alertas: Español`:`Hi, I'd like to activate the Premium plan (5 €/month) of NichoPro.%0D%0AName: ${encodeURIComponent(profile?.name||'')}%0D%0AEmail: ${encodeURIComponent(em)}%0D%0AAlert language: English`;
   location.href=`mailto:${OWNER}?subject=${encodeURIComponent(t('prem_mail'))}&body=${body}`;
 }
 function renderSpace(){

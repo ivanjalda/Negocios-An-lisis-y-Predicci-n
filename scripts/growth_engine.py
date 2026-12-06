@@ -77,9 +77,9 @@ def page(title, desc, body, canonical):
 <title>{escape(title)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="{SITE}/{canonical}">
 <link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}">
 <meta property="og:image" content="{SITE}/assets/og-image.png"><meta name="twitter:card" content="summary_large_image"><style>{CSS}</style></head><body>
-<header><a class="b" href="../"><img src="../assets/logo.svg" alt="">Predecir Negocios</a><span><a href="../guias/">Guías por país</a> · <a href="../informes/">Informes diarios</a> · <a href="../#plan">Plan de negocio</a></span></header>
+<header><a class="b" href="../"><img src="../assets/logo.svg" alt="">NichoPro</a><span><a href="../guias/">Guías por país</a> · <a href="../informes/">Informes diarios</a> · <a href="../#plan">Plan de negocio</a></span></header>
 <main>{body}</main>
-<footer>© {NOW.year} Community16 LLC · Predecir Negocios · <a href="../legal.html">Aviso legal</a> · Datos oficiales del Banco Mundial. Información orientativa, no es asesoramiento.</footer></body></html>"""
+<footer>© {NOW.year} Community16 LLC · NichoPro · <a href="../legal.html">Aviso legal</a> · Datos oficiales del Banco Mundial. Información orientativa, no es asesoramiento.</footer></body></html>"""
 
 
 def bar(v):
@@ -170,7 +170,7 @@ def main():
         blocks = "".join(f'<div class="c"><h3>{escape(cn)}</h3>' + "".join(f'<div class="r"><a href="{sl}.html">{escape(sec.get(sk, sk))}</a></div>' for sk, sl in sorted(v)) + "</div>"
                          for cn, v in sorted(by_c.items()))
         with open(os.path.join(GUIDES, "index.html"), "w", encoding="utf-8") as f:
-            f.write(page("Guías para abrir un negocio por país y sector · Predecir Negocios",
+            f.write(page("Guías para abrir un negocio por país y sector · NichoPro",
                          "Guías con datos oficiales para abrir un negocio en cada país: viabilidad, demanda, riesgo y pasos legales.",
                          f'<div class="k">Guías</div><h1>Abrir un negocio por país y sector</h1><p class="m">{len(files)} guías publicadas · crecen cada día.</p><div class="g" style="margin-top:18px">{blocks}</div>',
                          "guias/"))

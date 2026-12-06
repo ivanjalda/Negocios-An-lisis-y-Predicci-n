@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Motor de viabilidad de Predecir Negocios.
+"""Motor de viabilidad de NichoPro.
 
 Descarga datos oficiales y gratuitos del Banco Mundial (API abierta, sin clave),
 calcula una nota de 0 a 100 por indicador y la combina en el Indice de Viabilidad

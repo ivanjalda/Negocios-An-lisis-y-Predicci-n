@@ -1,4 +1,4 @@
-# Predecir Negocios
+# NichoPro
 
 Inteligencia de negocio global con datos oficiales · Global business intelligence with official data.
 

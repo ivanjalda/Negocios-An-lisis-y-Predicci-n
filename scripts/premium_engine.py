@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Motor Premium: correo diario automático a los suscriptores de pago.
 
-1. Lee en Stripe quién tiene activa la suscripción Premium (enlace de pago de Predecir Negocios).
+1. Lee en Stripe quién tiene activa la suscripción Premium (enlace de pago de NichoPro).
 2. Envía a cada uno, por Brevo, el resumen diario: oportunidades, gráfico, movimientos,
    productos y servicios más demandados, zonas más rentables, noticias y acceso a Telegram.
 3. Guarda solo cifras (nunca correos) en data/premium.json para el panel del propietario.
@@ -94,7 +94,7 @@ def build(lang, name):
     report = f'{SITE}/{imp.get("latest_report", "informes/")}'
     hello = escape(name.split(" ")[0]) if name else ""
     html = f"""<div style="background:#f4f6f9;padding:20px 0;font-family:Segoe UI,Arial,sans-serif"><div style="max-width:640px;margin:0 auto;background:#fff;border-radius:14px;overflow:hidden">
-<div style="background:#0b0f14;padding:18px 24px"><img src="{SITE}/assets/logo-192.png" width="40" style="vertical-align:middle;border-radius:9px"> <span style="color:#e6edf3;font-size:20px;font-weight:700;vertical-align:middle;margin-left:8px">Predecir Negocios</span>
+<div style="background:#0b0f14;padding:18px 24px"><img src="{SITE}/assets/logo-192.png" width="40" style="vertical-align:middle;border-radius:9px"> <span style="color:#e6edf3;font-size:20px;font-weight:700;vertical-align:middle;margin-left:8px">NichoPro</span>
 <div style="color:#2fd4a7;font-size:12px;letter-spacing:2px;margin-top:6px">PREMIUM · {NOW:%d/%m/%Y}</div></div>
 <div style="padding:22px 24px;color:#13202e">
 <p>{L("Hola", "Hi")}{(" " + hello) if hello else ""}, {L("este es tu resumen de negocios de hoy, calculado con datos oficiales.", "here is today's business briefing, computed with official data.")}</p>
@@ -109,12 +109,12 @@ def build(lang, name):
 <p style="text-align:center;margin:20px 0"><a href="{report}" style="background:#2fd4a7;color:#04120d;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:700">{L("Ver el informe completo", "See the full report")}</a></p>
 </div><div style="background:#eef2f7;padding:16px 24px;color:#5b6b7f;font-size:12px">Community16 LLC · Albuquerque, New Mexico, USA · {L("Información orientativa, no es asesoramiento.", "For guidance only, not advice.")}
 {L("Para cancelar o cambiar tu suscripción escribe a", "To cancel or change your subscription write to")} community16jalda@gmail.com</div></div></div>"""
-    subject = L(f"Predecir Negocios · Oportunidades del {NOW:%d/%m/%Y}", f"Predecir Negocios · Opportunities for {NOW:%m/%d/%Y}")
+    subject = L(f"NichoPro · Oportunidades del {NOW:%d/%m/%Y}", f"NichoPro · Opportunities for {NOW:%m/%d/%Y}")
     return subject, html
 
 
 def send(to, subject, html):
-    body = json.dumps({"sender": {"name": "Predecir Negocios", "email": SENDER}, "to": [{"email": to["email"], "name": to["name"] or to["email"]}],
+    body = json.dumps({"sender": {"name": "NichoPro", "email": SENDER}, "to": [{"email": to["email"], "name": to["name"] or to["email"]}],
                        "subject": subject, "htmlContent": html}).encode()
     req = urllib.request.Request("https://api.brevo.com/v3/smtp/email", data=body,
                                  headers={"api-key": BREVO, "content-type": "application/json", "accept": "application/json"})

@@ -27,7 +27,7 @@ def load(name):
 def build(lang):
     m, n = load("market_intelligence.json"), load("news.json")
     es = lang == "es"
-    lines = ["<b>Predecir Negocios — " + ("Resumen diario" if es else "Daily briefing") + "</b>", ""]
+    lines = ["<b>NichoPro — " + ("Resumen diario" if es else "Daily briefing") + "</b>", ""]
     ops = (m.get("top_opportunities") or [])[:3]
     if ops:
         lines.append("<b>" + ("Top 3 oportunidades" if es else "Top 3 opportunities") + "</b>")

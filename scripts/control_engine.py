@@ -121,7 +121,7 @@ def main():
     if m:
         for op in (m.get("top_opportunities") or [])[:3]:
             items.append((f"Oportunidad del día: {op['sector_es']} en {op['country_es']} ({op['score']}/100)",
-                          f"Índice de Viabilidad de Predecir Negocios para {op['sector_es']} en {op['country_es']}: "
+                          f"Índice de Viabilidad de NichoPro para {op['sector_es']} en {op['country_es']}: "
                           f"{op['score']} sobre 100. Calculado con datos oficiales del Banco Mundial.",
                           f"{SITE}/#mercado"))
     imp = docs.get("improve")
@@ -135,7 +135,7 @@ def main():
             items.append((it["title"], f"Fuente: {it['source']}", it["url"]))
     rss = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>',
-           "<title>Predecir Negocios</title>", f"<link>{SITE}/</link>",
+           "<title>NichoPro</title>", f"<link>{SITE}/</link>",
            "<description>Inteligencia de negocio global con datos oficiales</description>"]
     for t, desc, link in items:
         rss.append(f"<item><title>{escape(t)}</title><link>{escape(link)}</link>"
