@@ -4,5 +4,5 @@ Inteligencia de negocio global con datos oficiales · Global business intelligen
 
 Propiedad de Community16 LLC (Albuquerque, New Mexico, USA).
 
-- Web: https://ivanjalda.github.io/Negocios-An-lisis-y-Predicci-n/
+- Web: https://nichopro.com/
 - Motores automáticos en GitHub Actions (dos veces al día): análisis de mercado, noticias, Telegram, control de calidad y distribución.

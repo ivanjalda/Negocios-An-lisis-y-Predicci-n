@@ -11,7 +11,7 @@ import urllib.parse
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = os.environ.get("SITE_URL", "https://ivanjalda.github.io/Negocios-An-lisis-y-Predicci-n").rstrip("/")
+SITE = os.environ.get("SITE_URL", "https://nichopro.com/").rstrip("/")
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 CHATS = {"es": os.environ.get("TELEGRAM_CHAT_ES", "").strip(), "en": os.environ.get("TELEGRAM_CHAT_EN", "").strip()}
 

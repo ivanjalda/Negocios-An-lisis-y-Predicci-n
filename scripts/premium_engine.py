@@ -19,7 +19,7 @@ from html import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-SITE = os.environ.get("SITE_URL", "https://ivanjalda.github.io/Negocios-An-lisis-y-Predicci-n").rstrip("/")
+SITE = os.environ.get("SITE_URL", "https://nichopro.com/").rstrip("/")
 PAYMENT_LINK = "plink_1UgxSPLJVU4oTPuXnpcR72yb"
 STRIPE = os.environ.get("STRIPE_KEY", "").strip()
 BREVO = os.environ.get("BREVO_API_KEY", "").strip()

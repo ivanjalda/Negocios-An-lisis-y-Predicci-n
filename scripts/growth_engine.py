@@ -19,7 +19,7 @@ from html import escape
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 GUIDES = os.path.join(ROOT, "guias")
-SITE = os.environ.get("SITE_URL", "https://ivanjalda.github.io/Negocios-An-lisis-y-Predicci-n").rstrip("/")
+SITE = os.environ.get("SITE_URL", "https://nichopro.com/").rstrip("/")
 NOW = datetime.now(timezone.utc)
 NEW_COUNTRIES_PER_DAY = 3
 GUIDES_PER_DAY = 12

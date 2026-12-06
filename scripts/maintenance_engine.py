@@ -20,7 +20,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = os.environ.get("SITE_URL", "https://ivanjalda.github.io/Negocios-An-lisis-y-Predicci-n").rstrip("/")
+SITE = os.environ.get("SITE_URL", "https://nichopro.com/").rstrip("/")
 NOW = datetime.now(timezone.utc)
 checks, fixes = [], []
 
