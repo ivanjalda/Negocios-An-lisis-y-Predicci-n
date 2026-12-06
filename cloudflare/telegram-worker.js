@@ -6,6 +6,7 @@
  *  - POST /tg    (webhook del bot): /start <código> une el chat del usuario con su correo.
  *                /plan muestra su plan · /stop deja de enviar · cualquier otro texto = atención al cliente:
  *                se le responde y se reenvía al Telegram del dueño (OWNER_CHAT).
+ *  - POST /subscribe {email,lang}: registro gratis de la web (correo solo en KV privado) + aviso al dueño.
  *  - Botón «🚫 No publicar» de la publicación diaria (solo el dueño) · GET /veto/AAAA-MM-DD → «si»/«no».
  *  - Todos los días (cron): manda a cada usuario su informe privado.
  *       Gratis  → top 3 oportunidades + enlace.
@@ -144,6 +145,18 @@ export default {
       const b = await req.json().catch(() => ({}));
       if (!/^[a-f0-9]{18}$/.test(b.code || "") || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(b.email || "")) return new Response("bad", { status: 400, headers: CORS });
       await env.USERS.put(`pend:${b.code}`, JSON.stringify({ email: b.email.toLowerCase(), lang: b.lang === "en" ? "en" : "es" }), { expirationTtl: 86400 });
+      return new Response("ok", { headers: CORS });
+    }
+    if (req.method === "POST" && url.pathname === "/subscribe") {
+      // Registro gratis desde «Mi espacio»: guarda el correo en privado (KV) y avisa al dueño una vez.
+      const b = await req.json().catch(() => ({}));
+      const email = String(b.email || "").toLowerCase().trim();
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return new Response("bad", { status: 400, headers: CORS });
+      const key = `lead:${email}`;
+      if (!(await env.USERS.get(key))) {
+        await env.USERS.put(key, JSON.stringify({ lang: b.lang === "en" ? "en" : "es", since: new Date().toISOString().slice(0, 10) }));
+        if (env.OWNER_CHAT) await send(env, env.OWNER_CHAT, `🆕 NichoPro: nuevo registro gratis (${b.lang === "en" ? "inglés" : "español"}).`);
+      }
       return new Response("ok", { headers: CORS });
     }
     if (req.method === "POST" && url.pathname === "/tg") {

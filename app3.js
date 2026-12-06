@@ -115,6 +115,8 @@ async function connectTelegram(){if(!profile)return go('espacio');const code=tgC
 function renderTgCard(){const box=document.getElementById('spaceBox');if(!box||!profile)return;let el=document.getElementById('tgCard');
   if(!el){el=document.createElement('div');el.id='tgCard';el.className='card';el.style.marginTop='16px';box.appendChild(el)}
   el.innerHTML=`<h3>✈️ ${t('tg_t')}</h3><p class="muted" style="margin:8px 0">${t('tg_p')}</p>${TG_BOT?'':`<p class="small muted" style="margin-bottom:8px">${t('tg_soon')}</p>`}<button class="btn primary" onclick="connectTelegram()">${t('tg_b')}</button>`}
+/* Registro gratis: el correo se guarda en privado en el servidor de Telegram de NichoPro (cuando esté activo). */
+const _cp=createProfile;createProfile=function(e){_cp(e);if(TG_API&&profile?.email){try{fetch(TG_API+'/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:profile.email,lang:profile.lang||lang})})}catch(x){}}};
 const _rs3=renderSpace;renderSpace=function(){_rs3();renderTgCard()};
 /* Atención al cliente: respuestas nuevas del asistente */
 const _ans=answer;
