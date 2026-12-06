@@ -140,9 +140,10 @@ def main():
             out["state"] = "error"
             out["errors"].append(str(e)[:200])
     # vista previa pública del correo (sin datos personales) para revisar el diseño
-    subject, html = build("es", "")
-    with open(os.path.join(DATA, "email_preview.html"), "w", encoding="utf-8") as f:
-        f.write(f"<!DOCTYPE html><meta charset=\"utf-8\"><title>{escape(subject)}</title>\n" + html)
+    for lg, fn in (("es", "email_preview.html"), ("en", "email_preview_en.html")):
+        subject, html = build(lg, "")
+        with open(os.path.join(DATA, fn), "w", encoding="utf-8") as f:
+            f.write(f"<!DOCTYPE html><meta charset=\"utf-8\"><title>{escape(subject)}</title>\n" + html)
     with open(os.path.join(DATA, "premium.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     print(out["state"], out["subscribers"], out["sent"])
