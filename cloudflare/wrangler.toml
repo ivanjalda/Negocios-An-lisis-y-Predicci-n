@@ -1,0 +1,12 @@
+name = "nichopro-telegram"
+main = "telegram-worker.js"
+compatibility_date = "2026-12-01"
+# Informe diario a las 07:10 (hora UTC)
+[triggers]
+crons = ["10 7 * * *"]
+[vars]
+SITE = "https://nichopro.com"
+# Crear el espacio KV gratis y poner aquí su id:
+[[kv_namespaces]]
+binding = "USERS"
+id = "PENDIENTE"
