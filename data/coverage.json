@@ -146,6 +146,27 @@
    "en": "El Salvador",
    "region": "Latinoamérica",
    "since": "2026-12-05"
+  },
+  {
+   "iso": "NIC",
+   "es": "Nicaragua",
+   "en": "Nicaragua",
+   "region": "Latinoamérica",
+   "since": "2026-12-06"
+  },
+  {
+   "iso": "JAM",
+   "es": "Jamaica",
+   "en": "Jamaica",
+   "region": "Latinoamérica",
+   "since": "2026-12-06"
+  },
+  {
+   "iso": "TTO",
+   "es": "Trinidad y Tobago",
+   "en": "Trinidad and Tobago",
+   "region": "Latinoamérica",
+   "since": "2026-12-06"
   }
  ]
 }
