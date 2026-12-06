@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 14:27 UTC",
+ "updated": "2026-12-06 23:27 UTC",
  "ok": 5,
  "total": 6,
  "checks": [
@@ -12,8 +12,8 @@
   },
   {
    "id": "files",
-   "es": "Archivos de la portada completos (5)",
-   "en": "Homepage files complete (5)",
+   "es": "Archivos de la portada completos (7)",
+   "en": "Homepage files complete (7)",
    "ok": true,
    "detail": ""
   },

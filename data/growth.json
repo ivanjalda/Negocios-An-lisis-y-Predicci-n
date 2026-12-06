@@ -155,15 +155,23 @@
   "pol-digital": "2026-12-06",
   "ita-automation": "2026-12-06",
   "tha-automation": "2026-12-06",
-  "mar-digital": "2026-12-06"
+  "mar-digital": "2026-12-06",
+  "fra-automation": "2026-12-06",
+  "ury-digital": "2026-12-06",
+  "cri-ecommerce": "2026-12-06",
+  "arg-b2b": "2026-12-06",
+  "cri-b2b": "2026-12-06",
+  "phl-retail": "2026-12-06",
+  "chn-ecommerce": "2026-12-06",
+  "est-digital": "2026-12-06",
+  "fin-b2b": "2026-12-06",
+  "vnm-b2b": "2026-12-06",
+  "aut-retail": "2026-12-06",
+  "cze-b2b": "2026-12-06"
  },
- "total_guides": 156,
- "updated": "2026-12-06 14:27 UTC",
+ "total_guides": 168,
+ "updated": "2026-12-06 23:27 UTC",
  "improvements": [
-  {
-   "es": "Cobertura ampliada: Nicaragua, Jamaica, Trinidad y Tobago",
-   "en": "Coverage expanded: Nicaragua, Jamaica, Trinidad and Tobago"
-  },
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"
