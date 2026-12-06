@@ -40,18 +40,18 @@ def js_ok(path):
     return r.returncode == 0
 
 
-def restore_good_js():
-    """Busca en el historial la última versión de app.js sin errores y la recupera."""
-    log = git("log", "--format=%H", "-n", "30", "--", "app.js").stdout.split()
+def restore_good_js(name="app.js"):
+    """Busca en el historial la última versión sin errores de un archivo de código y la recupera."""
+    log = git("log", "--format=%H", "-n", "30", "--", name).stdout.split()
     for sha in log:
-        content = git("show", f"{sha}:app.js").stdout
+        content = git("show", f"{sha}:{name}").stdout
         tmp = os.path.join(ROOT, ".app_check.js")
         with open(tmp, "w", encoding="utf-8") as f:
             f.write(content)
         good = js_ok(tmp)
         os.remove(tmp)
         if good and content.strip():
-            with open(os.path.join(ROOT, "app.js"), "w", encoding="utf-8") as f:
+            with open(os.path.join(ROOT, name), "w", encoding="utf-8") as f:
                 f.write(content)
             return sha[:7]
     return None
@@ -78,19 +78,21 @@ def http(url, timeout=20):
 
 def main():
     # 1. Código de la web
-    app = os.path.join(ROOT, "app.js")
-    if js_ok(app):
-        add("code", "Código de la web sin errores", "Website code without errors", True)
-    else:
-        sha = restore_good_js()
+    malos = []
+    for name in ("app.js", "app2.js", "app3.js"):
+        if not os.path.exists(os.path.join(ROOT, name)) or js_ok(os.path.join(ROOT, name)):
+            continue
+        sha = restore_good_js(name)
         if sha:
-            fixes.append({"es": f"Código con error: recuperada la versión buena {sha}", "en": f"Code error: restored good version {sha}"})
-        add("code", "Código de la web sin errores", "Website code without errors", bool(sha), "reparado" if sha else "sin versión buena")
+            fixes.append({"es": f"{name} con error: recuperada la versión buena {sha}", "en": f"{name} error: restored good version {sha}"})
+        else:
+            malos.append(name)
+    add("code", "Código de la web sin errores", "Website code without errors", not malos, ", ".join(malos))
 
     # 2. Archivos que necesita la portada
     with open(os.path.join(ROOT, "index.html"), encoding="utf-8") as f:
         html = f.read()
-    refs = sorted(set(re.findall(r'(?:src|href)="((?:assets/|app\.js|legal\.html)[^"#?]*)', html)))
+    refs = sorted(set(re.findall(r'(?:src|href)="((?:assets/|app\d?\.js|legal\.html)[^"#?]*)', html)))
     missing = [r for r in refs if not os.path.exists(os.path.join(ROOT, r))]
     for m in list(missing):
         if restore_file(m):
