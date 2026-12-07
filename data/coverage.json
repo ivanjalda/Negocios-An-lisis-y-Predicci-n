@@ -167,6 +167,27 @@
    "en": "Trinidad and Tobago",
    "region": "Latinoamérica",
    "since": "2026-12-06"
+  },
+  {
+   "iso": "QAT",
+   "es": "Catar",
+   "en": "Qatar",
+   "region": "Oriente Medio y África",
+   "since": "2026-12-07"
+  },
+  {
+   "iso": "KWT",
+   "es": "Kuwait",
+   "en": "Kuwait",
+   "region": "Oriente Medio y África",
+   "since": "2026-12-07"
+  },
+  {
+   "iso": "BHR",
+   "es": "Baréin",
+   "en": "Bahrain",
+   "region": "Oriente Medio y África",
+   "since": "2026-12-07"
   }
  ]
 }
