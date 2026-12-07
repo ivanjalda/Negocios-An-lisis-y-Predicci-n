@@ -109,8 +109,9 @@ p,li{color:var(--muted)}ul{margin-left:20px}
 <script>
 function g(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}
 function s(k,v){try{localStorage.setItem(k,v)}catch(e){}}
-let L=g('pn-lang','es'),TH=g('pn-theme','dark');
-function ap(){document.documentElement.lang=L;document.documentElement.dataset.theme=TH;document.getElementById('lb').textContent=L==='es'?'EN':'ES'}
+let L=g('pn-lang',(navigator.language||'es').slice(0,2)==='es'?'es':'en'),TH=g('pn-theme','dark');
+try{const q=new URLSearchParams(location.search).get('lang');if(q==='es'||q==='en'){L=q;s('pn-lang',L)}}catch(e){}
+function ap(){document.documentElement.lang=L;document.title=L==='es'?'Aviso legal y políticas · NichoPro':'Legal notice and policies · NichoPro';document.documentElement.dataset.theme=TH;document.getElementById('lb').textContent=L==='es'?'EN':'ES'}
 function sw(){L=L==='es'?'en':'es';s('pn-lang',L);ap()}
 function th(){TH=TH==='dark'?'light':'dark';s('pn-theme',TH);ap()}
 ap();
