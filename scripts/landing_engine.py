@@ -283,7 +283,7 @@ def page(lang, slug, other_slug, fn, related):
 {cta(L, lang)}
 <h2>{L['src']}</h2><ul class="small">{''.join(f'<li>{link(s)}</li>' for s in srcs)}</ul>
 <h2>{L['related']}</h2><ul>{rel}</ul></main>
-<footer>© {YEAR} Community16 LLC · NichoPro · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · <a href="mailto:info@nichopro.com">info@nichopro.com</a> · <a href="../legal.html">{L['legal']}</a> · {L['disc']}</footer></body></html>"""
+<footer>© {YEAR} Community16 LLC · NichoPro · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · <a href="mailto:info@nichopro.com">info@nichopro.com</a> · <a href="../legal.html?lang={lang}">{L['legal']}</a> · {L['disc']}</footer></body></html>"""
 
 
 def usd(text, lang):
