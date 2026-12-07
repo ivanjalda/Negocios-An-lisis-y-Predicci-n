@@ -39,6 +39,7 @@ FLORIDA = {
     "fee": "125 US$", "annual": "138.75 US$", "late": "538.75 US$",
     "src": "https://dos.fl.gov/sunbiz/forms/fees/llc-fees/",
 }
+WB = "https://data.worldbank.org/"  # Banco Mundial (datos abiertos)
 IRS_PHONE = "+1 267-941-1099"
 IRS_SRC = "https://www.taxpayeradvocate.irs.gov/get-help/general/getting-an-ein"
 SS4_SRC = "https://www.irs.gov/instructions/iss4"
@@ -195,7 +196,7 @@ def p_sell(lang):
     qas = [(("¿Qué producto es más rentable para una tienda online?" if es else "What product is most profitable for an online store?"),
             ("El que se vende al menos a 3 veces su coste, pesa poco, no se rompe y tiene demanda que sube." if es
              else "One that sells for at least 3× its cost, is light, not fragile and has rising demand."))]
-    return h, d, body, qas, [M.get("source", "https://data.worldbank.org/")] + [u for _, u in lists]
+    return h, d, body, qas, [WB] + [u for _, u in lists]
 
 
 def p_countries(lang):
@@ -208,7 +209,7 @@ def p_countries(lang):
     body = table(["#", "País" if es else "Country", "Sector", "Índice" if es else "Index"], rows) if rows else f"<p>{T[lang]['nodata']}</p>"
     qas = [(("¿Cuál es el mejor país para abrir un negocio hoy?" if es else "Which is the best country to start a business today?"),
             (f"Según nuestro índice de hoy: {tops[0]['country_' + lang]} en {tops[0]['sector_' + lang]} ({tops[0]['score']}/100)." if tops else T[lang]["nodata"]))]
-    return h, d, body, qas, [M.get("source", "https://data.worldbank.org/")]
+    return h, d, body, qas, [WB]
 
 
 def p_luxury(lang):
