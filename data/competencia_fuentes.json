@@ -1,0 +1,9 @@
+{
+ "fuentes": [
+  "https://doola.com",
+  "https://www.firstbase.io",
+  "https://www.startupblink.com",
+  "https://www.legalzoom.com"
+ ],
+ "nota": "Webs públicas de la competencia (editable). Solo se mira su sitemap y portada, respetando robots.txt."
+}
