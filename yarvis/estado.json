@@ -3,12 +3,12 @@
  "repo": "Negocios-An-lisis-y-Predicci-n",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-06T20:16:32+00:00",
- "dominio": null,
+ "actualizado": "2026-12-07T02:29:22+00:00",
+ "dominio": "nichopro.com",
  "web": {
   "responde": true,
   "codigo": 200,
-  "boton_cobro_en_portada": false,
+  "boton_cobro_en_portada": true,
   "redes_enlazadas": {
    "instagram": false,
    "facebook": false,
@@ -48,26 +48,27 @@
  "ejecuciones": {
   "autoreparacion.yml": {
    "resultado": "skipped",
-   "fecha": "2026-12-06T14:28:24Z",
+   "fecha": "2026-12-06T23:28:07Z",
    "fallos_recientes": 0
   },
   "biz_engine.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T14:28:13Z",
+   "fecha": "2026-12-06T23:28:03Z",
    "fallos_recientes": 0
   },
   "noticias.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T12:46:13Z",
+   "fecha": "2026-12-06T20:58:22Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T20:16:38Z",
    "fallos_recientes": 0
   }
  },
  "problemas": [],
  "pendientes": [
-  {
-   "codigo": "dominio",
-   "texto": "Falta dominio propio"
-  },
   {
    "codigo": "meta",
    "texto": "Falta publicación automática en Instagram y Facebook"
