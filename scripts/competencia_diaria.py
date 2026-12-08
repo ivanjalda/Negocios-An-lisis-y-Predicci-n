@@ -30,7 +30,7 @@ import c16lib as c  # noqa: E402
 from competencia import permitido, urls_de_sitemap, AGENTE  # noqa: E402
 
 TEMAS = {  # nuestra guía → palabras que buscamos en las direcciones de la competencia
-    "us-llc-non-resident": ["non-resident", "nonresident", "foreign", "llc"],
+    "us-llc-non-resident": ["non-resident", "nonresident", "non-us", "foreign", "international", "llc"],
     "florida-llc-miami": ["florida"],
     "best-state-to-form-llc": ["best-state", "which-state", "state"],
     "what-to-sell-online": ["what-to-sell", "sell-online", "products"],
@@ -46,9 +46,36 @@ NOMBRE = {"breadcrumbs": "migas de pan para Google", "howto": "pasos marcados pa
 SECO = bool(os.environ.get("SECO"))
 
 
+PREFERIDOS = ("blog", "post", "article", "guide", "learn", "resource", "page", "llc", "state")
+
+
+def todas_las_urls(base, maximo_sub=10):
+    """Mapa del sitio completo: sigue los submapas más útiles (blog, guías…) y los que anuncia robots.txt."""
+    urls = urls_de_sitemap(base)
+    subs = []
+    for fuente in (base + "/sitemap.xml", base + "/sitemap_index.xml"):
+        code, txt = c.http(fuente, cabeceras={"User-Agent": AGENTE}, timeout=20)
+        if code == 200 and isinstance(txt, str):
+            subs += [u for u in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", txt) if u.endswith(".xml")]
+    code, rob = c.http(base + "/robots.txt", cabeceras={"User-Agent": AGENTE}, timeout=15)
+    if code == 200 and isinstance(rob, str):
+        subs += re.findall(r"(?im)^sitemap:\s*(\S+)", rob)
+    subs = sorted(dict.fromkeys(subs), key=lambda u: -sum(k in u.lower() for k in PREFERIDOS))[:maximo_sub]
+    vistos = set(urls)
+    for sub in subs:
+        code, t2 = c.http(sub, cabeceras={"User-Agent": AGENTE}, timeout=20)
+        if code == 200 and isinstance(t2, str):
+            for u in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", t2):
+                if not u.endswith(".xml") and u not in vistos:
+                    vistos.add(u)
+                    urls.append(u)
+    return urls
+
+
 def pagina_parecida(urls, palabras):
-    cands = [u for u in urls if all(p in u.lower() for p in palabras[:1])]
-    cands = sorted(cands, key=lambda u: (-sum(p in u.lower() for p in palabras), len(u)))
+    """La dirección que más palabras del tema contiene (al menos una), y la más corta si empatan."""
+    puntos = lambda u: sum(p in u.lower() for p in palabras)
+    cands = sorted((u for u in urls if puntos(u) and "/es/" not in u.lower()), key=lambda u: (-puntos(u), len(u)))
     return cands[0] if cands else None
 
 
@@ -104,7 +131,7 @@ def main():
         if not permitido(base, "/sitemap.xml"):
             medidas[base] = {"estado": "robots.txt no permite mirar"}
             continue
-        urls = urls_de_sitemap(base)
+        urls = todas_las_urls(base)
         paginas = {}
         for tema, palabras in TEMAS.items():
             u = pagina_parecida(urls, palabras)
