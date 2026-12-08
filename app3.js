@@ -13,8 +13,10 @@ offer_free:"Gratis: ranking, plan de negocio, guías y noticias",offer_paid:"Pre
 p_2:"Informe diario personal en tu Telegram privado",
 tg_t:"Tu Telegram personal",tg_p:"Recibe cada mañana tu informe en privado: oportunidades del día, noticias clave y, con Premium, el informe completo.",tg_b:"Conectar mi Telegram",tg_soon:"Muy pronto: estamos activando el bot de NichoPro. Mientras tanto recibirás tu informe por correo.",
 bot_dk:"Puedo ayudarte con: mejores países por sector, una ficha de país, dónde abrir tu empresa, residente o extranjero, Amazon y AliExpress, productos de lujo, bancos y el plan Premium. Si no lo resuelvo, escríbenos a info@nichopro.com y te respondemos.",
+bot_n:"Nico · tu asistente de NichoPro",bot_s:"Te acompaño a elegir país, empresa y plan",
+bot_hi:"¡Hola! Soy Nico, el asistente de NichoPro 👋 Te ayudo a decidir dónde y qué emprender con datos oficiales. ¿Por dónde empezamos?",
 trust:"🔒 Pago seguro con Stripe · Cancela cuando quieras · Se cobra en euros (5 €) y tu tarjeta lo convierte sola",sample:"Ver un ejemplo del informe Premium",usg:"Guías para emprender en EE. UU.",
-bot_q:["¿Dónde abro mi empresa?","Soy extranjero, ¿qué necesito?","¿Qué se vende más en Amazon?","¿Qué incluye Premium?","¿Cómo cancelo?"]});
+bot_q:["¿Cómo empiezo?","¿Qué plan me conviene?","¿Dónde abro mi empresa?","Soy extranjero, ¿qué necesito?","¿Qué se vende más en Amazon?","¿Cómo cancelo?"]});
 Object.assign(T.en,{t_keys:"Key guides",k_kick:"Key guides",k_title:"The answers founders are looking for",
 k_lead:"Where to open your company, how to do it if you don't live there, what sells most on each platform, what is most profitable for an online store and how selling luxury differs from selling regular products. With official links.",
 k_pais:"Best country for your company",k_res:"Resident or foreigner",k_mk:"Best sellers by platform",k_tienda:"Most profitable for an online store",k_lujo:"Luxury vs. regular products",
@@ -22,8 +24,10 @@ offer_free:"Free: rankings, business plan, guides and news",offer_paid:"Premium 
 p_2:"Personal daily report in your private Telegram",
 tg_t:"Your personal Telegram",tg_p:"Get your report privately every morning: today's opportunities, key news and, with Premium, the full report.",tg_b:"Connect my Telegram",tg_soon:"Coming soon: we're switching on the NichoPro bot. Meanwhile you'll get your report by email.",
 bot_dk:"I can help with: best countries by sector, a country profile, where to open your company, resident or foreigner, Amazon and AliExpress, luxury products, banks and the Premium plan. If I can't solve it, write to info@nichopro.com and we'll reply.",
+bot_n:"Nico · your NichoPro assistant",bot_s:"I'll help you pick a country, company and plan",
+bot_hi:"Hi! I'm Nico, NichoPro's assistant 👋 I help you decide where and what to start, using official data. Where shall we begin?",
 trust:"🔒 Secure payment with Stripe · Cancel anytime · Billed in euros (€5); your card converts it automatically",sample:"See a sample Premium report",usg:"Guides to start a business in the US",
-bot_q:["Where should I open my company?","I'm a foreigner, what do I need?","What sells most on Amazon?","What's in Premium?","How do I cancel?"]});
+bot_q:["How do I start?","Which plan suits me?","Where should I open my company?","I'm a foreigner, what do I need?","What sells most on Amazon?","How do I cancel?"]});
 
 /* ---------- Contenido con fuentes oficiales ---------- */
 const KEYS={
@@ -119,10 +123,20 @@ function renderTgCard(){const box=document.getElementById('spaceBox');if(!box||!
 const _cp=createProfile;createProfile=function(e){_cp(e);if(TG_API&&profile?.email){try{fetch(TG_API+'/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:profile.email,lang:profile.lang||lang})})}catch(x){}}};
 const _rs3=renderSpace;renderSpace=function(){_rs3();renderTgCard()};
 /* Atención al cliente: respuestas nuevas del asistente */
-const _ans=answer;
+const _ans=answer;let _aiQ=null;
+/* Si el asistente no sabe la respuesta y el servidor de NichoPro está activo, pregunta a la IA (respuestas revisadas y limitadas a NichoPro). */
+const _say3=say;say=function(html,who){if(who!=='u'&&_aiQ&&TG_API&&html===t('bot_dk')){const q=_aiQ;_aiQ=null;const es=lang==='es';
+  fetch(TG_API+'/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q:String(q).slice(0,500),lang})}).then(x=>x.ok?x.json():null)
+  .then(j=>{if(j&&j.answer)_say3(esc(j.answer).replace(/\n/g,'<br>')+`<div class="small muted" style="margin-top:6px">${es?'Respuesta automática · ¿Necesitas a una persona? ':'Automatic answer · Need a person? '}<a href="mailto:${SUPPORT}">${SUPPORT}</a></div>`);else _say3(html)}).catch(()=>_say3(html));return}
+  if(who!=='u')_aiQ=null;return _say3(html,who)};
 answer=function(text){const q=norm(text),es=lang==='es';let r=null;
   const mail=`<a href="mailto:${SUPPORT}">${SUPPORT}</a>`;
-  if(/cancel|baja|darme de baja|unsubscribe/.test(q))r=es?`Puedes cancelar Premium cuando quieras desde el enlace del recibo de Stripe que te llega por correo («Gestionar suscripción»). Si no lo encuentras, escríbenos a ${mail} y lo hacemos por ti.`:`You can cancel Premium anytime from the link in your Stripe receipt email ("Manage subscription"). If you can't find it, write to ${mail} and we'll do it for you.`;
+  if(/como empiezo|por donde empiezo|how do i start|where do i start|get started|empezar/.test(q))r=es?`En 3 pasos:<br>1️⃣ Crea tu <a href="#" onclick="go('espacio');return false">espacio gratis</a> (solo nombre y correo).<br>2️⃣ Mira el <a href="#" onclick="go('mercado');return false">ranking de hoy</a> y guarda tus países favoritos.<br>3️⃣ Genera tu <a href="#" onclick="go('plan');return false">plan de negocio</a>. Si quieres el informe cada mañana, pásate a Premium cuando quieras.`:`In 3 steps:<br>1️⃣ Create your <a href="#" onclick="go('espacio');return false">free space</a> (just name and email).<br>2️⃣ Check <a href="#" onclick="go('mercado');return false">today's ranking</a> and save your favourite countries.<br>3️⃣ Generate your <a href="#" onclick="go('plan');return false">business plan</a>. If you want the report every morning, go Premium anytime.`;
+  else if(/que plan|which plan|plan me conviene|plan suits|gratis o premium|free or premium|merece la pena|worth it/.test(q))r=(es?'Depende de lo que busques:':'It depends on what you need:')+`<div class="toolbar" style="margin-top:8px"><button class="btn" onclick="answer('${es?'Solo estoy mirando':'Just exploring'}')">${es?'Solo estoy mirando':'Just exploring'}</button><button class="btn gold" onclick="answer('${es?'Quiero el informe cada día':'I want the daily report'}')">${es?'Quiero el informe cada día':'I want the daily report'}</button></div>`;
+  else if(/solo estoy mirando|just exploring/.test(q))r=es?`Entonces el plan <b>Gratis</b> es para ti: ranking, guías, plan de negocio y noticias sin pagar nada. <a href="#" onclick="go('espacio');return false">Crear mi espacio gratis →</a>`:`Then the <b>Free</b> plan is for you: rankings, guides, business plan and news at no cost. <a href="#" onclick="go('espacio');return false">Create my free space →</a>`;
+  else if(/informe cada dia|daily report/.test(q))r=(es?`<b>Premium</b> te envía cada mañana tu informe personal por correo y Telegram. ${esc(t('trust'))}<br><a href="data/email_preview.html" target="_blank" rel="noopener">Ver un ejemplo</a> · `:`<b>Premium</b> sends your personal report every morning by email and Telegram. ${esc(t('trust'))}<br><a href="data/email_preview_en.html" target="_blank" rel="noopener">See a sample</a> · `)+`<a href="${PAY}" onclick="wantPremium();return false">${esc(t('offer_btn'))} →</a>`;
+  else if(/privacidad|privacy|mis datos|my data|cookies/.test(q))r=es?`Solo guardamos tu nombre y correo para tu espacio; no vendemos datos. Todo está en el <a href="legal.html?lang=es">aviso legal y privacidad</a>.`:`We only keep your name and email for your space; we never sell data. Details in our <a href="legal.html?lang=en">legal notice and privacy policy</a>.`;
+  else if(/cancel|baja|darme de baja|unsubscribe/.test(q))r=es?`Puedes cancelar Premium cuando quieras desde el enlace del recibo de Stripe que te llega por correo («Gestionar suscripción»). Si no lo encuentras, escríbenos a ${mail} y lo hacemos por ti.`:`You can cancel Premium anytime from the link in your Stripe receipt email ("Manage subscription"). If you can't find it, write to ${mail} and we'll do it for you.`;
   else if(/reembols|devolu|refund|money back/.test(q))r=es?`Escríbenos a ${mail} con el correo con el que pagaste y lo revisamos personalmente.`:`Write to ${mail} with the email you paid with and we'll review it personally.`;
   else if(/factura|invoice|recibo|receipt/.test(q))r=es?`Stripe te envía el recibo por correo en cada pago. Si necesitas factura con tus datos de empresa, pídela a ${mail}.`:`Stripe emails you a receipt for every payment. If you need an invoice with your company details, ask ${mail}.`;
   else if(/extranjer|foreign|no resid|non.?resid|residen|nie|itin|ein/.test(q))r=(es?'Lo que necesitas según dónde abras la empresa:':'What you need depending on where you open the company:')+'<br>'+KEYS.residency.map(x=>`${x.flag} <b>${esc(x[lang])}</b>: ${esc(es?x.for_es:x.for_en)}`).join('<br>')+`<br><a href="#" onclick="go('claves','k-res');return false">${es?'Ver guía':'See guide'} →</a>`;
@@ -132,7 +146,7 @@ answer=function(text){const q=norm(text),es=lang==='es';let r=null;
   else if(/rentable|profitable|tienda online|online store|dropship/.test(q))r=KEYS.store[lang].map(x=>'• '+esc(x)).join('<br>')+`<br><a href="#" onclick="go('claves','k-tienda');return false">${es?'Ver guía':'See guide'} →</a>`;
   else if(/telegram/.test(q))r=es?'Con tu espacio gratis puedes conectar tu Telegram personal y recibir tu informe cada mañana en privado.':'With your free space you can connect your personal Telegram and get your report privately every morning.';
   else if(/contact|hablar con|human|soporte|support|atencion al cliente|customer service/.test(q))r=es?`Escríbenos a ${mail}: respondemos personalmente.`:`Write to ${mail}: a person will reply.`;
-  if(!r)return _ans(text);
+  if(!r){_aiQ=text;return _ans(text)}
   say(esc(text),'u');setTimeout(()=>say(r),250)};
 SECTIONS.push('claves');
 const _ra3=renderAll;renderAll=function(){_ra3();renderKeys();renderOffer();renderTrust()};

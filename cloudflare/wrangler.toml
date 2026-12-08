@@ -10,3 +10,7 @@ SITE = "https://nichopro.com"
 [[kv_namespaces]]
 binding = "USERS"
 id = "PENDIENTE"
+
+# IA gratuita de Cloudflare para el asistente Nico
+[ai]
+binding = "AI"
