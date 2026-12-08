@@ -188,6 +188,27 @@
    "en": "Bahrain",
    "region": "Oriente Medio y África",
    "since": "2026-12-07"
+  },
+  {
+   "iso": "OMN",
+   "es": "Omán",
+   "en": "Oman",
+   "region": "Oriente Medio y África",
+   "since": "2026-12-08"
+  },
+  {
+   "iso": "JOR",
+   "es": "Jordania",
+   "en": "Jordan",
+   "region": "Oriente Medio y África",
+   "since": "2026-12-08"
+  },
+  {
+   "iso": "TUN",
+   "es": "Túnez",
+   "en": "Tunisia",
+   "region": "Oriente Medio y África",
+   "since": "2026-12-08"
   }
  ]
 }

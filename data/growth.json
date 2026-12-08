@@ -179,21 +179,33 @@
   "mar-b2b": "2026-12-07",
   "bra-b2b": "2026-12-07",
   "phl-b2b": "2026-12-07",
-  "idn-retail": "2026-12-07"
+  "idn-retail": "2026-12-07",
+  "qat-ecommerce": "2026-12-08",
+  "bhr-ecommerce": "2026-12-08",
+  "kwt-digital": "2026-12-08",
+  "kwt-ecommerce": "2026-12-08",
+  "bhr-digital": "2026-12-08",
+  "bhr-retail": "2026-12-08",
+  "qat-digital": "2026-12-08",
+  "qat-retail": "2026-12-08",
+  "qat-automation": "2026-12-08",
+  "kwt-retail": "2026-12-08",
+  "qat-b2b": "2026-12-08",
+  "bhr-automation": "2026-12-08"
  },
- "total_guides": 180,
- "updated": "2026-12-07 17:04 UTC",
+ "total_guides": 192,
+ "updated": "2026-12-08 05:43 UTC",
  "improvements": [
   {
-   "es": "Cobertura ampliada: Catar, Kuwait, Baréin",
-   "en": "Coverage expanded: Qatar, Kuwait, Bahrain"
+   "es": "Cobertura ampliada: Omán, Jordania, Túnez",
+   "en": "Coverage expanded: Oman, Jordan, Tunisia"
   },
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"
   }
  ],
- "countries_covered": 81,
- "queue_left": 21,
+ "countries_covered": 84,
+ "queue_left": 18,
  "latest_report": "guias/"
 }
