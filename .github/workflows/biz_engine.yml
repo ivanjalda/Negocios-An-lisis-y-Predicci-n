@@ -73,6 +73,22 @@ jobs:
         continue-on-error: true
         run: python scripts/landing_engine.py
 
+      - name: Motor 5 - mejora diaria aprendida de la competencia
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_CHAT: ${{ secrets.TELEGRAM_OWNER_CHAT }}
+        run: python scripts/competencia_diaria.py
+
+      - name: Accesibilidad y velocidad de las paginas
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_CHAT: ${{ secrets.TELEGRAM_OWNER_CHAT }}
+        run: |
+          python scripts/accesibilidad.py
+          python scripts/rendimiento.py
+
       - name: Publicacion diaria lista (con veto por Telegram)
         continue-on-error: true
         env:

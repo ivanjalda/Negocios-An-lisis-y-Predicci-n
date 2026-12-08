@@ -32,6 +32,8 @@ def load(name):
 
 
 G, M, B = load("corporate_guide.json"), load("market_intelligence.json"), load("business_guide.json")
+# Mejoras que el motor de competencia diaria (scripts/competencia_diaria.py) ha encendido y comprobado.
+MEJORAS = set((load("mejoras_landing.json") or {}).get("activas", []))
 e = html.escape
 
 # Hechos oficiales que no están en los datos diarios (con su fuente).
@@ -69,6 +71,7 @@ table{width:100%;border-collapse:collapse;background:var(--panel);border:1px sol
 .box{margin:24px 0;padding:18px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(120deg,#0f1a22,#121b14);display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .cta{display:inline-block;background:var(--accent);color:#04120d;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none}.cta.p{background:var(--gold);color:#1a1205}
 .small{font-size:13px}details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:10px}summary{cursor:pointer;font-weight:600}
+.toc{margin:18px 0}.toc ol{margin-top:6px}
 footer{border-top:1px solid var(--line);padding:22px clamp(16px,3vw,48px);color:var(--muted);font-size:13px}"""
 
 
@@ -103,6 +106,40 @@ def states_rows(lang):
                  (f"Informe anual {FLORIDA['annual']} (antes del 1 de mayo)" if es else f"Annual report {FLORIDA['annual']} (by May 1)"),
                  link(FLORIDA["src"], "↗")])
     return rows
+
+
+def breadcrumbs_ld(lang, h, url):
+    return json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "NichoPro", "item": f"{SITE}/?lang={lang}"},
+        {"@type": "ListItem", "position": 2, "name": T[lang]["guides"], "item": f"{SITE}/?lang={lang}#claves"},
+        {"@type": "ListItem", "position": 3, "name": h, "item": url}]}, ensure_ascii=False)
+
+
+def howto_ld(h, body):
+    pasos = [re.sub(r"<[^>]+>", " ", x) for x in re.findall(r"<li>(.*?)</li>", body.split("</ol>")[0], re.S)] if "<ol>" in body else []
+    pasos = [re.sub(r"\s+", " ", html.unescape(p)).strip(" ·↗") for p in pasos if p.strip()]
+    if len(pasos) < 3:
+        return ""
+    return json.dumps({"@context": "https://schema.org", "@type": "HowTo", "name": h,
+                       "step": [{"@type": "HowToStep", "position": i + 1, "text": t[:300]} for i, t in enumerate(pasos)]}, ensure_ascii=False)
+
+
+def add_toc(body, lang):
+    """Índice al principio con enlaces a cada sección (h2)."""
+    heads = re.findall(r"<h2>(.*?)</h2>", body)
+    if len(heads) < 2:
+        return body
+    for i, hd in enumerate(heads):
+        body = body.replace(f"<h2>{hd}</h2>", f'<h2 id="s{i + 1}">{hd}</h2>', 1)
+    t = "En esta guía" if lang == "es" else "In this guide"
+    return f'<nav class="c toc" aria-label="{t}"><strong>{t}</strong><ol>' + "".join(
+        f'<li><a href="#s{i + 1}">{re.sub(r"<[^>]+>", "", hd)}</a></li>' for i, hd in enumerate(heads)) + "</ol></nav>" + body
+
+
+def reading_time(body, lang):
+    words = len(re.sub(r"<[^>]+>", " ", body).split())
+    mins = max(1, round(words / 220))
+    return f"{mins} min de lectura" if lang == "es" else f"{mins} min read"
 
 
 def faq_ld(qas):
@@ -266,6 +303,16 @@ def page(lang, slug, other_slug, fn, related):
     other = "es" if lang == "en" else "en"
     h, d, body, qas, srcs = fn(lang)
     url = f"{SITE}/{lang}/{slug}.html"
+    extra_ld = ""
+    if "breadcrumbs" in MEJORAS:
+        extra_ld += f'<script type="application/ld+json">{breadcrumbs_ld(lang, h, url)}</script>\n'
+    if "howto" in MEJORAS:
+        hl = howto_ld(h, body)
+        if hl:
+            extra_ld += f'<script type="application/ld+json">{hl}</script>\n'
+    rt = f" · {reading_time(body, lang)}" if "reading_time" in MEJORAS else ""
+    if "toc" in MEJORAS:
+        body = add_toc(body, lang)
     alt = f"{SITE}/{other}/{other_slug}.html"
     srcs = [s for s in dict.fromkeys(srcs) if s]
     rel = "".join(f'<li><a href="{s}.html">{e(t)}</a></li>' for s, t in related if s != slug)
@@ -275,10 +322,11 @@ def page(lang, slug, other_slug, fn, related):
 <link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><meta property="og:type" content="article"><meta property="og:site_name" content="NichoPro">
 <meta property="og:title" content="{e(h)}"><meta property="og:description" content="{e(d)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/og-image.png"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{faq_ld(qas)}</script>
+{extra_ld}
 <script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": h, "inLanguage": lang, "dateModified": TODAY, "publisher": {"@type": "Organization", "name": "NichoPro", "legalName": "Community16 LLC", "logo": {"@type": "ImageObject", "url": SITE + "/assets/logo-512.png"}}}, ensure_ascii=False)}</script>
 <style>{CSS}</style></head><body>
 <header><a class="b" href="../?lang={lang}"><img src="../assets/logo.svg" alt="NichoPro">NichoPro</a><span><a href="../?lang={lang}#claves">{L['guides']}</a> · <a href="../?lang={lang}#planes">Premium</a> · <a href="../{other}/{other_slug}.html" hreflang="{other}">{L['other']}</a></span></header>
-<main><div class="k">NichoPro · {L['guides']}</div><h1>{e(h)}</h1><p class="lead">{e(d)}</p><p class="small m">{L['upd']}: {TODAY}</p>
+<main><div class="k">NichoPro · {L['guides']}</div><h1>{e(h)}</h1><p class="lead">{e(d)}</p><p class="small m">{L['upd']}: {TODAY}{rt}</p>
 {cta(L, lang)}{body}
 <h2>{L['faq']}</h2>{''.join(f'<details><summary>{e(q)}</summary><p class="m">{e(a)}</p></details>' for q, a in qas)}
 {cta(L, lang)}
