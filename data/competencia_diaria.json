@@ -1,0 +1,57 @@
+{
+ "competidores": {
+  "https://doola.com": {
+   "estado": "sin páginas comparables",
+   "paginas": {}
+  },
+  "https://www.firstbase.io": {
+   "estado": "leida",
+   "paginas": {
+    "best-state-to-form-llc": {
+     "senales": {
+      "breadcrumbs": false,
+      "howto": false,
+      "reading_time": false,
+      "toc": true
+     },
+     "url": "https://www.firstbase.io/blog/best-state-to-form-llc"
+    },
+    "florida-llc-miami": {
+     "senales": {
+      "breadcrumbs": false,
+      "howto": false,
+      "reading_time": false,
+      "toc": true
+     },
+     "url": "https://www.firstbase.io/business-name-search/florida"
+    }
+   }
+  },
+  "https://www.legalzoom.com": {
+   "estado": "sin páginas comparables",
+   "paginas": {}
+  },
+  "https://www.startupblink.com": {
+   "estado": "sin páginas comparables",
+   "paginas": {}
+  }
+ },
+ "cuantos_tienen_cada_senal": {
+  "breadcrumbs": 0,
+  "howto": 0,
+  "reading_time": 0,
+  "toc": 1
+ },
+ "generado": "2026-12-08T16:48:09+00:00",
+ "historial": [
+  {
+   "competidores_leidos": 1,
+   "dia": "2026-12-08",
+   "resultado": "solo 1 competidores legibles hoy (mínimo 3): no se cambia nada"
+  }
+ ],
+ "hoy": "solo 1 competidores legibles hoy (mínimo 3): no se cambia nada",
+ "negocio": "NichoPro",
+ "nota": "Solo se mide estructura pública (robots.txt respetado). No se copia contenido.",
+ "nuestras_mejoras_activas": []
+}
