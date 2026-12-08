@@ -1,0 +1,28 @@
+name: Guía LLC en PDF (producto de pago, no se publica en la web)
+
+# Monta la guía «How to Open a US LLC as a Non-Resident» en inglés y español con los datos
+# oficiales del día y la deja para descargar en esta ejecución (Actions > ejecución > Artifacts).
+# No se guarda en el repositorio ni en la web: se sube a Gumroad/Payhip cuando el dueño apruebe precio y altas.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 9 1 * *"   # el día 1 de cada mes, con los datos al día
+
+permissions:
+  contents: read
+
+jobs:
+  guia:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q reportlab
+      - run: python scripts/guia_llc_pdf.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nichopro-guia-llc
+          path: salida-guias/*.pdf
+          retention-days: 90
