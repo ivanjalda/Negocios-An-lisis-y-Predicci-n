@@ -57,7 +57,7 @@ def page(title, desc, body, depth=1):
 <header><a class="b" href="{pre}"><img src="{pre}assets/logo.svg" alt="">NichoPro</a><a href="{pre}informes/">Informes diarios</a></header>
 <main>{body}</main>
 <footer>© {NOW.year} Community16 LLC · NichoPro · <a href="{pre}legal.html">Aviso legal</a> · Datos: Banco Mundial / FMI. Información orientativa, no es asesoramiento.</footer>
-</body></html>"""
+<script src="../assistant.js" defer></script></body></html>"""
 
 
 def main():

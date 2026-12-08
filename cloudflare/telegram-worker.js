@@ -6,6 +6,7 @@
  *  - POST /tg    (webhook del bot): /start <código> une el chat del usuario con su correo.
  *                /plan muestra su plan · /stop deja de enviar · cualquier otro texto = atención al cliente:
  *                se le responde y se reenvía al Telegram del dueño (OWNER_CHAT).
+ *  - POST /chat {q,lang}: asistente Nico con IA gratuita de Cloudflare (solo temas de NichoPro).
  *  - POST /subscribe {email,lang}: registro gratis de la web (correo solo en KV privado) + aviso al dueño.
  *  - Botón «🚫 No publicar» de la publicación diaria (solo el dueño) · GET /veto/AAAA-MM-DD → «si»/«no».
  *  - Todos los días (cron): manda a cada usuario su informe privado.
@@ -137,6 +138,18 @@ async function daily(env) {
   if (env.OWNER_CHAT) await send(env, env.OWNER_CHAT, `✅ NichoPro: informes enviados hoy ${sent} (Premium ${prem}).`);
 }
 
+// Asistente Nico con IA (Cloudflare Workers AI, plan gratuito). Solo habla de NichoPro y nunca inventa cifras.
+const NICO = {
+  es: "Eres Nico, el asistente de NichoPro (nichopro.com, de Community16 LLC, Nuevo México, EE. UU.). Respondes en español, cercano y breve (máximo 4 frases). " +
+      "NichoPro ofrece: Índice de Viabilidad diario por país y sector con datos del Banco Mundial; guías para abrir empresa (LLC en EE. UU. siendo extranjero, mejor estado, Florida/Miami, Reino Unido, Estonia, España); qué vender online; noticias; plan de negocio automático; espacio gratis. " +
+      "Planes: Gratis y Premium (5 €/mes, informe diario por correo y Telegram, se cancela cuando quieras). " +
+      "Reglas: no inventes cifras, precios, plazos ni leyes; si no lo sabes, dilo y ofrece escribir a info@nichopro.com. No das asesoramiento legal, fiscal ni financiero: das información general y recomiendas un profesional. No hables de otros temas.",
+  en: "You are Nico, NichoPro's assistant (nichopro.com, by Community16 LLC, New Mexico, USA). Reply in English, warm and brief (max 4 sentences). " +
+      "NichoPro offers: a daily Viability Index by country and sector from World Bank data; guides to open a company (US LLC as a non-resident, best state, Florida/Miami, UK, Estonia, Spain); what to sell online; news; an automatic business plan; a free space. " +
+      "Plans: Free and Premium (€5/month, daily report by email and Telegram, cancel anytime). " +
+      "Rules: never invent figures, prices, deadlines or laws; if unsure, say so and offer info@nichopro.com. No legal, tax or financial advice: general information only, recommend a professional. Stay on topic.",
+};
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -147,6 +160,18 @@ export default {
       if (!/^[a-f0-9]{18}$/.test(b.code || "") || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(b.email || "")) return new Response("bad", { status: 400, headers: CORS });
       await env.USERS.put(`pend:${b.code}`, JSON.stringify({ email: b.email.toLowerCase(), lang: b.lang === "en" ? "en" : "es" }), { expirationTtl: 86400 });
       return new Response("ok", { headers: CORS });
+    }
+    if (req.method === "POST" && url.pathname === "/chat") {
+      const b = await req.json().catch(() => ({}));
+      const q = String(b.q || "").slice(0, 500).trim(), lang = b.lang === "en" ? "en" : "es";
+      if (!q || !env.AI) return new Response(JSON.stringify({ answer: null }), { headers: { ...CORS, "Content-Type": "application/json" } });
+      try {
+        const r = await env.AI.run("@cf/meta/llama-3.1-8b-instruct", { messages: [{ role: "system", content: NICO[lang] }, { role: "user", content: q }], max_tokens: 220 });
+        const answer = String((r && r.response) || "").trim().slice(0, 900) || null;
+        return new Response(JSON.stringify({ answer }), { headers: { ...CORS, "Content-Type": "application/json" } });
+      } catch (e) {
+        return new Response(JSON.stringify({ answer: null }), { headers: { ...CORS, "Content-Type": "application/json" } });
+      }
     }
     if (req.method === "POST" && url.pathname === "/subscribe") {
       // Registro gratis desde «Mi espacio»: guarda el correo en privado (KV) y avisa al dueño una vez.
