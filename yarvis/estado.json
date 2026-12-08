@@ -3,7 +3,7 @@
  "repo": "Negocios-An-lisis-y-Predicci-n",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-07T13:08:43+00:00",
+ "actualizado": "2026-12-08T04:19:00+00:00",
  "dominio": "nichopro.com",
  "web": {
   "responde": true,
@@ -21,7 +21,7 @@
  },
  "canales": {
   "stripe": true,
-  "meta": false,
+  "meta": true,
   "threads": false,
   "tiktok": false,
   "youtube": false,
@@ -41,38 +41,43 @@
   "director-yarvis.yml": [
    "11 */3 * * *"
   ],
+  "motores-diarios.yml": [
+   "43 6 * * *"
+  ],
   "noticias.yml": [
    "41 * * * *"
+  ],
+  "semanal.yml": [
+   "19 8 * * 1"
+  ],
+  "social-publicar.yml": [
+   "14 * * * *"
   ]
  },
  "ejecuciones": {
   "noticias.yml": {
    "resultado": "success",
-   "fecha": "2026-12-07T02:54:16Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T02:29:29Z",
+   "fecha": "2026-12-08T03:49:24Z",
    "fallos_recientes": 0
   },
   "autoreparacion.yml": {
    "resultado": "skipped",
-   "fecha": "2026-12-06T23:28:07Z",
+   "fecha": "2026-12-07T17:05:33Z",
    "fallos_recientes": 0
   },
   "biz_engine.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T23:28:03Z",
+   "fecha": "2026-12-07T17:05:27Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-07T13:08:50Z",
    "fallos_recientes": 0
   }
  },
  "problemas": [],
  "pendientes": [
-  {
-   "codigo": "meta",
-   "texto": "Falta publicación automática en Instagram y Facebook"
-  },
   {
    "codigo": "tiktok",
    "texto": "Falta publicación automática en TikTok"
