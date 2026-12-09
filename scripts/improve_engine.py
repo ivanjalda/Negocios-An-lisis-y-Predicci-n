@@ -47,13 +47,30 @@ main{padding:28px clamp(16px,3vw,48px) 60px}h1{font-size:clamp(26px,4vw,40px);li
 footer{border-top:1px solid var(--line);padding:22px clamp(16px,3vw,48px);color:var(--muted);font-size:13px}"""
 
 
-def page(title, desc, body, depth=1):
+def ld_json(title, desc, path):
+    """Datos para Google (WebPage + migas) de las páginas generadas."""
+    url = f"{SITE}/{path}"
+    sec = {"guias": ("Guías por país", f"{SITE}/guias/"), "informes": ("Informes diarios", f"{SITE}/informes/")}.get(path.split("/")[0])
+    crumbs = [{"@type": "ListItem", "position": 1, "name": "NichoPro", "item": f"{SITE}/"}]
+    if sec:
+        crumbs.append({"@type": "ListItem", "position": 2, "name": sec[0], "item": sec[1]})
+    if not path.endswith("/"):
+        crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": title, "item": url})
+    data = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebPage", "name": title, "description": desc, "url": url, "inLanguage": "es",
+         "isPartOf": {"@type": "WebSite", "name": "NichoPro", "url": f"{SITE}/"},
+         "publisher": {"@type": "Organization", "name": "NichoPro", "legalName": "Community16 LLC", "logo": f"{SITE}/assets/logo-512.png"}},
+        {"@type": "BreadcrumbList", "itemListElement": crumbs}]}
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
+def page(title, desc, body, depth=1, path=""):
     pre = "../" * depth
     return f"""<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)}</title><meta name="description" content="{escape(desc)}">
 <link rel="icon" type="image/svg+xml" href="{pre}assets/logo.svg"><meta property="og:title" content="{escape(title)}">
 <meta property="og:description" content="{escape(desc)}"><meta property="og:image" content="{SITE}/assets/og-image.png"><meta name="twitter:card" content="summary_large_image">
-<style>{CSS}</style></head><body>
+<style>{CSS}</style>{(f'<link rel="canonical" href="{SITE}/{path}">' + ld_json(title, desc, path)) if path else ""}</head><body>
 <header><a class="b" href="{pre}"><img src="{pre}assets/logo.svg" alt="">NichoPro</a><a href="{pre}informes/">Informes diarios</a></header>
 <main>{body}</main>
 <footer>© {NOW.year} Community16 LLC · NichoPro · <a href="{pre}legal.html">Aviso legal</a> · Datos: Banco Mundial / FMI. Información orientativa, no es asesoramiento.</footer>
@@ -116,7 +133,7 @@ def main():
             f'{mv}<h2>Noticias clave</h2><div class="c">{nrows or "<p class=m>Sin noticias</p>"}</div>'
             f'<a class="cta" href="../#planes">Recibe estas alertas cada mañana (Premium)</a>')
     with open(os.path.join(REP, f"{TODAY}.html"), "w", encoding="utf-8") as f:
-        f.write(page(title, desc, body))
+        f.write(page(title, desc, body, path=f"informes/{TODAY}.html"))
     improvements.append({"es": f"Nuevo informe publicado: informes/{TODAY}.html", "en": f"New report published: informes/{TODAY}.html"})
 
     # 4. Índice de informes
@@ -125,7 +142,7 @@ def main():
     with open(os.path.join(REP, "index.html"), "w", encoding="utf-8") as f:
         f.write(page("Informes diarios de oportunidades de negocio · NichoPro",
                      "Archivo de informes diarios con las mejores oportunidades de negocio por país y sector.",
-                     f'<div class="k">Archivo</div><h1>Informes diarios</h1><p class="m">{len(files)} informes publicados.</p><div class="c" style="margin-top:18px">{items}</div>'))
+                     f'<div class="k">Archivo</div><h1>Informes diarios</h1><p class="m">{len(files)} informes publicados.</p><div class="c" style="margin-top:18px">{items}</div>', path="informes/"))
 
     out = {"updated": NOW.strftime("%Y-%m-%d %H:%M UTC"), "reports": len(files), "history_days": len(days),
            "improvements": improvements, "latest_report": f"informes/{TODAY}.html"}
