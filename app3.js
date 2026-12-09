@@ -148,6 +148,14 @@ answer=function(text){const q=norm(text),es=lang==='es';let r=null;
   else if(/contact|hablar con|human|soporte|support|atencion al cliente|customer service/.test(q))r=es?`Escríbenos a ${mail}: respondemos personalmente.`:`Write to ${mail}: a person will reply.`;
   if(!r){_aiQ=text;return _ans(text)}
   say(esc(text),'u');setTimeout(()=>say(r),250)};
+Object.assign(T.es,{st_t:"De la idea a abrir tu negocio en 4 pasos",st1t:"Elige dónde y en qué sector",st1p:"Compara países y sectores con nuestro Índice de Viabilidad, calculado con datos oficiales.",st1b:"Ver el ranking",
+st2t:"Haz tu plan de negocio gratis",st2p:"Tu idea y tus números en un formulario: viabilidad, mejores países, estructura legal y plan de acción.",st2b:"Crear mi plan gratis",
+st3t:"Crea tu empresa",st3p:"LLC en EE. UU., S.L. en España, LTD en Reino Unido u OÜ en Estonia: pasos y formularios oficiales.",st3b:"Ver los pasos",
+st4t:"Elige qué vender y empieza",st4p:"Productos más demandados por país, cómo vender en Amazon y calculadora de beneficio.",st4b:"Ver productos"});
+Object.assign(T.en,{st_t:"From idea to open for business in 4 steps",st1t:"Choose where and in which sector",st1p:"Compare countries and sectors with our Viability Index, built on official data.",st1b:"See the ranking",
+st2t:"Build your business plan for free",st2p:"Your idea and your numbers in one form: viability, best countries, legal structure and action plan.",st2b:"Create my free plan",
+st3t:"Set up your company",st3p:"US LLC, Spanish S.L., UK LTD or Estonian OÜ: steps and official forms.",st3b:"See the steps",
+st4t:"Pick what to sell and start",st4p:"Most-demanded products by country, how to sell on Amazon and a profit calculator.",st4b:"See products"});
 SECTIONS.push('claves');
 const _ra3=renderAll;renderAll=function(){_ra3();renderKeys();renderOffer();renderTrust()};
 applyLang();

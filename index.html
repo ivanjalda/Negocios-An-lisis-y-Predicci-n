@@ -179,6 +179,7 @@ footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 
 .foot a{color:var(--muted)}
 .foot a:hover{color:var(--text)}
 .copy{margin-top:24px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12.5px}
+.st4{list-style:none;padding:0;margin:0}.st4 .card{display:flex;flex-direction:column;gap:8px}.st4 .card .btn{margin-top:auto;align-self:flex-start}
 @media (max-width:1100px){
   .hero{grid-template-columns:1fr}
   .g4,.stats{grid-template-columns:repeat(2,1fr)}
@@ -246,6 +247,15 @@ footer{border-top:1px solid var(--line);background:var(--panel2);padding:34px 0 
       <div id="podium"></div>
       <p class="small muted" style="margin-top:10px" id="podiumSrc"></p>
     </div>
+  </div>
+  <div class="block steps4">
+    <h2 data-i="st_t">De la idea a abrir tu negocio en 4 pasos</h2>
+    <ol class="grid g4 st4">
+      <li class="card"><div class="num">01</div><h3 data-i="st1t">Elige dónde y en qué sector</h3><p data-i="st1p">Compara países y sectores con nuestro Índice de Viabilidad, calculado con datos oficiales.</p><button class="btn primary" onclick="go('mercado')" data-i="st1b">Ver el ranking</button></li>
+      <li class="card"><div class="num">02</div><h3 data-i="st2t">Haz tu plan de negocio gratis</h3><p data-i="st2p">Tu idea y tus números en un formulario: viabilidad, mejores países, estructura legal y plan de acción.</p><button class="btn primary" onclick="go('plan')" data-i="st2b">Crear mi plan gratis</button></li>
+      <li class="card"><div class="num">03</div><h3 data-i="st3t">Crea tu empresa</h3><p data-i="st3p">LLC en EE. UU., S.L. en España, LTD en Reino Unido u OÜ en Estonia: pasos y formularios oficiales.</p><button class="btn primary" onclick="go('estructura','e-pasos')" data-i="st3b">Ver los pasos</button></li>
+      <li class="card"><div class="num">04</div><h3 data-i="st4t">Elige qué vender y empieza</h3><p data-i="st4p">Productos más demandados por país, cómo vender en Amazon y calculadora de beneficio.</p><button class="btn primary" onclick="go('productos')" data-i="st4b">Ver productos</button></li>
+    </ol>
   </div>
   <div class="stats">
     <div class="stat"><div class="v" id="stC">—</div><div class="l" data-i="s_c">Países analizados</div></div>
