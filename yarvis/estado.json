@@ -3,7 +3,7 @@
  "repo": "Negocios-An-lisis-y-Predicci-n",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-08T18:10:56+00:00",
+ "actualizado": "2026-12-09T03:45:47+00:00",
  "dominio": "nichopro.com",
  "web": {
   "responde": true,
@@ -60,12 +60,32 @@
  "ejecuciones": {
   "autoreparacion.yml": {
    "resultado": "skipped",
-   "fecha": "2026-12-08T16:48:58Z",
+   "fecha": "2026-12-09T02:46:02Z",
    "fallos_recientes": 0
   },
   "biz_engine.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T16:48:52Z",
+   "fecha": "2026-12-09T02:45:57Z",
+   "fallos_recientes": 0
+  },
+  "noticias.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T02:09:24Z",
+   "fallos_recientes": 0
+  },
+  "motores-diarios.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T19:03:27Z",
+   "fallos_recientes": 0
+  },
+  "social-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T18:24:30Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T18:11:03Z",
    "fallos_recientes": 0
   },
   "guia-pdf.yml": {
@@ -73,29 +93,9 @@
    "fecha": "2026-12-08T16:01:43Z",
    "fallos_recientes": 0
   },
-  "noticias.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T15:57:56Z",
-   "fallos_recientes": 0
-  },
   "semanal.yml": {
    "resultado": "success",
    "fecha": "2026-12-08T15:54:14Z",
-   "fallos_recientes": 0
-  },
-  "motores-diarios.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T15:54:10Z",
-   "fallos_recientes": 0
-  },
-  "social-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T06:06:12Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T04:19:08Z",
    "fallos_recientes": 0
   }
  },
