@@ -66,5 +66,6 @@
   "revisada_por_dueno": false,
   "empresa": "Community16 LLC",
   "contacto": "info@nichopro.com",
-  "redes_correo": "social@nichopro.com"
+  "redes_correo": "social@nichopro.com",
+  "publicar_redes": "auto_con_veto"
 }
