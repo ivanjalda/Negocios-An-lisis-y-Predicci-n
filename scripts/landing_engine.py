@@ -147,6 +147,21 @@ def faq_ld(qas):
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qas]}, ensure_ascii=False)
 
 
+def paso_d(txt, lang):
+    """Los pasos vienen de la web principal, donde hay pestañas. En una guía suelta
+    «la pestaña Jurisdicciones / Bancos y pagos» no existe: se cambia por un enlace real."""
+    es = lang == "es"
+    if "Jurisdic" in txt:
+        url = "mejor-estado-para-abrir-llc.html" if es else "best-state-to-form-llc.html"
+        return (f"Compara costes y requisitos en la guía <a href=\"{url}\">Mejor estado para abrir una LLC</a>." if es
+                else f"Compare costs and requirements in the guide <a href=\"{url}\">Best state to form an LLC</a>.")
+    if "Bancos y pagos" in txt or "Banking" in txt:
+        url = f"../?lang={lang}#estructura/e-bancos"
+        return (f"Consulta <a href=\"{url}\">Bancos y pagos</a> en Montar empresa." if es
+                else f"See <a href=\"{url}\">Banking &amp; payments</a> in Start a company.")
+    return e(txt)
+
+
 # ---------- Contenido de cada página ----------
 def p_llc(lang):
     es = lang == "es"
@@ -155,7 +170,7 @@ def p_llc(lang):
          else "Official steps, costs by state and how to get an EIN without a Social Security number.")
     steps = (B.get("company_setup") or [{}])
     us = next((s for s in steps if s.get("id") == "us-llc"), {})
-    li = "".join(f"<li><strong>{e(s.get(lang, ''))}</strong><br><span class='m'>{e(s.get('d_' + lang, ''))}</span></li>" for s in us.get("steps", []))
+    li = "".join(f"<li><strong>{e(s.get(lang, ''))}</strong><br><span class='m'>{paso_d(s.get('d_' + lang, ''), lang)}</span></li>" for s in us.get("steps", []))
     ein = (f"Sin SSN ni ITIN también puedes conseguir el EIN: en el formulario SS-4 escribes «Foreign» en la línea 7b y lo pides por teléfono, fax o correo (no en línea). Teléfono internacional del IRS: {IRS_PHONE}."
            if es else f"You can get an EIN without an SSN or ITIN: write “Foreign” on line 7b of Form SS-4 and apply by phone, fax or mail (not online). IRS international line: {IRS_PHONE}.")
     body = (f"<h2>{'Pasos' if es else 'Steps'}</h2><ol>{li}</ol>"
