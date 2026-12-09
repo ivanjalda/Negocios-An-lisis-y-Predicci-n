@@ -72,11 +72,28 @@ def save(name, obj):
         json.dump(obj, f, ensure_ascii=False, indent=1)
 
 
+def ld_json(title, desc, path):
+    """Datos para Google (WebPage + migas) de las páginas generadas."""
+    url = f"{SITE}/{path}"
+    sec = {"guias": ("Guías por país", f"{SITE}/guias/"), "informes": ("Informes diarios", f"{SITE}/informes/")}.get(path.split("/")[0])
+    crumbs = [{"@type": "ListItem", "position": 1, "name": "NichoPro", "item": f"{SITE}/"}]
+    if sec:
+        crumbs.append({"@type": "ListItem", "position": 2, "name": sec[0], "item": sec[1]})
+    if not path.endswith("/"):
+        crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": title, "item": url})
+    data = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebPage", "name": title, "description": desc, "url": url, "inLanguage": "es",
+         "isPartOf": {"@type": "WebSite", "name": "NichoPro", "url": f"{SITE}/"},
+         "publisher": {"@type": "Organization", "name": "NichoPro", "legalName": "Community16 LLC", "logo": f"{SITE}/assets/logo-512.png"}},
+        {"@type": "BreadcrumbList", "itemListElement": crumbs}]}
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
 def page(title, desc, body, canonical):
     return f"""<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="{SITE}/{canonical}">
 <link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}">
-<meta property="og:image" content="{SITE}/assets/og-image.png"><meta name="twitter:card" content="summary_large_image"><style>{CSS}</style></head><body>
+<meta property="og:image" content="{SITE}/assets/og-image.png"><meta name="twitter:card" content="summary_large_image"><style>{CSS}</style>{ld_json(title, desc, canonical)}</head><body>
 <header><a class="b" href="../"><img src="../assets/logo.svg" alt="">NichoPro</a><span><a href="../guias/">Guías por país</a> · <a href="../informes/">Informes diarios</a> · <a href="../#plan">Plan de negocio</a></span></header>
 <main>{body}</main>
 <footer>© {NOW.year} Community16 LLC · NichoPro · <a href="../legal.html">Aviso legal</a> · Datos oficiales del Banco Mundial. Información orientativa, no es asesoramiento.</footer><script src="../assistant.js" defer></script></body></html>"""
