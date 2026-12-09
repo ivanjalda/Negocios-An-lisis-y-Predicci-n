@@ -1,0 +1,23 @@
+{
+ "estado": "aviso",
+ "resumen": "Correo diario: 2 carencias legales",
+ "detalle": [
+  [
+   "data/email_preview.html",
+   "baja/unsubscribe"
+  ],
+  [
+   "data/email_preview_en.html",
+   "baja/unsubscribe"
+  ]
+ ],
+ "acciones": [
+  "Añadir al correo: baja/unsubscribe"
+ ],
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Cumplimiento y Fuentes",
+ "motor": "email_preview_calidad",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Atlas · NichoPro, Cumplimiento y Fuentes"
+}

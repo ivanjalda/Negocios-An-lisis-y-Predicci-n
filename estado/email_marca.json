@@ -1,0 +1,16 @@
+{
+ "estado": "aviso",
+ "resumen": "Correos visibles: {'info@nichopro.com': 36, 'community16jalda@gmail.com': 7} · personales en páginas: 7",
+ "acciones": [
+  "Cambiar el correo personal por info@nichopro.com en index.html"
+ ],
+ "dueno": [
+  "Aparece un gmail personal en index.html: debe ser info@nichopro.com"
+ ],
+ "segundos": 0.3,
+ "ventas": false,
+ "rol": "Cumplimiento y Fuentes",
+ "motor": "email_marca",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Atlas · NichoPro, Cumplimiento y Fuentes"
+}

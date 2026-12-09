@@ -1,0 +1,47 @@
+{
+ "estado": "aviso",
+ "resumen": "244 páginas sin hreflang · 2 hreflang a páginas inexistentes",
+ "acciones": [
+  "Añadir hreflang a legal.html"
+ ],
+ "detalle": {
+  "sin": [
+   "legal.html",
+   "guias/kwt-digital.html",
+   "guias/isl-automation.html",
+   "guias/isl-digital.html",
+   "guias/usa-ecommerce.html",
+   "guias/are-b2b.html",
+   "guias/isr-b2b.html",
+   "guias/nld-b2b.html",
+   "guias/qat-automation.html",
+   "guias/isr-ecommerce.html",
+   "guias/swe-ecommerce.html",
+   "guias/fin-digital.html",
+   "guias/lva-digital.html",
+   "guias/deu-automation.html",
+   "guias/deu-retail.html",
+   "guias/grc-ecommerce.html",
+   "guias/che-digital.html",
+   "guias/hrv-automation.html",
+   "guias/geo-digital.html",
+   "guias/mlt-automation.html"
+  ],
+  "rotos": [
+   [
+    "index.html",
+    "https://nichopro.com/?lang=es"
+   ],
+   [
+    "index.html",
+    "https://nichopro.com/?lang=en"
+   ]
+  ]
+ },
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Jefa de SEO y Guías por País",
+ "motor": "i18n_pares",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
+}

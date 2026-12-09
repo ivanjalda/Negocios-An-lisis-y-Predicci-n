@@ -1,0 +1,3 @@
+{"firma": "— Equipo Atlas · NichoPro", "min_motores_por_area": 3,
+ "ideas_extra": [{"area": "Ventas y conversión", "id": "cuestionario_pais", "idea": "Cuestionario de 5 preguntas que recomiende 3 países según el perfil del emprendedor y capture el email"}],
+ "obligatorias": [{"palabra": "asesoramiento|cumplimiento_llc", "area": "Calidad y cumplimiento", "id": "aviso_no_asesoramiento", "idea": "Vigilar el aviso de no asesoramiento legal/fiscal en cada guía"}]}

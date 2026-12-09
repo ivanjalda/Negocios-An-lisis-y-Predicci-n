@@ -1,0 +1,15 @@
+{
+ "estado": "aviso",
+ "resumen": "263 imágenes · 263 sin ancho/alto · 260 sin carga diferida",
+ "metricas": {
+  "imagenes": 263,
+  "sin_dimensiones": 263,
+  "sin_lazy": 260
+ },
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Ingeniería Web",
+ "motor": "dimensiones_imagen",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Atlas · NichoPro, Ingeniería Web"
+}

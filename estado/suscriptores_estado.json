@@ -1,0 +1,13 @@
+{
+ "estado": "aviso",
+ "resumen": "Suscriptores: modo seco · falta BREVO_API_KEY",
+ "dueno": [
+  "Completar la conexión de altas (Brevo) para empezar a contar suscriptores reales"
+ ],
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Email y Telegram",
+ "motor": "suscriptores_estado",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Atlas · NichoPro, Responsable de Email y Telegram"
+}

@@ -1,0 +1,24 @@
+{
+ "estado": "ok",
+ "resumen": "9 páginas clave puntuadas; la más floja: en/best-countries-to-start-a-business.html (88/100)",
+ "acciones": [
+  "Mejorar en/best-countries-to-start-a-business.html: falta aviso"
+ ],
+ "metricas": {
+  "en/best-countries-to-start-a-business.html": 88,
+  "en/best-state-to-form-llc.html": 88,
+  "en/sell-on-amazon-us-from-abroad.html": 88,
+  "en/us-llc-non-resident.html": 88,
+  "index.html": 88,
+  "es/llc-estados-unidos-extranjero.html": 100,
+  "es/mejor-estado-para-abrir-llc.html": 100,
+  "es/mejores-paises-para-emprender.html": 100,
+  "es/vender-en-amazon-usa-desde-fuera.html": 100
+ },
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Analista de Conversión",
+ "motor": "cro_paginas",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Atlas · NichoPro, Analista de Conversión"
+}

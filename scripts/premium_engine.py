@@ -108,7 +108,7 @@ def build(lang, name):
 {tg_html}
 <p style="text-align:center;margin:20px 0"><a href="{report}" style="background:#2fd4a7;color:#04120d;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:700">{L("Ver el informe completo", "See the full report")}</a></p>
 </div><div style="background:#eef2f7;padding:16px 24px;color:#5b6b7f;font-size:12px">Community16 LLC · Albuquerque, New Mexico, USA · {L("Información orientativa, no es asesoramiento.", "For guidance only, not advice.")}
-{L("Para cancelar o cambiar tu suscripción escribe a", "To cancel or change your subscription write to")} community16jalda@gmail.com</div></div></div>"""
+{L("Para cancelar o cambiar tu suscripción escribe a", "To cancel or change your subscription write to")} info@nichopro.com</div></div></div>"""
     subject = L(f"NichoPro · Oportunidades del {NOW:%d/%m/%Y}", f"NichoPro · Opportunities for {NOW:%m/%d/%Y}")
     return subject, html
 

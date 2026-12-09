@@ -1,0 +1,136 @@
+{
+ "estado": "aviso",
+ "resumen": "259 páginas revisadas · 237 avisos de longitud/vacíos · 0 títulos duplicados",
+ "acciones": [],
+ "detalle": {
+  "problemas": [
+   [
+    "guias/kwt-digital.html",
+    "título largo (85)"
+   ],
+   [
+    "guias/isl-automation.html",
+    "título largo (82)"
+   ],
+   [
+    "guias/isl-digital.html",
+    "título largo (87)"
+   ],
+   [
+    "guias/usa-ecommerce.html",
+    "título largo (94)"
+   ],
+   [
+    "guias/are-b2b.html",
+    "título largo (95)"
+   ],
+   [
+    "guias/isr-b2b.html",
+    "título largo (79)"
+   ],
+   [
+    "guias/nld-b2b.html",
+    "título largo (85)"
+   ],
+   [
+    "guias/qat-automation.html",
+    "título largo (79)"
+   ],
+   [
+    "guias/isr-ecommerce.html",
+    "título largo (86)"
+   ],
+   [
+    "guias/swe-ecommerce.html",
+    "título largo (86)"
+   ],
+   [
+    "guias/fin-digital.html",
+    "título largo (88)"
+   ],
+   [
+    "guias/lva-digital.html",
+    "título largo (86)"
+   ],
+   [
+    "guias/deu-automation.html",
+    "título largo (82)"
+   ],
+   [
+    "guias/deu-retail.html",
+    "título largo (82)"
+   ],
+   [
+    "guias/grc-ecommerce.html",
+    "título largo (86)"
+   ],
+   [
+    "guias/che-digital.html",
+    "título largo (84)"
+   ],
+   [
+    "guias/hrv-automation.html",
+    "título largo (81)"
+   ],
+   [
+    "guias/geo-digital.html",
+    "título largo (86)"
+   ],
+   [
+    "guias/mlt-automation.html",
+    "título largo (79)"
+   ],
+   [
+    "guias/nor-b2b.html",
+    "título largo (80)"
+   ],
+   [
+    "guias/omn-digital.html",
+    "título largo (83)"
+   ],
+   [
+    "guias/deu-digital.html",
+    "título largo (87)"
+   ],
+   [
+    "guias/irl-digital.html",
+    "título largo (86)"
+   ],
+   [
+    "guias/bhr-b2b.html",
+    "título largo (79)"
+   ],
+   [
+    "guias/sau-retail.html",
+    "título largo (86)"
+   ],
+   [
+    "guias/ita-ecommerce.html",
+    "título largo (86)"
+   ],
+   [
+    "guias/cyp-automation.html",
+    "título largo (80)"
+   ],
+   [
+    "guias/nld-automation.html",
+    "título largo (86)"
+   ],
+   [
+    "guias/kor-ecommerce.html",
+    "título largo (93)"
+   ],
+   [
+    "guias/irl-retail.html",
+    "título largo (81)"
+   ]
+  ],
+  "duplicados": []
+ },
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Jefa de SEO y Guías por País",
+ "motor": "titulos_meta",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
+}

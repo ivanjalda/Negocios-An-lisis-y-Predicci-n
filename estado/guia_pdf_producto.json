@@ -1,0 +1,13 @@
+{
+ "resumen": "Ficha de producto de la guía LLC (6 jurisdicciones)",
+ "dueno": [
+  "Decidir si se vende la guía LLC en PDF y a qué precio (propuestas/guia_pdf_producto.md)"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Jefe de Suscripciones Premium",
+ "motor": "guia_pdf_producto",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Atlas · NichoPro, Jefe de Suscripciones Premium"
+}

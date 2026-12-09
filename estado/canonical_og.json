@@ -1,0 +1,35 @@
+{
+ "estado": "ok",
+ "resumen": "11 carencias de compartición en 259 páginas: {'og:title': 3, 'og:image': 3, 'twitter:card': 3, 'canonical': 2}",
+ "acciones": [
+  "Añadir og:title a legal.html",
+  "Añadir og:image a legal.html"
+ ],
+ "detalle": {
+  "og:title": [
+   "legal.html",
+   "data/email_preview_en.html",
+   "data/email_preview.html"
+  ],
+  "og:image": [
+   "legal.html",
+   "data/email_preview_en.html",
+   "data/email_preview.html"
+  ],
+  "twitter:card": [
+   "legal.html",
+   "data/email_preview_en.html",
+   "data/email_preview.html"
+  ],
+  "canonical": [
+   "data/email_preview_en.html",
+   "data/email_preview.html"
+  ]
+ },
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Jefa de SEO y Guías por País",
+ "motor": "canonical_og",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
+}

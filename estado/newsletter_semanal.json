@@ -1,0 +1,13 @@
+{
+ "resumen": "Boletín semanal (plantilla) con Dinamarca baja en el ranking (de 73.8 a 73.7 puntos); Países Bajos baja en el ranking (de 69.5 a 69.6 puntos); Suiza baja en el ranking (de 74.9 a 75.0 puntos)",
+ "acciones": [
+  "Aprobar y programar el boletín en Brevo"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Email y Telegram",
+ "motor": "newsletter_semanal",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Atlas · NichoPro, Responsable de Email y Telegram"
+}
