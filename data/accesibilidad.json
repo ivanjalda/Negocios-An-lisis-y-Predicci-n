@@ -1,12 +1,8 @@
 {
  "arreglos_hoy": 0,
- "generado": "2026-12-08T16:48:09+00:00",
+ "generado": "2026-12-09T02:45:13+00:00",
  "negocio": "NichoPro",
- "paginas": 232,
- "pendientes": {
-  "legal.html": [
-   "2 títulos H1"
-  ]
- },
- "puntuacion": 99.6
+ "paginas": 245,
+ "pendientes": {},
+ "puntuacion": 100.0
 }

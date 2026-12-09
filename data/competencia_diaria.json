@@ -1,8 +1,77 @@
 {
  "competidores": {
   "https://doola.com": {
-   "estado": "sin páginas comparables",
-   "paginas": {}
+   "estado": "leida",
+   "paginas": {
+    "best-state-to-form-llc": {
+     "senales": {
+      "breadcrumbs": false,
+      "howto": false,
+      "reading_time": true,
+      "toc": true
+     },
+     "url": "https://www.doola.com/blog/best-state-to-start-an-llc/"
+    },
+    "florida-llc-miami": {
+     "senales": {
+      "breadcrumbs": false,
+      "howto": false,
+      "reading_time": false,
+      "toc": true
+     },
+     "url": "https://www.doola.com/llc/florida/"
+    },
+    "us-llc-non-resident": {
+     "senales": {
+      "breadcrumbs": false,
+      "howto": false,
+      "reading_time": true,
+      "toc": true
+     },
+     "url": "https://www.doola.com/blog/what-non-us-residents-and-international-entrepreneurs-should-know-about-delaware-llc-formation/"
+    },
+    "what-to-sell-online": {
+     "senales": {
+      "breadcrumbs": false,
+      "howto": false,
+      "reading_time": false,
+      "toc": false
+     },
+     "url": "https://www.doola.com/products/"
+    }
+   }
+  },
+  "https://www.bizee.com": {
+   "estado": "leida",
+   "paginas": {
+    "best-state-to-form-llc": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": true
+     },
+     "url": "https://bizee.com/llc-guides/best-state-to-form-an-llc"
+    },
+    "florida-llc-miami": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": true
+     },
+     "url": "https://bizee.com/llc/florida"
+    },
+    "us-llc-non-resident": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": true
+     },
+     "url": "https://bizee.com/llc-guides/can-non-us-residents-be-llc-members"
+    }
+   }
   },
   "https://www.firstbase.io": {
    "estado": "leida",
@@ -24,33 +93,199 @@
       "toc": true
      },
      "url": "https://www.firstbase.io/business-name-search/florida"
+    },
+    "us-llc-non-resident": {
+     "senales": {
+      "breadcrumbs": false,
+      "howto": false,
+      "reading_time": false,
+      "toc": true
+     },
+     "url": "https://www.firstbase.io/blog/everything-you-need-to-know-about-foreign-owned-llcs"
     }
    }
   },
   "https://www.legalzoom.com": {
-   "estado": "sin páginas comparables",
-   "paginas": {}
+   "estado": "leida",
+   "paginas": {
+    "best-state-to-form-llc": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": true
+     },
+     "url": "https://www.legalzoom.com/articles/which-state-should-you-file-your-llc-in"
+    },
+    "florida-llc-miami": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": false
+     },
+     "url": "https://www.legalzoom.com/attorneys/florida/all/all"
+    },
+    "us-llc-non-resident": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": true
+     },
+     "url": "https://www.legalzoom.com/articles/what-is-a-foreign-llc"
+    },
+    "what-to-sell-online": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": false
+     },
+     "url": "https://www.legalzoom.com/ai/capabilities/knowledge-and-products"
+    }
+   }
+  },
+  "https://www.llcuniversity.com": {
+   "estado": "leida",
+   "paginas": {
+    "best-state-to-form-llc": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": true
+     },
+     "url": "https://www.llcuniversity.com/best-state-to-form-an-llc/"
+    },
+    "florida-llc-miami": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": true
+     },
+     "url": "https://www.llcuniversity.com/florida-llc/"
+    },
+    "us-llc-non-resident": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": true
+     },
+     "url": "https://www.llcuniversity.com/foreigners/open-us-bank-account-llc-non-resident/"
+    }
+   }
+  },
+  "https://www.northwestregisteredagent.com": {
+   "estado": "leida",
+   "paginas": {
+    "best-state-to-form-llc": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": false
+     },
+     "url": "https://www.northwestregisteredagent.com/llc/best-states"
+    },
+    "florida-llc-miami": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": false
+     },
+     "url": "https://www.northwestregisteredagent.com/dba/florida"
+    },
+    "us-llc-non-resident": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": true,
+      "reading_time": false,
+      "toc": true
+     },
+     "url": "https://www.northwestregisteredagent.com/llc/guam/foreign-registration"
+    }
+   }
   },
   "https://www.startupblink.com": {
-   "estado": "sin páginas comparables",
-   "paginas": {}
+   "estado": "leida",
+   "paginas": {
+    "best-state-to-form-llc": {
+     "senales": {
+      "breadcrumbs": false,
+      "howto": false,
+      "reading_time": false,
+      "toc": false
+     },
+     "url": "https://www.startupblink.com/top-exits/united-states"
+    }
+   }
+  },
+  "https://www.zenbusiness.com": {
+   "estado": "leida",
+   "paginas": {
+    "best-state-to-form-llc": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": true
+     },
+     "url": "https://www.zenbusiness.com/best-state-to-form-llc/"
+    },
+    "florida-llc-miami": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": true,
+      "reading_time": false,
+      "toc": true
+     },
+     "url": "https://www.zenbusiness.com/florida-llc/"
+    },
+    "us-llc-non-resident": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": true
+     },
+     "url": "https://www.zenbusiness.com/foreign-llc/"
+    },
+    "what-to-sell-online": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": false
+     },
+     "url": "https://www.zenbusiness.com/pricing-products/"
+    }
+   }
   }
  },
  "cuantos_tienen_cada_senal": {
-  "breadcrumbs": 0,
-  "howto": 0,
-  "reading_time": 0,
-  "toc": 1
+  "breadcrumbs": 5,
+  "howto": 2,
+  "reading_time": 1,
+  "toc": 7
  },
- "generado": "2026-12-08T16:48:09+00:00",
+ "generado": "2026-12-09T02:45:13+00:00",
  "historial": [
   {
    "competidores_leidos": 1,
    "dia": "2026-12-08",
    "resultado": "solo 1 competidores legibles hoy (mínimo 3): no se cambia nada"
+  },
+  {
+   "competidores_leidos": 8,
+   "dia": "2026-12-09",
+   "resultado": "índice al principio de cada guía: la comprobación falló y se ha vuelto atrás"
   }
  ],
- "hoy": "solo 1 competidores legibles hoy (mínimo 3): no se cambia nada",
+ "hoy": "índice al principio de cada guía: la comprobación falló y se ha vuelto atrás",
  "negocio": "NichoPro",
  "nota": "Solo se mide estructura pública (robots.txt respetado). No se copia contenido.",
  "nuestras_mejoras_activas": []

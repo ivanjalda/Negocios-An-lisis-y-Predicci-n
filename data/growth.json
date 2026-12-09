@@ -203,17 +203,33 @@
   "cyp-automation": "2026-12-08",
   "lux-b2b": "2026-12-08",
   "ltu-automation": "2026-12-08",
-  "cyp-retail": "2026-12-08"
+  "cyp-retail": "2026-12-08",
+  "fin-automation": "2026-12-09",
+  "slv-retail": "2026-12-09",
+  "svn-ecommerce": "2026-12-09",
+  "svn-digital": "2026-12-09",
+  "fra-digital": "2026-12-09",
+  "hrv-automation": "2026-12-09",
+  "irl-retail": "2026-12-09",
+  "pol-retail": "2026-12-09",
+  "prt-b2b": "2026-12-09",
+  "cri-automation": "2026-12-09",
+  "bra-retail": "2026-12-09",
+  "tur-automation": "2026-12-09"
  },
- "total_guides": 204,
- "updated": "2026-12-08 16:48 UTC",
+ "total_guides": 216,
+ "updated": "2026-12-09 02:44 UTC",
  "improvements": [
+  {
+   "es": "Cobertura ampliada: Argelia, Ghana, Costa de Marfil",
+   "en": "Coverage expanded: Algeria, Ghana, Cote d'Ivoire"
+  },
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"
   }
  ],
- "countries_covered": 84,
- "queue_left": 18,
+ "countries_covered": 87,
+ "queue_left": 15,
  "latest_report": "guias/"
 }

@@ -209,6 +209,27 @@
    "en": "Tunisia",
    "region": "Oriente Medio y África",
    "since": "2026-12-08"
+  },
+  {
+   "iso": "DZA",
+   "es": "Argelia",
+   "en": "Algeria",
+   "region": "Oriente Medio y África",
+   "since": "2026-12-09"
+  },
+  {
+   "iso": "GHA",
+   "es": "Ghana",
+   "en": "Ghana",
+   "region": "Oriente Medio y África",
+   "since": "2026-12-09"
+  },
+  {
+   "iso": "CIV",
+   "es": "Costa de Marfil",
+   "en": "Cote d'Ivoire",
+   "region": "Oriente Medio y África",
+   "since": "2026-12-09"
   }
  ]
 }
