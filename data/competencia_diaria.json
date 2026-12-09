@@ -215,12 +215,30 @@
    "paginas": {
     "best-state-to-form-llc": {
      "senales": {
-      "breadcrumbs": false,
+      "breadcrumbs": true,
       "howto": false,
       "reading_time": false,
       "toc": false
      },
-     "url": "https://www.startupblink.com/top-exits/united-states"
+     "url": "https://www.startupblink.com/corporate/allstate"
+    },
+    "us-llc-non-resident": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": false
+     },
+     "url": "https://www.startupblink.com/corporate/psa-international"
+    },
+    "what-to-sell-online": {
+     "senales": {
+      "breadcrumbs": true,
+      "howto": false,
+      "reading_time": false,
+      "toc": false
+     },
+     "url": "https://www.startupblink.com/corporate/air-products"
     }
    }
   },
@@ -267,12 +285,12 @@
   }
  },
  "cuantos_tienen_cada_senal": {
-  "breadcrumbs": 5,
+  "breadcrumbs": 6,
   "howto": 2,
   "reading_time": 1,
   "toc": 7
  },
- "generado": "2026-12-09T02:45:13+00:00",
+ "generado": "2026-12-09T19:04:40+00:00",
  "historial": [
   {
    "competidores_leidos": 1,
@@ -282,11 +300,13 @@
   {
    "competidores_leidos": 8,
    "dia": "2026-12-09",
-   "resultado": "índice al principio de cada guía: la comprobación falló y se ha vuelto atrás"
+   "resultado": "aplicada y comprobada: índice al principio de cada guía (la tienen 7 de 8 competidores)"
   }
  ],
- "hoy": "índice al principio de cada guía: la comprobación falló y se ha vuelto atrás",
+ "hoy": "aplicada y comprobada: índice al principio de cada guía (la tienen 7 de 8 competidores)",
  "negocio": "NichoPro",
  "nota": "Solo se mide estructura pública (robots.txt respetado). No se copia contenido.",
- "nuestras_mejoras_activas": []
+ "nuestras_mejoras_activas": [
+  "toc"
+ ]
 }
