@@ -313,7 +313,7 @@ async function loadData(){[M,G,N]=await Promise.all([getJSON('data/market_intell
 }
 document.getElementById('year').textContent=new Date().getFullYear();
 applyTheme();applyLang();
-go(location.hash.replace('#','')||'inicio',null,false);
+{const [h,sb]=location.hash.replace('#','').split('/');go(h||'inicio',sb||null,false);}
 premiumReturn();
 setInterval(renderClocks,15000);
 loadData();
