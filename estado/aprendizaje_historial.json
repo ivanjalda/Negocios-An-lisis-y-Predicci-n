@@ -17,7 +17,7 @@
    {
     "f": "2026-12-09",
     "e": "ok",
-    "s": 3.6,
+    "s": 1.4,
     "a": 0,
     "h": "d55c2f3845",
     "v": 0,
@@ -116,7 +116,7 @@
    {
     "f": "2026-12-09",
     "e": "ok",
-    "s": 0.3,
+    "s": 0.4,
     "a": 0,
     "h": "df488ffcef",
     "v": 0,
@@ -171,7 +171,7 @@
    {
     "f": "2026-12-09",
     "e": "ok",
-    "s": 0.1,
+    "s": 0.0,
     "a": 1,
     "h": "ccebfd085d",
     "v": 0,
@@ -215,7 +215,7 @@
    {
     "f": "2026-12-09",
     "e": "ok",
-    "s": 0.1,
+    "s": 0.0,
     "a": 0,
     "h": "7394927516",
     "v": 0,
@@ -280,12 +280,12 @@
   "email_marca": [
    {
     "f": "2026-12-09",
-    "e": "aviso",
-    "s": 0.3,
-    "a": 1,
-    "h": "205c4c40d5",
+    "e": "ok",
+    "s": 0.4,
+    "a": 0,
+    "h": "0b34949cea",
     "v": 0,
-    "r": "Correos visibles: {'info@nichopro.com': 36, 'community16jalda@gmail.com': 7} · personales en páginas: 7"
+    "r": "Correos visibles: {'info@nichopro.com': 43} · personales en páginas: 0"
    }
   ],
   "email_preview_calidad": [
@@ -314,7 +314,7 @@
    {
     "f": "2026-12-09",
     "e": "aviso",
-    "s": 0.0,
+    "s": 0.1,
     "a": 1,
     "h": "5ada28cf99",
     "v": 0,
@@ -336,7 +336,7 @@
    {
     "f": "2026-12-09",
     "e": "ok",
-    "s": 0.5,
+    "s": 0.7,
     "a": 0,
     "h": "81b5a89a94",
     "v": 0,
@@ -413,7 +413,7 @@
    {
     "f": "2026-12-09",
     "e": "ok",
-    "s": 0.2,
+    "s": 0.0,
     "a": 0,
     "h": "fcb3713911",
     "v": 0,
@@ -457,7 +457,7 @@
    {
     "f": "2026-12-09",
     "e": "ok",
-    "s": 0.2,
+    "s": 0.3,
     "a": 1,
     "h": "75cd688dba",
     "v": 0,
@@ -514,9 +514,9 @@
     "e": "ok",
     "s": 0.0,
     "a": 0,
-    "h": "d7f9ab6dd9",
+    "h": "16e8e919d6",
     "v": 1,
-    "r": "llms.txt publicado/actualizado con 25 páginas clave"
+    "r": "llms.txt al día con 25 páginas clave"
    }
   ],
   "mapa_enlaces_internos": [
@@ -644,7 +644,7 @@
    {
     "f": "2026-12-09",
     "e": "ok",
-    "s": 0.8,
+    "s": 0.3,
     "a": 0,
     "h": "5647038504",
     "v": 0,
@@ -754,7 +754,7 @@
    {
     "f": "2026-12-09",
     "e": "ok",
-    "s": 0.1,
+    "s": 0.0,
     "a": 0,
     "h": "8d8f805f64",
     "v": 0,
@@ -765,11 +765,11 @@
    {
     "f": "2026-12-09",
     "e": "aviso",
-    "s": 1.0,
+    "s": 1.1,
     "a": 1,
-    "h": "41306df4bd",
+    "h": "9e7fac18bc",
     "v": 0,
-    "r": "5 archivos con posibles secretos o correos personales (valores NO mostrados)"
+    "r": "2 archivos con posibles secretos o correos personales (valores NO mostrados)"
    }
   ],
   "sectores_balance": [
@@ -799,21 +799,21 @@
     "f": "2026-12-09",
     "e": "ok",
     "s": 0.6,
-    "a": 1,
-    "h": "7890dc92fc",
+    "a": 0,
+    "h": "d51b81c938",
     "v": 1,
-    "r": "257 URLs en sitemap · 2 páginas del repo sin entrada · 0 entradas sin archivo · robots ok"
+    "r": "259 URLs en sitemap · 0 páginas del repo sin entrada · 0 entradas sin archivo · robots ok"
    }
   ],
   "sitemap_reparar": [
    {
     "f": "2026-12-09",
     "e": "ok",
-    "s": 0.5,
+    "s": 0.0,
     "a": 0,
-    "h": "06f434807e",
+    "h": "64bf7d9021",
     "v": 1,
-    "r": "2 páginas añadidas al sitemap"
+    "r": "Sitemap completo"
    }
   ],
   "subidas_bajadas": [
@@ -863,12 +863,12 @@
   "uptime_urls": [
    {
     "f": "2026-12-09",
-    "e": "aviso",
-    "s": 2.4,
-    "a": 1,
-    "h": "593c8bffc1",
+    "e": "ok",
+    "s": 1.2,
+    "a": 0,
+    "h": "5815e38079",
     "v": 0,
-    "r": "0/8 direcciones responden 200 · fallan: https://nichopro.com/, https://nichopro.com/es/mejores-paises-para-emprender.html, https://nichopro."
+    "r": "8/8 direcciones responden 200"
    }
   ],
   "x_hilos": [

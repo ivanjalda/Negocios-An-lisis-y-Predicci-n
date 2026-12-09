@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "resumen": "1 reformas/sustituciones propuestas · 2 motores nuevos propuestos para huecos (nada se aplica solo)",
+ "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
   {
    "unidad": "biz_engine.yml",
@@ -9,50 +9,28 @@
    "area": "Datos y producto",
    "punto_flojo": "valor",
    "reforma": "Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.",
-   "sustitutos": [
-    {
-     "id": "fuente_alternativa",
-     "idea": "Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias"
-    },
-    {
-     "id": "cuadro_de_mando_datos",
-     "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
-    }
-   ],
+   "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
  ],
- "huecos": [
-  {
-   "area": "Datos y producto",
-   "motores_actuales": 2,
-   "id": "fuente_alternativa",
-   "idea": "Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias"
-  },
-  {
-   "area": "Datos y producto",
-   "motores_actuales": 2,
-   "id": "cuadro_de_mando_datos",
-   "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
-  }
- ],
+ "huecos": [],
  "cobertura_por_area": {
-  "SEO y páginas nuevas": 24,
-  "Ventas y conversión": 11,
-  "Captación por email": 15,
-  "Redes sociales": 18,
-  "Marketplaces y afiliados": 12,
-  "Comunidad y soporte": 7,
-  "Datos y producto": 2,
-  "Calidad y cumplimiento": 19,
-  "Fiabilidad y coste": 96,
-  "Analítica y competencia": 7,
-  "Retención y recuperación": 6,
-  "Mercados e idiomas": 8
+  "SEO y páginas nuevas": 53,
+  "Ventas y conversión": 32,
+  "Captación por email": 26,
+  "Redes sociales": 36,
+  "Marketplaces y afiliados": 21,
+  "Comunidad y soporte": 19,
+  "Datos y producto": 42,
+  "Calidad y cumplimiento": 54,
+  "Fiabilidad y coste": 136,
+  "Analítica y competencia": 16,
+  "Retención y recuperación": 10,
+  "Mercados e idiomas": 18
  },
  "solo_propone": true,
  "acciones": [
-  "Revisar propuestas/evolucion.md: 1 sustituciones y 2 motores nuevos"
+  "Revisar propuestas/evolucion.md: 1 sustituciones y 0 motores nuevos"
  ],
  "segundos": 0.0,
  "ventas": false,

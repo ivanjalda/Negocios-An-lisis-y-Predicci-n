@@ -11,15 +11,15 @@
    "salto de nivel"
   ],
   [
-   "informes/2026-12-07.html",
-   "salto de nivel"
+   "data/email_preview_en.html",
+   "H1=0"
   ],
   [
-   "informes/2026-12-05.html",
-   "salto de nivel"
+   "data/email_preview.html",
+   "H1=0"
   ],
   [
-   "informes/2026-12-09.html",
+   "informes/2026-12-04.html",
    "salto de nivel"
   ],
   [
@@ -27,7 +27,7 @@
    "salto de nivel"
   ],
   [
-   "informes/2026-12-02.html",
+   "informes/2026-12-06.html",
    "salto de nivel"
   ],
   [
@@ -35,15 +35,11 @@
    "salto de nivel"
   ],
   [
-   "informes/2026-12-06.html",
+   "informes/2026-12-08.html",
    "salto de nivel"
   ],
   [
-   "informes/2026-12-01.html",
-   "salto de nivel"
-  ],
-  [
-   "informes/2026-12-04.html",
+   "informes/2026-12-05.html",
    "salto de nivel"
   ],
   [
@@ -51,22 +47,26 @@
    "salto de nivel"
   ],
   [
-   "informes/2026-12-08.html",
+   "informes/2026-12-07.html",
    "salto de nivel"
   ],
   [
-   "data/email_preview_en.html",
-   "H1=0"
+   "informes/2026-12-09.html",
+   "salto de nivel"
   ],
   [
-   "data/email_preview.html",
-   "H1=0"
+   "informes/2026-12-01.html",
+   "salto de nivel"
+  ],
+  [
+   "informes/2026-12-02.html",
+   "salto de nivel"
   ]
  ],
  "acciones": [
   "Corregir encabezados de index.html"
  ],
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "encabezados",

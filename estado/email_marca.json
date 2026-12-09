@@ -1,13 +1,9 @@
 {
- "estado": "aviso",
- "resumen": "Correos visibles: {'info@nichopro.com': 36, 'community16jalda@gmail.com': 7} · personales en páginas: 7",
- "acciones": [
-  "Cambiar el correo personal por info@nichopro.com en index.html"
- ],
- "dueno": [
-  "Aparece un gmail personal en index.html: debe ser info@nichopro.com"
- ],
- "segundos": 0.3,
+ "estado": "ok",
+ "resumen": "Correos visibles: {'info@nichopro.com': 43} · personales en páginas: 0",
+ "acciones": [],
+ "dueno": [],
+ "segundos": 0.4,
  "ventas": false,
  "rol": "Cumplimiento y Fuentes",
  "motor": "email_marca",
