@@ -90,15 +90,19 @@ def nuestras_paginas_tienen(mejora):
     paginas = glob.glob(os.path.join(c.RAIZ, "en", "*.html")) + glob.glob(os.path.join(c.RAIZ, "es", "*.html"))
     if not paginas:
         return False
-    ok = 0
+    ok = aplicables = 0
     for p in paginas:
         h = open(p, encoding="utf-8").read()
         for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
             json.loads(m)  # lanza si algún dato para Google no es válido
+        # El índice solo tiene sentido en guías con 2 o más apartados.
+        if mejora == "toc" and len(re.findall(r"<h2[ >]", h.split("<h2>" + ("Preguntas frecuentes" if "/es/" in p else "Frequently asked questions"))[0])) < 2:
+            continue
+        aplicables += 1
         if SENALES[mejora](h):
             ok += 1
     # «howto» solo aplica a las guías con pasos: basta con que esté en alguna.
-    return ok == len(paginas) or (mejora == "howto" and ok > 0)
+    return aplicables > 0 and (ok == aplicables or (mejora == "howto" and ok > 0))
 
 
 def enlaces_rotos():
@@ -148,18 +152,22 @@ def main():
     if len(leidas) < 3:
         resultado = f"solo {len(leidas)} competidores legibles hoy (mínimo 3): no se cambia nada"
     elif candidatas and not SECO:
-        k = max(candidatas, key=lambda x: cuenta[x])
-        c.guardar("mejoras_landing.json", {"activas": activas + [k], "nota": "Mejoras encendidas por el motor de competencia diaria."})
-        try:
-            bien = rehacer() and nuestras_paginas_tienen(k) and not enlaces_rotos()
-        except ValueError:
-            bien = False
-        if bien:
-            aplicada, resultado = k, f"aplicada y comprobada: {NOMBRE[k]} (la tienen {cuenta[k]} de {len(leidas)} competidores)"
-        else:
+        fallidas = []
+        for k in sorted(candidatas, key=lambda x: -cuenta[x]):  # si una falla, se prueba la siguiente
+            c.guardar("mejoras_landing.json", {"activas": activas + [k], "nota": "Mejoras encendidas por el motor de competencia diaria."})
+            try:
+                bien = rehacer() and nuestras_paginas_tienen(k) and not enlaces_rotos()
+            except ValueError:
+                bien = False
+            if bien:
+                aplicada = k
+                resultado = f"aplicada y comprobada: {NOMBRE[k]} (la tienen {cuenta[k]} de {len(leidas)} competidores)"
+                break
             c.guardar("mejoras_landing.json", {"activas": activas, "nota": "Mejoras encendidas por el motor de competencia diaria."})
             rehacer()
-            resultado = f"{NOMBRE[k]}: la comprobación falló y se ha vuelto atrás"
+            fallidas.append(NOMBRE[k])
+        if fallidas:
+            resultado = (resultado + " · " if aplicada else "") + "vuelta atrás por fallar la comprobación: " + ", ".join(fallidas)
     elif candidatas:
         resultado = f"[seco] se aplicaría: {NOMBRE[max(candidatas, key=lambda x: cuenta[x])]}"
 
