@@ -230,6 +230,27 @@
    "en": "Cote d'Ivoire",
    "region": "Oriente Medio y África",
    "since": "2026-12-09"
+  },
+  {
+   "iso": "SEN",
+   "es": "Senegal",
+   "en": "Senegal",
+   "region": "Oriente Medio y África",
+   "since": "2026-12-10"
+  },
+  {
+   "iso": "ETH",
+   "es": "Etiopía",
+   "en": "Ethiopia",
+   "region": "Oriente Medio y África",
+   "since": "2026-12-10"
+  },
+  {
+   "iso": "TZA",
+   "es": "Tanzania",
+   "en": "Tanzania",
+   "region": "Oriente Medio y África",
+   "since": "2026-12-10"
   }
  ]
 }

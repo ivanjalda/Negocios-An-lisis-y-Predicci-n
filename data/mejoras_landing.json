@@ -1,6 +1,7 @@
 {
  "activas": [
-  "toc"
+  "toc",
+  "breadcrumbs"
  ],
  "nota": "Mejoras encendidas por el motor de competencia diaria."
 }

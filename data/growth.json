@@ -227,17 +227,37 @@
   "grc-retail": "2026-12-09",
   "est-ecommerce": "2026-12-09",
   "nzl-digital": "2026-12-09",
-  "rou-digital": "2026-12-09"
+  "rou-digital": "2026-12-09",
+  "mar-automation": "2026-12-10",
+  "phl-automation": "2026-12-10",
+  "bgr-automation": "2026-12-10",
+  "pan-b2b": "2026-12-10",
+  "svk-digital": "2026-12-10",
+  "per-retail": "2026-12-10",
+  "prt-digital": "2026-12-10",
+  "omn-automation": "2026-12-10",
+  "omn-b2b": "2026-12-10",
+  "dza-b2b": "2026-12-10",
+  "vnm-retail": "2026-12-10",
+  "srb-digital": "2026-12-10"
  },
- "total_guides": 228,
- "updated": "2026-12-09 19:02 UTC",
+ "total_guides": 240,
+ "updated": "2026-12-10 07:00 UTC",
  "improvements": [
+  {
+   "es": "Cobertura ampliada: Senegal, Etiopía, Tanzania",
+   "en": "Coverage expanded: Senegal, Ethiopia, Tanzania"
+  },
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"
+  },
+  {
+   "es": "240 guías en inglés al día",
+   "en": "240 English guides up to date"
   }
  ],
- "countries_covered": 87,
- "queue_left": 15,
+ "countries_covered": 90,
+ "queue_left": 12,
  "latest_report": "guias/"
 }
