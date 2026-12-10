@@ -205,6 +205,31 @@ def guide_en(c, sector, m, rank, total):
     return title, desc, page_en(title, desc, body, f"en/guides/{slug}.html", f"guias/{slug}.html")
 
 
+def index_lead(lang, sec, slugs):
+    """Cabecera del índice de guías: EE. UU. primero (mercado principal) y el camino al plan gratis y a Premium."""
+    usa = sorted(sl for sl in slugs if sl.startswith("usa-"))
+    if lang == "en":
+        keys = [("../us-llc-non-resident.html", "Form a US LLC as a non-resident"), ("../best-state-to-form-llc.html", "Best state to form an LLC"),
+                ("../florida-llc-miami.html", "Open an LLC in Florida (Miami)"), ("../sell-on-amazon-us-from-abroad.html", "Sell on Amazon US from abroad")]
+        head, sub, kt = "Start in the United States", "Our main market: the 5 US sector guides and the key steps to set up your company.", "Key steps"
+        cta = ('<a class="cta" href="../../?lang=en#plan">Build your free business plan</a>'
+               '<a class="cta g2" href="../../?lang=en#planes">Daily Premium alerts</a>')
+    else:
+        keys = [("../es/llc-estados-unidos-extranjero.html", "Abrir una LLC en EE. UU. siendo extranjero"), ("../es/mejor-estado-para-abrir-llc.html", "Mejor estado para abrir una LLC"),
+                ("../es/abrir-llc-florida-miami.html", "Abrir una LLC en Florida (Miami)"), ("../es/vender-en-amazon-usa-desde-fuera.html", "Vender en Amazon EE. UU. desde fuera")]
+        head, sub, kt = "Empieza en Estados Unidos", "Nuestro mercado principal: las 5 guías por sector de EE. UU. y los pasos clave para abrir tu empresa.", "Pasos clave"
+        cta = ('<a class="cta" href="../#plan">Crea tu plan de negocio gratis</a>'
+               '<a class="cta g2" href="../#planes">Alertas diarias Premium</a>')
+    if not usa:
+        return cta, cta
+    guides = "".join(f'<div class="r"><a href="{sl}.html">{escape(sec.get(sl[4:], sl[4:]))}</a></div>' for sl in usa)
+    steps = "".join(f'<div class="r"><a href="{h}">{escape(t)}</a></div>' for h, t in keys)
+    lead = (f'<h2>🇺🇸 {escape(head)}</h2><p class="m">{escape(sub)}</p><div class="g" style="margin-top:12px">'
+            f'<div class="c" style="border-color:var(--accent)">{guides}</div><div class="c"><h3>{escape(kt)}</h3>{steps}</div></div>'
+            f'<div>{cta}</div><h2>{"All countries" if lang == "en" else "Todos los países"}</h2>')
+    return lead, f'<div style="margin-top:10px">{cta}</div>'
+
+
 def write_en_guides(m, combos):
     """Writes the English version of every Spanish guide that exists, plus the English index."""
     os.makedirs(GUIDES_EN, exist_ok=True)
@@ -228,10 +253,11 @@ def write_en_guides(m, combos):
     blocks = "".join(f'<div class="c"><h3>{escape(cn)}</h3>' + "".join(f'<div class="r"><a href="{sl}.html">{escape(sec.get(sk, sk))}</a></div>' for sk, sl in sorted(v)) + "</div>"
                      for cn, v in sorted(by_c.items()))
     total = sum(len(v) for v in by_c.values())
+    lead, tail = index_lead("en", sec, [sl for v in by_c.values() for _, sl in v])
     with open(os.path.join(GUIDES_EN, "index.html"), "w", encoding="utf-8") as f:
         f.write(page_en("Guides to starting a business by country and sector · NichoPro",
                         "Guides built on official data for starting a business in each country: viability, demand, risk and legal steps.",
-                        f'<div class="k">Guides</div><h1>Start a business by country and sector</h1><p class="m">{total} guides published · new ones every day.</p><div class="g" style="margin-top:18px">{blocks}</div>',
+                        f'<div class="k">Guides</div><h1>Start a business by country and sector</h1><p class="m">{total} guides published · new ones every day.</p>{lead}<div class="g" style="margin-top:18px">{blocks}</div>{tail}',
                         "en/guides/", "guias/"))
     return n
 
@@ -299,10 +325,11 @@ def main():
             by_c.setdefault(names.get(iso, iso.upper()), []).append((sk, slug))
         blocks = "".join(f'<div class="c"><h3>{escape(cn)}</h3>' + "".join(f'<div class="r"><a href="{sl}.html">{escape(sec.get(sk, sk))}</a></div>' for sk, sl in sorted(v)) + "</div>"
                          for cn, v in sorted(by_c.items()))
+        lead, tail = index_lead("es", sec, [sl for v in by_c.values() for _, sl in v])
         with open(os.path.join(GUIDES, "index.html"), "w", encoding="utf-8") as f:
             f.write(page("Guías para abrir un negocio por país y sector · NichoPro",
                          "Guías con datos oficiales para abrir un negocio en cada país: viabilidad, demanda, riesgo y pasos legales.",
-                         f'<div class="k">Guías</div><h1>Abrir un negocio por país y sector</h1><p class="m">{len(files)} guías publicadas · crecen cada día.</p><div class="g" style="margin-top:18px">{blocks}</div>',
+                         f'<div class="k">Guías</div><h1>Abrir un negocio por país y sector</h1><p class="m">{len(files)} guías publicadas · crecen cada día.</p>{lead}<div class="g" style="margin-top:18px">{blocks}</div>{tail}',
                          "guias/", "en/guides/"))
         state["total_guides"] = len(files)
         # 4. Versión en inglés de todas las guías (mercado principal: EE. UU.)
