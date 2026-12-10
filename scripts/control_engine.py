@@ -110,8 +110,9 @@ def main():
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     reports = [f"informes/{os.path.basename(x)}" for x in sorted(glob.glob(os.path.join(ROOT, "informes", "20*.html")))[-400:]]
     reports += [f"guias/{os.path.basename(x)}" for x in sorted(glob.glob(os.path.join(ROOT, "guias", "*-*.html")))]
+    reports += [f"en/guides/{os.path.basename(x)}" for x in sorted(glob.glob(os.path.join(ROOT, "en", "guides", "*-*.html")))]
     reports = [f"{lg}/{os.path.basename(x)}" for lg in ("en", "es") for x in sorted(glob.glob(os.path.join(ROOT, lg, "*.html")))] + reports
-    for p in ["", "legal.html", "informes/", "guias/"] + reports:
+    for p in ["", "legal.html", "informes/", "guias/", "en/guides/"] + reports:
         sm.append(f"<url><loc>{SITE}/{p}</loc><lastmod>{NOW:%Y-%m-%d}</lastmod></url>")
     sm.append("</urlset>")
     write("sitemap.xml", "\n".join(sm))

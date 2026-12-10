@@ -2,7 +2,7 @@
    Responde lo esencial, lleva al espacio gratis o a Premium y pasa a info@nichopro.com lo que no sabe. */
 (function () {
   var es = (document.documentElement.lang || "en").slice(0, 2) === "es";
-  var root = location.pathname.split("/").length > 2 ? "../" : "";
+  var root = new Array(Math.max(0, location.pathname.split("/").length - 2) + 1).join("../");
   var L = es ? "es" : "en";
   var PAY = "https://buy.stripe.com/7sYbJ2cnqcKU1Ma7mu1gZ2K?locale=" + L;
   var T = es ? {

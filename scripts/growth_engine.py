@@ -19,6 +19,7 @@ from html import escape
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 GUIDES = os.path.join(ROOT, "guias")
+GUIDES_EN = os.path.join(ROOT, "en", "guides")
 SITE = os.environ.get("SITE_URL", "https://nichopro.com/").rstrip("/")
 NOW = datetime.now(timezone.utc)
 NEW_COUNTRIES_PER_DAY = 3
@@ -72,31 +73,57 @@ def save(name, obj):
         json.dump(obj, f, ensure_ascii=False, indent=1)
 
 
-def ld_json(title, desc, path):
+def ld_json(title, desc, path, lang="es"):
     """Datos para Google (WebPage + migas) de las páginas generadas."""
     url = f"{SITE}/{path}"
-    sec = {"guias": ("Guías por país", f"{SITE}/guias/"), "informes": ("Informes diarios", f"{SITE}/informes/")}.get(path.split("/")[0])
+    secs = {"guias": ("Guías por país", f"{SITE}/guias/"), "informes": ("Informes diarios", f"{SITE}/informes/")}
+    if path.startswith("en/guides"):
+        sec = ("Country guides", f"{SITE}/en/guides/")
+    else:
+        sec = secs.get(path.split("/")[0])
     crumbs = [{"@type": "ListItem", "position": 1, "name": "NichoPro", "item": f"{SITE}/"}]
     if sec:
         crumbs.append({"@type": "ListItem", "position": 2, "name": sec[0], "item": sec[1]})
     if not path.endswith("/"):
         crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": title, "item": url})
     data = {"@context": "https://schema.org", "@graph": [
-        {"@type": "WebPage", "name": title, "description": desc, "url": url, "inLanguage": "es",
+        {"@type": "WebPage", "name": title, "description": desc, "url": url, "inLanguage": lang,
          "isPartOf": {"@type": "WebSite", "name": "NichoPro", "url": f"{SITE}/"},
          "publisher": {"@type": "Organization", "name": "NichoPro", "legalName": "Community16 LLC", "logo": f"{SITE}/assets/logo-512.png"}},
         {"@type": "BreadcrumbList", "itemListElement": crumbs}]}
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
 
-def page(title, desc, body, canonical):
+def alternates(es_path, en_path):
+    """Enlaces hreflang entre la guía en español y su versión en inglés."""
+    return (f'<link rel="alternate" hreflang="es" href="{SITE}/{es_path}"><link rel="alternate" hreflang="en" href="{SITE}/{en_path}">'
+            f'<link rel="alternate" hreflang="x-default" href="{SITE}/{en_path}">')
+
+
+def page(title, desc, body, canonical, alt_path=None):
+    """Página en español (guias/). alt_path = su versión en inglés (en/guides/)."""
+    alt = alternates(canonical, alt_path) if alt_path else ""
+    en_link = f' · <a href="../{alt_path}" hreflang="en">English</a>' if alt_path else ""
     return f"""<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{escape(title)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="{SITE}/{canonical}">
+<title>{escape(title)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="{SITE}/{canonical}">{alt}
 <link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}">
 <meta property="og:image" content="{SITE}/assets/og-image.png"><meta name="twitter:card" content="summary_large_image"><style>{CSS}</style>{ld_json(title, desc, canonical)}</head><body>
-<header><a class="b" href="../"><img src="../assets/logo.svg" alt="">NichoPro</a><span><a href="../guias/">Guías por país</a> · <a href="../informes/">Informes diarios</a> · <a href="../#plan">Plan de negocio</a></span></header>
+<header><a class="b" href="../"><img src="../assets/logo.svg" alt="">NichoPro</a><span><a href="../guias/">Guías por país</a> · <a href="../informes/">Informes diarios</a> · <a href="../#plan">Plan de negocio</a>{en_link}</span></header>
 <main>{body}</main>
 <footer>© {NOW.year} Community16 LLC · NichoPro · <a href="../legal.html">Aviso legal</a> · Datos oficiales del Banco Mundial. Información orientativa, no es asesoramiento.</footer><script src="../assistant.js" defer></script></body></html>"""
+
+
+def page_en(title, desc, body, canonical, alt_path=None):
+    """English page (en/guides/), two folders below the root. alt_path = Spanish version."""
+    alt = alternates(alt_path, canonical) if alt_path else ""
+    es_link = f' · <a href="../../{alt_path}" hreflang="es">Español</a>' if alt_path else ""
+    return f"""<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{escape(title)}</title><meta name="description" content="{escape(desc)}"><link rel="canonical" href="{SITE}/{canonical}">{alt}
+<link rel="icon" type="image/svg+xml" href="../../assets/logo.svg"><meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(desc)}">
+<meta property="og:image" content="{SITE}/assets/og-image.png"><meta property="og:locale" content="en_US"><meta name="twitter:card" content="summary_large_image"><style>{CSS}</style>{ld_json(title, desc, canonical, "en")}</head><body>
+<header><a class="b" href="../../?lang=en"><img src="../../assets/logo.svg" alt="">NichoPro</a><span><a href="./">Country guides</a> · <a href="../../?lang=en#claves">Key guides</a> · <a href="../../?lang=en#plan">Business plan</a>{es_link}</span></header>
+<main>{body}</main>
+<footer>© {NOW.year} Community16 LLC · NichoPro · <a href="mailto:info@nichopro.com">info@nichopro.com</a> · <a href="../../legal.html?lang=en">Legal notice</a> · Official World Bank data. Guidance only, not legal, tax or financial advice.</footer><script src="../../assistant.js" defer></script><script defer src="/analitica.js"></script></body></html>"""
 
 
 def bar(v):
@@ -130,7 +157,93 @@ def guide(c, sector, m, rank, total):
             + "".join(f'<div class="r"><span>{i}. {escape(x["es"])}</span><span>{x["sectors"][sk]}</span></div>' for i, x in enumerate(best, 1)) +
             f'</div><h2>Cómo empezar</h2><div class="c"><p>{legal_txt}</p></div>'
             f'<a class="cta" href="../#plan">Crea tu plan de negocio gratis</a><a class="cta g2" href="../#planes">Alertas diarias Premium</a>')
-    return title, desc, page(title, desc, body, f"guias/{c['iso'].lower()}-{sk}.html")
+    slug = f"{c['iso'].lower()}-{sk}"
+    return title, desc, page(title, desc, body, f"guias/{slug}.html", f"en/guides/{slug}.html")
+
+
+LEGAL_EN = {"ESP": "a Sociedad Limitada (S.L.)", "GBR": "a LTD at Companies House",
+            "EST": "an OÜ with e-Residency", "USA": "an LLC"}
+KEY_GUIDE_EN = {"USA": ("us-llc-non-resident.html", "How to form a US LLC as a non-resident")}
+
+
+def guide_en(c, sector, m, rank, total):
+    """English twin of guide(): same official data, same numbers, for visitors from the US."""
+    sk, sen = sector["key"], sector["en"]
+    score = c["sectors"].get(sk)
+    best = sorted([x for x in m["countries"] if x["sectors"].get(sk) is not None], key=lambda x: -x["sectors"][sk])[:5]
+    ind = c["indicators"]
+    facts = "".join(f'<div class="r"><span>{escape(ind[k]["en"])}</span><span>{ind[k]["value"]:,.1f} <span class="m">({ind[k]["year"]})</span></span></div>'
+                    for k in ("gdp_pc", "growth", "inflation", "internet", "unemployment", "urban") if ind.get(k, {}).get("value") is not None)
+    prods = "".join(f'<div style="margin-top:8px">{escape(p["en"])} · {p["share"]}%{bar(p["share"])}</div>' for p in c.get("imports", []))
+    servs = "".join(f'<div style="margin-top:8px">{escape(p["en"])} · {p["share"]}%{bar(p["share"])}</div>' for p in c.get("services", []))
+    legal = LEGAL_EN.get(c["iso"])
+    cname = c["en"]
+    the = "the " if cname in ("United States", "United Kingdom", "Netherlands", "Philippines", "United Arab Emirates", "Czech Republic", "Dominican Republic") else ""
+    legal_txt = (f"To operate in {the}{escape(cname)} the usual route is to form {legal}. The site has the steps with the official forms and links."
+                 if legal else f"To operate in {the}{escape(cname)} you can register the company with its official business registry or, if you only sell online, use a US LLC or an Estonian OÜ.")
+    key = KEY_GUIDE_EN.get(c["iso"])
+    if key:
+        legal_txt += f' <a href="../{key[0]}">{escape(key[1])}</a>.'
+    verdict = "very favourable" if (score or 0) >= 70 else "favourable" if (score or 0) >= 50 else "proceed with caution" if (score or 0) >= 35 else "unfavourable"
+    low = sen if sen[:3].isupper() else sen[0].lower() + sen[1:]
+    art = "an" if low[0] in "aeiouAEIOU" else "a"
+    title = f"Starting {art} {low} business in {the}{cname} ({NOW.year}): viability, demand and steps"
+    desc = f"{sen} in {the}{cname}: score {score}/100 (rank {rank} of {total}), risk, what the country buys and how to set up the company. Up-to-date official data."
+    body = (f'<div class="k">Guide · {escape(c.get("region_en", ""))}</div><h1>{escape(title)}</h1>'
+            f'<p class="m">Updated {NOW:%Y-%m-%d} with official World Bank data.</p>'
+            f'<div class="g" style="margin-top:20px"><div class="c"><div class="m">Viability Index · {escape(sen)}</div><div class="v">{score}</div>{bar(score)}<p class="m" style="margin-top:6px">Rating: <strong>{verdict}</strong></p></div>'
+            f'<div class="c"><div class="m">World rank in this sector</div><div class="v">{rank} / {total}</div></div>'
+            f'<div class="c"><div class="m">Country risk</div><div class="v" style="color:var(--gold)">{c.get("risk")}</div><p class="m">0 = very low · 100 = very high</p></div></div>'
+            f'<h2>Key data for {the}{escape(cname)}</h2><div class="c">{facts}</div>'
+            f'<div class="g" style="margin-top:14px"><div class="c"><h3>Top goods it imports</h3>{prods or "<p class=m>No data</p>"}</div>'
+            f'<div class="c"><h3>Top services it imports</h3>{servs or "<p class=m>No data</p>"}</div></div>'
+            f'<h2>Best countries for {escape(low)}</h2><div class="c">'
+            + "".join(f'<div class="r"><span>{i}. {escape(x["en"])}</span><span>{x["sectors"][sk]}</span></div>' for i, x in enumerate(best, 1)) +
+            f'</div><h2>How to get started</h2><div class="c"><p>{legal_txt}</p></div>'
+            f'<a class="cta" href="../../?lang=en#plan">Build your free business plan</a><a class="cta g2" href="../../?lang=en#planes">Daily Premium alerts</a>')
+    slug = f"{c['iso'].lower()}-{sk}"
+    return title, desc, page_en(title, desc, body, f"en/guides/{slug}.html", f"guias/{slug}.html")
+
+
+def write_en_guides(m, combos):
+    """Writes the English version of every Spanish guide that exists, plus the English index."""
+    os.makedirs(GUIDES_EN, exist_ok=True)
+    have = {os.path.basename(p)[:-5] for p in glob.glob(os.path.join(GUIDES, "*-*.html"))}
+    n = 0
+    for c, s, pos, total in combos:
+        slug = f'{c["iso"].lower()}-{s["key"]}'
+        if slug not in have:
+            continue
+        _, _, html = guide_en(c, s, m, pos, total)
+        with open(os.path.join(GUIDES_EN, slug + ".html"), "w", encoding="utf-8") as f:
+            f.write(html)
+        n += 1
+    names = {c["iso"].lower(): c["en"] for c in m["countries"]}
+    sec = {s["key"]: s["en"] for s in m["sectors"]}
+    by_c = {}
+    for p in sorted(glob.glob(os.path.join(GUIDES_EN, "*-*.html"))):
+        slug = os.path.basename(p)[:-5]
+        iso, sk = slug.split("-", 1)
+        by_c.setdefault(names.get(iso, iso.upper()), []).append((sk, slug))
+    blocks = "".join(f'<div class="c"><h3>{escape(cn)}</h3>' + "".join(f'<div class="r"><a href="{sl}.html">{escape(sec.get(sk, sk))}</a></div>' for sk, sl in sorted(v)) + "</div>"
+                     for cn, v in sorted(by_c.items()))
+    total = sum(len(v) for v in by_c.values())
+    with open(os.path.join(GUIDES_EN, "index.html"), "w", encoding="utf-8") as f:
+        f.write(page_en("Guides to starting a business by country and sector · NichoPro",
+                        "Guides built on official data for starting a business in each country: viability, demand, risk and legal steps.",
+                        f'<div class="k">Guides</div><h1>Start a business by country and sector</h1><p class="m">{total} guides published · new ones every day.</p><div class="g" style="margin-top:18px">{blocks}</div>',
+                        "en/guides/", "guias/"))
+    return n
+
+
+def all_combos(m):
+    countries = [c for c in m.get("countries", []) if c.get("index") is not None]
+    combos = []
+    for s in m.get("sectors", []):
+        ranked = sorted([c for c in countries if c["sectors"].get(s["key"]) is not None], key=lambda c: -c["sectors"][s["key"]])
+        for pos, c in enumerate(ranked, 1):
+            combos.append((c, s, pos, len(ranked)))
+    return combos
 
 
 def main():
@@ -190,8 +303,12 @@ def main():
             f.write(page("Guías para abrir un negocio por país y sector · NichoPro",
                          "Guías con datos oficiales para abrir un negocio en cada país: viabilidad, demanda, riesgo y pasos legales.",
                          f'<div class="k">Guías</div><h1>Abrir un negocio por país y sector</h1><p class="m">{len(files)} guías publicadas · crecen cada día.</p><div class="g" style="margin-top:18px">{blocks}</div>',
-                         "guias/"))
+                         "guias/", "en/guides/"))
         state["total_guides"] = len(files)
+        # 4. Versión en inglés de todas las guías (mercado principal: EE. UU.)
+        n_en = write_en_guides(m, combos)
+        if n_en:
+            done.append({"es": f"{n_en} guías en inglés al día", "en": f"{n_en} English guides up to date"})
 
     state.update({"updated": NOW.strftime("%Y-%m-%d %H:%M UTC"), "improvements": done,
                   "countries_covered": len(have) + len(new), "queue_left": len([q for q in QUEUE if q[0] not in have]) - len(new),
