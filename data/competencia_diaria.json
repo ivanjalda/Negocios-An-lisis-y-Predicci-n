@@ -290,7 +290,7 @@
   "reading_time": 1,
   "toc": 7
  },
- "generado": "2026-12-10T07:01:21+00:00",
+ "generado": "2026-12-10T20:57:37+00:00",
  "historial": [
   {
    "competidores_leidos": 1,
@@ -305,14 +305,15 @@
   {
    "competidores_leidos": 8,
    "dia": "2026-12-10",
-   "resultado": "aplicada y comprobada: migas de pan para Google (la tienen 6 de 8 competidores)"
+   "resultado": "aplicada y comprobada: pasos marcados para Google (HowTo) (la tienen 2 de 8 competidores)"
   }
  ],
- "hoy": "aplicada y comprobada: migas de pan para Google (la tienen 6 de 8 competidores)",
+ "hoy": "aplicada y comprobada: pasos marcados para Google (HowTo) (la tienen 2 de 8 competidores)",
  "negocio": "NichoPro",
  "nota": "Solo se mide estructura pública (robots.txt respetado). No se copia contenido.",
  "nuestras_mejoras_activas": [
   "toc",
-  "breadcrumbs"
+  "breadcrumbs",
+  "howto"
  ]
 }
