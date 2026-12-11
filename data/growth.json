@@ -251,21 +251,37 @@
   "mex-b2b": "2026-12-10",
   "chl-digital": "2026-12-10",
   "fin-retail": "2026-12-10",
-  "est-automation": "2026-12-10"
+  "est-automation": "2026-12-10",
+  "hun-ecommerce": "2026-12-11",
+  "bgr-digital": "2026-12-11",
+  "dom-retail": "2026-12-11",
+  "chl-b2b": "2026-12-11",
+  "nzl-b2b": "2026-12-11",
+  "ind-digital": "2026-12-11",
+  "ind-retail": "2026-12-11",
+  "pol-ecommerce": "2026-12-11",
+  "grc-b2b": "2026-12-11",
+  "ecu-b2b": "2026-12-11",
+  "arg-retail": "2026-12-11",
+  "jor-digital": "2026-12-11"
  },
- "total_guides": 252,
- "updated": "2026-12-10 20:56 UTC",
+ "total_guides": 264,
+ "updated": "2026-12-11 08:34 UTC",
  "improvements": [
+  {
+   "es": "Cobertura ampliada: Uganda, Ruanda, Camerún",
+   "en": "Coverage expanded: Uganda, Rwanda, Cameroon"
+  },
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"
   },
   {
-   "es": "252 guías en inglés al día",
-   "en": "252 English guides up to date"
+   "es": "264 guías en inglés al día",
+   "en": "264 English guides up to date"
   }
  ],
- "countries_covered": 90,
- "queue_left": 12,
+ "countries_covered": 93,
+ "queue_left": 9,
  "latest_report": "guias/"
 }

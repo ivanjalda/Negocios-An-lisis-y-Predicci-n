@@ -290,7 +290,7 @@
   "reading_time": 1,
   "toc": 7
  },
- "generado": "2026-12-10T20:57:37+00:00",
+ "generado": "2026-12-11T08:35:45+00:00",
  "historial": [
   {
    "competidores_leidos": 1,
@@ -306,9 +306,14 @@
    "competidores_leidos": 8,
    "dia": "2026-12-10",
    "resultado": "aplicada y comprobada: pasos marcados para Google (HowTo) (la tienen 2 de 8 competidores)"
+  },
+  {
+   "competidores_leidos": 8,
+   "dia": "2026-12-11",
+   "resultado": "sin mejora nueva hoy"
   }
  ],
- "hoy": "aplicada y comprobada: pasos marcados para Google (HowTo) (la tienen 2 de 8 competidores)",
+ "hoy": "sin mejora nueva hoy",
  "negocio": "NichoPro",
  "nota": "Solo se mide estructura pública (robots.txt respetado). No se copia contenido.",
  "nuestras_mejoras_activas": [

@@ -251,6 +251,27 @@
    "en": "Tanzania",
    "region": "Oriente Medio y África",
    "since": "2026-12-10"
+  },
+  {
+   "iso": "UGA",
+   "es": "Uganda",
+   "en": "Uganda",
+   "region": "Oriente Medio y África",
+   "since": "2026-12-11"
+  },
+  {
+   "iso": "RWA",
+   "es": "Ruanda",
+   "en": "Rwanda",
+   "region": "Oriente Medio y África",
+   "since": "2026-12-11"
+  },
+  {
+   "iso": "CMR",
+   "es": "Camerún",
+   "en": "Cameroon",
+   "region": "Oriente Medio y África",
+   "since": "2026-12-11"
   }
  ]
 }
