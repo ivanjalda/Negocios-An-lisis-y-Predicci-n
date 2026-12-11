@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "resumen": "Enlaces entrantes en páginas clave: [(14, 'en/best-countries-to-start-a-business.html'), (14, 'en/best-state-to-form-llc.html'), (14, 'en/sell-on-amazon-us-from-abroad.html'), (14, 'en/us-llc-non-resident.html'), (14, 'es/llc-estados-unidos-extranjero.html')]",
+ "resumen": "Enlaces entrantes en páginas clave: [(14, 'en/best-countries-to-start-a-business.html'), (14, 'es/mejores-paises-para-emprender.html'), (16, 'en/best-state-to-form-llc.html'), (16, 'en/sell-on-amazon-us-from-abroad.html'), (16, 'es/llc-estados-unidos-extranjero.html')]",
  "detalle": [
   [
    14,
@@ -8,42 +8,42 @@
   ],
   [
    14,
-   "en/best-state-to-form-llc.html"
-  ],
-  [
-   14,
-   "en/sell-on-amazon-us-from-abroad.html"
-  ],
-  [
-   14,
-   "en/us-llc-non-resident.html"
-  ],
-  [
-   14,
-   "es/llc-estados-unidos-extranjero.html"
-  ],
-  [
-   14,
-   "es/mejor-estado-para-abrir-llc.html"
-  ],
-  [
-   14,
    "es/mejores-paises-para-emprender.html"
   ],
   [
-   14,
+   16,
+   "en/best-state-to-form-llc.html"
+  ],
+  [
+   16,
+   "en/sell-on-amazon-us-from-abroad.html"
+  ],
+  [
+   16,
+   "es/llc-estados-unidos-extranjero.html"
+  ],
+  [
+   16,
+   "es/mejor-estado-para-abrir-llc.html"
+  ],
+  [
+   16,
    "es/vender-en-amazon-usa-desde-fuera.html"
   ],
   [
-   256,
+   26,
+   "en/us-llc-non-resident.html"
+  ],
+  [
+   534,
    "index.html"
   ]
  ],
  "acciones": [],
- "segundos": 0.0,
+ "segundos": 0.5,
  "ventas": true,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "mapa_enlaces_internos",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }

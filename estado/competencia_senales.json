@@ -1,13 +1,13 @@
 {
- "resumen": "Señales que usan los competidores: {'breadcrumbs': 6, 'howto': 2, 'reading_time': 1, 'toc': 7} · nos faltan: ['breadcrumbs', 'howto', 'reading_time']",
+ "resumen": "Señales que usan los competidores: {'breadcrumbs': 6, 'howto': 2, 'reading_time': 1, 'toc': 7} · nos faltan: ['reading_time']",
  "acciones": [
-  "Activar la señal «breadcrumbs» (la usan 6 competidores)"
+  "Activar la señal «reading_time» (la usan 1 competidores)"
  ],
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Analista de Conversión",
  "motor": "competencia_senales",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Atlas · NichoPro, Analista de Conversión"
 }

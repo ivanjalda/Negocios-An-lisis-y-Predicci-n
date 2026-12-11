@@ -1,31 +1,27 @@
 {
  "estado": "aviso",
- "resumen": "244 páginas sin hreflang · 2 hreflang a páginas inexistentes",
+ "resumen": "16 páginas sin hreflang · 2 hreflang a páginas inexistentes",
  "acciones": [
   "Añadir hreflang a legal.html"
  ],
  "detalle": {
   "sin": [
    "legal.html",
-   "guias/sgp-ecommerce.html",
-   "guias/esp-digital.html",
-   "guias/cze-automation.html",
-   "guias/mlt-digital.html",
-   "guias/mys-b2b.html",
-   "guias/nld-digital.html",
-   "guias/kwt-b2b.html",
-   "guias/bel-automation.html",
-   "guias/dnk-digital.html",
-   "guias/hkg-ecommerce.html",
-   "guias/are-b2b.html",
-   "guias/cri-digital.html",
-   "guias/tur-b2b.html",
-   "guias/rou-digital.html",
-   "guias/nld-b2b.html",
-   "guias/sgp-automation.html",
-   "guias/fra-retail.html",
-   "guias/nld-retail.html",
-   "guias/svk-automation.html"
+   "informes/index.html",
+   "informes/2026-12-07.html",
+   "informes/2026-12-05.html",
+   "informes/2026-12-04.html",
+   "informes/2026-12-10.html",
+   "informes/2026-11-29.html",
+   "informes/2026-12-08.html",
+   "informes/2026-12-02.html",
+   "informes/2026-12-01.html",
+   "informes/2026-12-03.html",
+   "informes/2026-12-09.html",
+   "informes/2026-11-30.html",
+   "informes/2026-12-06.html",
+   "data/email_preview.html",
+   "data/email_preview_en.html"
   ],
   "rotos": [
    [
@@ -38,10 +34,10 @@
    ]
   ]
  },
- "segundos": 0.0,
+ "segundos": 0.3,
  "ventas": false,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "i18n_pares",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }

@@ -3,14 +3,14 @@
  "resumen": "Páginas legales presentes · 3 páginas sin enlace legal",
  "detalle": [
   "legal.html",
-  "data/email_preview_en.html",
-  "data/email_preview.html"
+  "data/email_preview.html",
+  "data/email_preview_en.html"
  ],
  "acciones": [],
  "segundos": 0.0,
  "ventas": false,
  "rol": "Cumplimiento y Fuentes",
  "motor": "cobertura_legal",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Atlas · NichoPro, Cumplimiento y Fuentes"
 }

@@ -2,102 +2,102 @@
  "resumen": "85 combinaciones hispanas; las mejores: Abrir un negocio de b2b desde España; Abrir un negocio de ecommerce desde España; Abrir un negocio de digital desde España",
  "detalle": [
   [
-   70.3,
+   70.5,
    "Abrir un negocio de b2b desde España",
    "ESP"
   ],
   [
-   67.8,
+   68.4,
    "Abrir un negocio de ecommerce desde España",
    "ESP"
   ],
   [
-   64.2,
+   64.7,
    "Abrir un negocio de digital desde España",
    "ESP"
   ],
   [
-   62.1,
+   62.9,
    "Abrir un negocio de digital desde Costa Rica",
    "CRI"
   ],
   [
-   57.3,
+   57.7,
    "Abrir un negocio de retail desde España",
    "ESP"
   ],
   [
-   56.7,
+   57.2,
    "Abrir un negocio de retail desde México",
    "MEX"
   ],
   [
-   56.4,
+   56.8,
    "Abrir un negocio de automation desde España",
    "ESP"
   ],
   [
-   54.6,
+   55.6,
    "Abrir un negocio de ecommerce desde Chile",
    "CHL"
   ],
   [
-   54.4,
+   55.2,
+   "Abrir un negocio de ecommerce desde Costa Rica",
+   "CRI"
+  ],
+  [
+   54.8,
    "Abrir un negocio de b2b desde Argentina",
    "ARG"
   ],
   [
-   54.0,
+   54.5,
    "Abrir un negocio de b2b desde Costa Rica",
    "CRI"
   ],
   [
    53.9,
-   "Abrir un negocio de ecommerce desde Costa Rica",
-   "CRI"
-  ],
-  [
-   53.1,
    "Abrir un negocio de ecommerce desde Uruguay",
    "URY"
   ],
   [
-   52.7,
+   53.4,
    "Abrir un negocio de digital desde Uruguay",
    "URY"
   ],
   [
-   51.5,
+   52.4,
    "Abrir un negocio de automation desde México",
    "MEX"
   ],
   [
-   50.1,
+   50.9,
    "Abrir un negocio de retail desde El Salvador",
    "SLV"
   ],
   [
-   50.0,
+   50.7,
    "Abrir un negocio de automation desde Costa Rica",
    "CRI"
   ],
   [
-   49.5,
+   50.2,
    "Abrir un negocio de digital desde Argentina",
    "ARG"
   ],
   [
-   49.2,
+   50.0,
    "Abrir un negocio de b2b desde Perú",
    "PER"
   ],
   [
-   48.3,
+   49.0,
    "Abrir un negocio de b2b desde Panamá",
    "PAN"
   ],
   [
-   48.2,
+   48.6,
    "Abrir un negocio de retail desde Perú",
    "PER"
   ]
@@ -110,6 +110,6 @@
  "ventas": true,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "combos_pais_sector",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }

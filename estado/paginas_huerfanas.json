@@ -1,17 +1,17 @@
 {
  "estado": "ok",
- "resumen": "2 páginas sin ningún enlace interno entrante de 259",
+ "resumen": "2 páginas sin ningún enlace interno entrante de 537",
  "detalle": [
-  "data/email_preview_en.html",
-  "data/email_preview.html"
+  "data/email_preview.html",
+  "data/email_preview_en.html"
  ],
  "acciones": [
-  "Enlazar data/email_preview_en.html desde una página relacionada"
+  "Enlazar data/email_preview.html desde una página relacionada"
  ],
  "segundos": 0.0,
  "ventas": false,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "paginas_huerfanas",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }

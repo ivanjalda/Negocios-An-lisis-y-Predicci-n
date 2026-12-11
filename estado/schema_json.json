@@ -1,11 +1,11 @@
 {
  "estado": "ok",
- "resumen": "271 bloques JSON-LD · 0 inválidos · tipos: {'WebPage': 242, 'BreadcrumbList': 242, 'FAQPage': 14, 'Article': 14, 'Organization': 1, 'WebSite': 1}",
+ "resumen": "569 bloques JSON-LD · 0 inválidos · tipos: {'BreadcrumbList': 534, 'WebPage': 520, 'FAQPage': 14, 'Article': 14, 'HowTo': 6, 'Organization': 1}",
  "acciones": [],
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "schema_json",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }

@@ -1,17 +1,17 @@
 {
- "fecha": "2026-12-09",
- "motores_hoy": 58,
- "ok": 50,
+ "fecha": "2026-12-11",
+ "motores_hoy": 56,
+ "ok": 48,
  "avisos": 8,
  "errores": 0,
- "segundos": 7.3,
+ "segundos": 10.2,
  "aplicados": [
   "INFORME_AL_DIRECTOR.md",
-  "MOTORES.md"
+  "MOTORES.md",
+  "llms.txt",
+  "sitemap.xml"
  ],
  "propuestas": [
-  "propuestas/afiliados_socios.md",
-  "propuestas/calendario_estacional.md",
   "propuestas/cro_paginas.md",
   "propuestas/jurisdicciones_comparativa.md",
   "propuestas/noticias_temas.md",

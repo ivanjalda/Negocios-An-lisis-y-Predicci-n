@@ -1,15 +1,15 @@
 {
  "estado": "ok",
- "resumen": "9 imágenes (0 de más de 400 KB) · JSON más pesado: data/market_intelligence.json (495 KB) · HTML más pesado: index.html (30 KB)",
+ "resumen": "10 imágenes (0 de más de 400 KB) · JSON más pesado: data/market_intelligence.json (512 KB) · HTML más pesado: index.html (30 KB)",
  "acciones": [],
  "detalle": {
   "json": [
    [
-    495,
+    512,
     "data/market_intelligence.json"
    ],
    [
-    84,
+    88,
     "data/news.json"
    ],
    [
@@ -18,23 +18,23 @@
    ],
    [
     9,
+    "data/history.json"
+   ],
+   [
+    9,
     "data/corporate_guide.json"
    ],
    [
     8,
-    "data/history.json"
-   ],
-   [
-    7,
     "data/growth.json"
    ]
   ],
   "imagenes": []
  },
- "segundos": 0.3,
+ "segundos": 0.8,
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "peso_paginas",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Atlas · NichoPro, Ingeniería Web"
 }

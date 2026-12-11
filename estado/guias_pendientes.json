@@ -1,115 +1,115 @@
 {
- "resumen": "207 guías pendientes; las 3 mejores: Marruecos/automation 48, Filipinas/automation 48, Panamá/b2b 48",
+ "resumen": "198 guías pendientes; las 3 mejores: Hungría/ecommerce 47, República Dominicana/retail 47, Chile/b2b 47",
  "detalle": [
   [
-   48.4,
-   "Marruecos",
-   "automation"
+   47.4,
+   "Hungría",
+   "ecommerce"
   ],
   [
-   48.4,
-   "Filipinas",
-   "automation"
+   47.2,
+   "República Dominicana",
+   "retail"
   ],
   [
-   48.3,
-   "Panamá",
+   47.2,
+   "Chile",
    "b2b"
   ],
   [
-   48.3,
+   47.2,
    "Bulgaria",
-   "automation"
-  ],
-  [
-   48.2,
-   "Perú",
-   "retail"
-  ],
-  [
-   48.2,
-   "Eslovaquia",
    "digital"
   ],
   [
-   48.1,
-   "Portugal",
-   "digital"
-  ],
-  [
-   48.1,
-   "Omán",
+   46.7,
+   "Nueva Zelanda",
    "b2b"
   ],
   [
-   48.1,
-   "Omán",
-   "automation"
-  ],
-  [
-   48.1,
-   "Argelia",
-   "b2b"
-  ],
-  [
-   47.7,
-   "Vietnam",
-   "retail"
-  ],
-  [
-   47.6,
-   "Serbia",
+   46.6,
+   "India",
    "digital"
   ],
   [
-   47.6,
-   "Letonia",
-   "automation"
-  ],
-  [
-   47.5,
-   "Costa Rica",
+   46.5,
+   "India",
    "retail"
   ],
   [
-   47.5,
-   "Chequia",
+   46.4,
+   "Polonia",
    "ecommerce"
   ],
   [
-   47.3,
-   "Portugal",
-   "retail"
+   46.4,
+   "Grecia",
+   "b2b"
   ],
   [
-   47.3,
-   "Finlandia",
-   "retail"
+   46.1,
+   "Ecuador",
+   "b2b"
   ],
   [
-   47.2,
-   "Italia",
-   "digital"
-  ],
-  [
-   47.2,
+   45.8,
    "Argentina",
+   "retail"
+  ],
+  [
+   45.5,
+   "Malta",
+   "b2b"
+  ],
+  [
+   45.5,
+   "Jordania",
+   "digital"
+  ],
+  [
+   45.4,
+   "Nueva Zelanda",
+   "automation"
+  ],
+  [
+   45.4,
+   "Chile",
+   "retail"
+  ],
+  [
+   44.7,
+   "Tailandia",
+   "digital"
+  ],
+  [
+   44.4,
+   "Tailandia",
    "ecommerce"
   ],
   [
-   47.0,
-   "Guatemala",
-   "retail"
+   44.4,
+   "Filipinas",
+   "digital"
+  ],
+  [
+   44.3,
+   "Paraguay",
+   "digital"
+  ],
+  [
+   44.1,
+   "El Salvador",
+   "automation"
   ]
  ],
  "acciones": [
-  "Publicar guía de Marruecos (automation), índice 48"
+  "Publicar guía de Hungría (ecommerce), índice 47"
  ],
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "guias_pendientes",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }

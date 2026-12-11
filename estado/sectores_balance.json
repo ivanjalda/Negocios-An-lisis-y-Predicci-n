@@ -2,24 +2,24 @@
  "resumen": "Sectores: ecommerce 50, digital 50, retail 50, automation 50, b2b 50",
  "detalle": {
   "ecommerce": {
-   "media": 49.8,
+   "media": 49.9,
    "mejor": "Dinamarca",
-   "peor": "Kenia"
+   "peor": "Etiopía"
   },
   "digital": {
    "media": 50.0,
    "mejor": "Irlanda",
-   "peor": "Bolivia"
+   "peor": "Nigeria"
   },
   "retail": {
-   "media": 49.9,
+   "media": 50.0,
    "mejor": "Hong Kong",
    "peor": "Georgia"
   },
   "automation": {
    "media": 50.0,
    "mejor": "Irlanda",
-   "peor": "Sudáfrica"
+   "peor": "Argelia"
   },
   "b2b": {
    "media": 50.0,
@@ -32,6 +32,6 @@
  "ventas": false,
  "rol": "Analista de Datos del Índice",
  "motor": "sectores_balance",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Atlas · NichoPro, Analista de Datos del Índice"
 }

@@ -1,4 +1,4 @@
-# Evolución del equipo de motores · 2026-12-09
+# Evolución del equipo de motores · 2026-12-11
 
 > PROPUESTA (no se aplica sola, no se borra ningún motor). — Equipo Atlas · NichoPro
 
@@ -11,6 +11,7 @@ Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 
 - Todas las áreas tienen al menos 3 motores.
 
 ## Propuestas anteriores que siguen pendientes de aprobar
-- Ninguna.
+- `fuente_alternativa` (2026-12-09): Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias
+- `cuadro_de_mando_datos` (2026-12-09): Panel único con frescura, cobertura y errores de cada conjunto de datos
 
 — Equipo Atlas · NichoPro
