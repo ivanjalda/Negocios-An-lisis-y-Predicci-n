@@ -272,6 +272,27 @@
    "en": "Cameroon",
    "region": "Oriente Medio y África",
    "since": "2026-12-11"
+  },
+  {
+   "iso": "BGD",
+   "es": "Bangladés",
+   "en": "Bangladesh",
+   "region": "Asia-Pacífico",
+   "since": "2026-12-12"
+  },
+  {
+   "iso": "PAK",
+   "es": "Pakistán",
+   "en": "Pakistan",
+   "region": "Asia-Pacífico",
+   "since": "2026-12-12"
+  },
+  {
+   "iso": "LKA",
+   "es": "Sri Lanka",
+   "en": "Sri Lanka",
+   "region": "Asia-Pacífico",
+   "since": "2026-12-12"
   }
  ]
 }
