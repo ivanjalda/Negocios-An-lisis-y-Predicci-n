@@ -287,22 +287,30 @@
   "mar-ecommerce": "2026-12-12",
   "vnm-digital": "2026-12-12",
   "ind-automation": "2026-12-12",
-  "hun-retail": "2026-12-12"
+  "hun-retail": "2026-12-12",
+  "lka-digital": "2026-12-12",
+  "lka-b2b": "2026-12-12",
+  "bgd-automation": "2026-12-12",
+  "lka-retail": "2026-12-12",
+  "hrv-ecommerce": "2026-12-12",
+  "idn-digital": "2026-12-12",
+  "pan-digital": "2026-12-12",
+  "idn-automation": "2026-12-12",
+  "gtm-digital": "2026-12-12",
+  "pak-retail": "2026-12-12",
+  "dom-automation": "2026-12-12",
+  "per-ecommerce": "2026-12-12"
  },
- "total_guides": 288,
- "updated": "2026-12-12 08:51 UTC",
+ "total_guides": 300,
+ "updated": "2026-12-12 20:49 UTC",
  "improvements": [
-  {
-   "es": "Cobertura ampliada: Bangladés, Pakistán, Sri Lanka",
-   "en": "Coverage expanded: Bangladesh, Pakistan, Sri Lanka"
-  },
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"
   },
   {
-   "es": "288 guías en inglés al día",
-   "en": "288 English guides up to date"
+   "es": "300 guías en inglés al día",
+   "en": "300 English guides up to date"
   }
  ],
  "countries_covered": 96,
