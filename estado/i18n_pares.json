@@ -1,27 +1,28 @@
 {
  "estado": "aviso",
- "resumen": "16 páginas sin hreflang · 2 hreflang a páginas inexistentes",
+ "resumen": "17 páginas sin hreflang · 2 hreflang a páginas inexistentes",
  "acciones": [
   "Añadir hreflang a legal.html"
  ],
  "detalle": {
   "sin": [
    "legal.html",
-   "informes/index.html",
-   "informes/2026-12-07.html",
-   "informes/2026-12-05.html",
-   "informes/2026-12-04.html",
-   "informes/2026-12-10.html",
-   "informes/2026-11-29.html",
+   "data/email_preview_en.html",
+   "data/email_preview.html",
    "informes/2026-12-08.html",
-   "informes/2026-12-02.html",
-   "informes/2026-12-01.html",
    "informes/2026-12-03.html",
+   "informes/2026-12-07.html",
+   "informes/2026-12-04.html",
+   "informes/2026-12-01.html",
    "informes/2026-12-09.html",
    "informes/2026-11-30.html",
+   "informes/2026-12-10.html",
+   "informes/2026-12-11.html",
+   "informes/index.html",
+   "informes/2026-11-29.html",
+   "informes/2026-12-05.html",
    "informes/2026-12-06.html",
-   "data/email_preview.html",
-   "data/email_preview_en.html"
+   "informes/2026-12-02.html"
   ],
   "rotos": [
    [
@@ -34,10 +35,10 @@
    ]
   ]
  },
- "segundos": 0.3,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "i18n_pares",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }

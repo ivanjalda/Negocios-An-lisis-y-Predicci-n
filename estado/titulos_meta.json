@@ -1,35 +1,51 @@
 {
  "estado": "aviso",
- "resumen": "537 páginas revisadas · 513 avisos de longitud/vacíos · 0 títulos duplicados",
+ "resumen": "586 páginas revisadas · 561 avisos de longitud/vacíos · 0 títulos duplicados",
  "acciones": [],
  "detalle": {
   "problemas": [
    [
-    "es/que-vender-online.html",
-    "título largo (85)"
+    "guias/gbr-ecommerce.html",
+    "título largo (91)"
    ],
    [
-    "es/mejor-estado-para-abrir-llc.html",
-    "título largo (85)"
+    "guias/ltu-ecommerce.html",
+    "título largo (88)"
    ],
    [
-    "es/productos-lujo-vs-normales.html",
+    "guias/tur-b2b.html",
     "título largo (80)"
    ],
    [
-    "es/mejores-paises-para-emprender.html",
-    "título largo (72)"
+    "guias/deu-ecommerce.html",
+    "título largo (88)"
    ],
    [
-    "guias/ita-digital.html",
-    "título largo (85)"
-   ],
-   [
-    "guias/bgr-automation.html",
+    "guias/phl-b2b.html",
     "título largo (82)"
    ],
    [
-    "guias/bra-retail.html",
+    "guias/kor-automation.html",
+    "título largo (87)"
+   ],
+   [
+    "guias/are-b2b.html",
+    "título largo (95)"
+   ],
+   [
+    "guias/usa-digital.html",
+    "título largo (93)"
+   ],
+   [
+    "guias/isl-automation.html",
+    "título largo (82)"
+   ],
+   [
+    "guias/cri-automation.html",
+    "título largo (84)"
+   ],
+   [
+    "guias/vnm-b2b.html",
     "título largo (80)"
    ],
    [
@@ -37,92 +53,76 @@
     "título largo (84)"
    ],
    [
-    "guias/kwt-digital.html",
+    "guias/nzl-digital.html",
+    "título largo (92)"
+   ],
+   [
+    "guias/ita-digital.html",
     "título largo (85)"
    ],
    [
-    "guias/irl-automation.html",
-    "título largo (81)"
-   ],
-   [
-    "guias/isl-digital.html",
-    "título largo (87)"
-   ],
-   [
-    "guias/srb-digital.html",
-    "título largo (85)"
-   ],
-   [
-    "guias/tur-b2b.html",
-    "título largo (80)"
-   ],
-   [
-    "guias/nzl-ecommerce.html",
-    "título largo (93)"
-   ],
-   [
-    "guias/swe-retail.html",
-    "título largo (80)"
-   ],
-   [
-    "guias/pol-retail.html",
-    "título largo (81)"
-   ],
-   [
-    "guias/fin-digital.html",
-    "título largo (88)"
-   ],
-   [
-    "guias/ury-digital.html",
+    "guias/ita-ecommerce.html",
     "título largo (86)"
    ],
    [
-    "guias/prt-b2b.html",
-    "título largo (81)"
+    "guias/fin-automation.html",
+    "título largo (83)"
    ],
    [
-    "guias/nor-retail.html",
-    "título largo (81)"
+    "guias/arg-retail.html",
+    "título largo (83)"
    ],
    [
-    "guias/sgp-retail.html",
+    "guias/aus-b2b.html",
     "título largo (82)"
    ],
    [
-    "guias/prt-retail.html",
-    "título largo (82)"
-   ],
-   [
-    "guias/qat-automation.html",
+    "guias/che-retail.html",
     "título largo (79)"
    ],
    [
-    "guias/are-automation.html",
-    "título largo (96)"
+    "guias/rou-digital.html",
+    "título largo (86)"
    ],
    [
-    "guias/cze-automation.html",
-    "título largo (81)"
+    "guias/gbr-automation.html",
+    "título largo (85)"
    ],
    [
     "guias/omn-digital.html",
     "título largo (83)"
    ],
    [
-    "guias/isr-ecommerce.html",
+    "guias/jor-ecommerce.html",
+    "título largo (88)"
+   ],
+   [
+    "guias/omn-automation.html",
+    "título largo (78)"
+   ],
+   [
+    "guias/hkg-ecommerce.html",
+    "título largo (89)"
+   ],
+   [
+    "guias/svk-digital.html",
+    "título largo (89)"
+   ],
+   [
+    "guias/pol-digital.html",
     "título largo (86)"
    ],
    [
-    "guias/cri-retail.html",
-    "título largo (84)"
+    "guias/per-retail.html",
+    "título largo (78)"
    ],
    [
-    "guias/nzl-digital.html",
-    "título largo (92)"
+    "guias/can-b2b.html",
+    "título largo (79)"
    ],
    [
-    "guias/lux-digital.html",
-    "título largo (89)"
+    "guias/sau-automation.html",
+    "título largo (86)"
    ]
   ],
   "duplicados": []
@@ -131,6 +131,6 @@
  "ventas": false,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "titulos_meta",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }

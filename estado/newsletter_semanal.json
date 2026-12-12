@@ -1,13 +1,13 @@
 {
- "resumen": "Boletín semanal (plantilla) con Dinamarca baja en el ranking (de 73.8 a 73.7 puntos); Países Bajos baja en el ranking (de 69.5 a 69.6 puntos); Suiza baja en el ranking (de 74.9 a 75.0 puntos)",
+ "resumen": "Boletín semanal (plantilla) con Servicios B2B en Irlanda (Índice de Viabilidad 84.6/100 (Banco Mundial)); Comercio electrónico en Luxemburgo (Índice de Viabilidad 83.8/100 (Banco Mundial)); Comercio electrónico en Emiratos Árabes Unidos (Índice de Viabilidad 83.5/100 (Banco Mundial))",
  "acciones": [
   "Aprobar y programar el boletín en Brevo"
  ],
  "estado": "ok",
- "segundos": 0.0,
+ "segundos": 0.7,
  "ventas": true,
  "rol": "Responsable de Email y Telegram",
  "motor": "newsletter_semanal",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Atlas · NichoPro, Responsable de Email y Telegram"
 }

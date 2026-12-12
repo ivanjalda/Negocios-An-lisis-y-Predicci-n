@@ -3,13 +3,22 @@
  "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
   {
-   "unidad": "biz_engine.yml",
+   "unidad": "motores-diarios.yml",
    "tipo": "workflow",
-   "score": 95,
-   "area": "Datos y producto",
-   "punto_flojo": "valor",
-   "reforma": "Orientarlo a ventas o a captación: que su salida sea una pieza que pueda usarse para conseguir clientes.",
-   "sustitutos": [],
+   "score": 70,
+   "area": "Redes sociales",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "reciclaje_contenido",
+     "idea": "Reciclar las 5 mejores publicaciones del mes en otro formato (carrusel a vídeo corto, hilo a Pinterest)"
+    },
+    {
+     "id": "hora_optima",
+     "idea": "Ajustar las horas de publicación a lo que midió viralidad en las últimas 4 semanas"
+    }
+   ],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
  ],
@@ -17,8 +26,8 @@
  "cobertura_por_area": {
   "SEO y páginas nuevas": 53,
   "Ventas y conversión": 32,
-  "Captación por email": 26,
-  "Redes sociales": 37,
+  "Captación por email": 27,
+  "Redes sociales": 38,
   "Marketplaces y afiliados": 21,
   "Comunidad y soporte": 19,
   "Datos y producto": 42,
@@ -36,6 +45,6 @@
  "ventas": false,
  "rol": "Analista de Datos del Índice",
  "motor": "evolucion",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Atlas · NichoPro, Analista de Datos del Índice"
 }

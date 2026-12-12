@@ -7,6 +7,14 @@
   "cuadro_de_mando_datos": {
    "fecha": "2026-12-09",
    "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
+  },
+  "reciclaje_contenido": {
+   "fecha": "2026-12-12",
+   "idea": "Reciclar las 5 mejores publicaciones del mes en otro formato (carrusel a vídeo corto, hilo a Pinterest)"
+  },
+  "hora_optima": {
+   "fecha": "2026-12-12",
+   "idea": "Ajustar las horas de publicación a lo que midió viralidad en las últimas 4 semanas"
   }
  }
 }

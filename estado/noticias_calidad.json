@@ -1,11 +1,11 @@
 {
  "estado": "ok",
- "resumen": "200 noticias · idiomas {'en': 106, 'es': 94} · 158 fuentes · 0 duplicadas · 0 con promesas",
+ "resumen": "200 noticias · idiomas {'en': 105, 'es': 95} · 152 fuentes · 0 duplicadas · 0 con promesas",
  "detalle": [],
  "segundos": 0.0,
  "ventas": false,
  "rol": "Editor de Inteligencia de Negocio",
  "motor": "noticias_calidad",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Atlas · NichoPro, Editor de Inteligencia de Negocio"
 }

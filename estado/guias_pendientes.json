@@ -1,115 +1,115 @@
 {
- "resumen": "198 guías pendientes; las 3 mejores: Hungría/ecommerce 47, República Dominicana/retail 47, Chile/b2b 47",
+ "resumen": "189 guías pendientes; las 3 mejores: Guatemala/b2b 45, Panamá/ecommerce 45, Ecuador/retail 45",
  "detalle": [
   [
-   47.4,
-   "Hungría",
-   "ecommerce"
-  ],
-  [
-   47.2,
-   "República Dominicana",
-   "retail"
-  ],
-  [
-   47.2,
-   "Chile",
-   "b2b"
-  ],
-  [
-   47.2,
-   "Bulgaria",
-   "digital"
-  ],
-  [
-   46.7,
-   "Nueva Zelanda",
-   "b2b"
-  ],
-  [
-   46.6,
-   "India",
-   "digital"
-  ],
-  [
-   46.5,
-   "India",
-   "retail"
-  ],
-  [
-   46.4,
-   "Polonia",
-   "ecommerce"
-  ],
-  [
-   46.4,
-   "Grecia",
-   "b2b"
-  ],
-  [
-   46.1,
-   "Ecuador",
-   "b2b"
-  ],
-  [
-   45.8,
-   "Argentina",
-   "retail"
-  ],
-  [
-   45.5,
-   "Malta",
-   "b2b"
-  ],
-  [
-   45.5,
-   "Jordania",
-   "digital"
-  ],
-  [
-   45.4,
-   "Nueva Zelanda",
-   "automation"
-  ],
-  [
-   45.4,
-   "Chile",
-   "retail"
-  ],
-  [
    44.7,
-   "Tailandia",
-   "digital"
+   "Guatemala",
+   "b2b"
   ],
   [
-   44.4,
-   "Tailandia",
+   44.6,
+   "Panamá",
    "ecommerce"
   ],
   [
-   44.4,
-   "Filipinas",
+   44.6,
+   "Ecuador",
+   "retail"
+  ],
+  [
+   44.6,
+   "Croacia",
    "digital"
+  ],
+  [
+   44.6,
+   "Bulgaria",
+   "ecommerce"
+  ],
+  [
+   44.5,
+   "República Dominicana",
+   "ecommerce"
+  ],
+  [
+   44.5,
+   "Omán",
+   "retail"
   ],
   [
    44.3,
-   "Paraguay",
+   "Bulgaria",
+   "retail"
+  ],
+  [
+   44.2,
+   "Marruecos",
+   "ecommerce"
+  ],
+  [
+   44.0,
+   "India",
+   "automation"
+  ],
+  [
+   43.9,
+   "Panamá",
    "digital"
   ],
   [
-   44.1,
-   "El Salvador",
+   43.8,
+   "Hungría",
+   "retail"
+  ],
+  [
+   43.7,
+   "Indonesia",
    "automation"
+  ],
+  [
+   43.6,
+   "Indonesia",
+   "digital"
+  ],
+  [
+   43.5,
+   "Vietnam",
+   "digital"
+  ],
+  [
+   43.5,
+   "Croacia",
+   "ecommerce"
+  ],
+  [
+   43.3,
+   "República Dominicana",
+   "automation"
+  ],
+  [
+   43.2,
+   "Costa de Marfil",
+   "digital"
+  ],
+  [
+   43.0,
+   "Guatemala",
+   "digital"
+  ],
+  [
+   42.9,
+   "Costa de Marfil",
+   "retail"
   ]
  ],
  "acciones": [
-  "Publicar guía de Hungría (ecommerce), índice 47"
+  "Publicar guía de Guatemala (b2b), índice 45"
  ],
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "guias_pendientes",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }

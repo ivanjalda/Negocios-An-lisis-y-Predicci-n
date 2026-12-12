@@ -1,11 +1,13 @@
 {
- "estado": "ok",
- "resumen": "1800 indicadores revisados · 0 sin enlace oficial del Banco Mundial",
- "acciones": [],
+ "estado": "aviso",
+ "resumen": "1860 indicadores revisados · 93 sin enlace oficial del Banco Mundial",
+ "acciones": [
+  "Corregir fuentes de indicadores"
+ ],
  "segundos": 0.0,
  "ventas": false,
  "rol": "Cumplimiento y Fuentes",
  "motor": "fuentes_oficiales",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Atlas · NichoPro, Cumplimiento y Fuentes"
 }

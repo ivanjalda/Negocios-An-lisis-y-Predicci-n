@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "ventana": 30,
  "motores": {
   "accesibilidad": [
@@ -20,6 +20,15 @@
     "h": "c4e08c01b4",
     "v": 0,
     "r": "4 fallos básicos en 537 páginas: {'enlaces vacíos': 0, 'botones sin texto': 0, 'inputs sin label': 0, 'sin lang': 2, 'sin viewport': 2}"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "5c73c3b2cf",
+    "v": 0,
+    "r": "4 fallos básicos en 586 páginas: {'enlaces vacíos': 0, 'botones sin texto': 0, 'inputs sin label': 0, 'sin lang': 2, 'sin viewport': 2}"
    }
   ],
   "actions_salud": [
@@ -36,6 +45,15 @@
     "f": "2026-12-11",
     "e": "ok",
     "s": 1.6,
+    "a": 0,
+    "h": "d55c2f3845",
+    "v": 0,
+    "r": "60 ejecuciones recientes · 0 fallidas en 24 h"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 1.1,
     "a": 0,
     "h": "d55c2f3845",
     "v": 0,
@@ -82,6 +100,15 @@
     "h": "d7edf66b23",
     "v": 1,
     "r": "0 imágenes sin alt arregladas en 0 páginas · quedan 4 en el resto del sitio"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "d7edf66b23",
+    "v": 1,
+    "r": "0 imágenes sin alt arregladas en 0 páginas · quedan 4 en el resto del sitio"
    }
   ],
   "backlinks_prospectos": [
@@ -107,6 +134,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "3e4e6d2c38",
+    "v": 0,
+    "r": "6 bancos/fintech en la guía · 0 con enlace o texto incompleto"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -144,6 +180,15 @@
     "h": "f3c1ffa3a3",
     "v": 0,
     "r": "90 países revisados · 0 anomalías"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "303bd36ed7",
+    "v": 0,
+    "r": "93 países revisados · 0 anomalías"
    }
   ],
   "canonical_og": [
@@ -164,6 +209,15 @@
     "h": "4b20fc6dc2",
     "v": 1,
     "r": "11 carencias de compartición en 537 páginas: {'og:title': 3, 'og:image': 3, 'twitter:card': 3, 'canonical': 2}"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "b0a72acf94",
+    "v": 1,
+    "r": "11 carencias de compartición en 586 páginas: {'og:title': 3, 'og:image': 3, 'twitter:card': 3, 'canonical': 2}"
    }
   ],
   "claims_cumplimiento": [
@@ -184,6 +238,15 @@
     "h": "c32bb3b277",
     "v": 0,
     "r": "537 archivos revisados · 0 con frases que parecen promesa de ganancias o garantía"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.8,
+    "a": 0,
+    "h": "df14e1d4d1",
+    "v": 0,
+    "r": "586 archivos revisados · 0 con frases que parecen promesa de ganancias o garantía"
    }
   ],
   "cobertura_legal": [
@@ -198,6 +261,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "b18bd66f1e",
+    "v": 0,
+    "r": "Páginas legales presentes · 3 páginas sin enlace legal"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -224,6 +296,15 @@
     "h": "f446aeb063",
     "v": 1,
     "r": "252 guías hechas de 450 posibles · ritmo 21.0 al día · faltan 198 (≈ 9 días)"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "a4d0d5d082",
+    "v": 1,
+    "r": "276 guías hechas de 465 posibles · ritmo 21.2 al día · faltan 189 (≈ 9 días)"
    }
   ],
   "combos_pais_sector": [
@@ -238,6 +319,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "f995c7c092",
+    "v": 1,
+    "r": "85 combinaciones hispanas; las mejores: Abrir un negocio de b2b desde España; Abrir un negocio de ecommerce desde España; Abrir un negocio d"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 1,
@@ -264,6 +354,15 @@
     "h": "968675c02e",
     "v": 1,
     "r": "Señales que usan los competidores: {'breadcrumbs': 6, 'howto': 2, 'reading_time': 1, 'toc': 7} · nos faltan: ['reading_time']"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "968675c02e",
+    "v": 1,
+    "r": "Señales que usan los competidores: {'breadcrumbs': 6, 'howto': 2, 'reading_time': 1, 'toc': 7} · nos faltan: ['reading_time']"
    }
   ],
   "contenido_delgado": [
@@ -280,6 +379,15 @@
     "f": "2026-12-11",
     "e": "ok",
     "s": 0.1,
+    "a": 1,
+    "h": "ccebfd085d",
+    "v": 0,
+    "r": "1 páginas con menos de 120 palabras (la más corta: informes/index.html)"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.2,
     "a": 1,
     "h": "ccebfd085d",
     "v": 0,
@@ -304,6 +412,15 @@
     "h": "8349fdbcce",
     "v": 0,
     "r": "0 páginas con recursos http:// inseguros"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "8349fdbcce",
+    "v": 0,
+    "r": "0 páginas con recursos http:// inseguros"
    }
   ],
   "cro_paginas": [
@@ -320,6 +437,15 @@
     "f": "2026-12-11",
     "e": "ok",
     "s": 0.0,
+    "a": 2,
+    "h": "e7b47dfb61",
+    "v": 1,
+    "r": "9 páginas clave puntuadas; la más floja: en/best-countries-to-start-a-business.html (88/100)"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.1,
     "a": 2,
     "h": "e7b47dfb61",
     "v": 1,
@@ -355,6 +481,15 @@
     "h": "7394927516",
     "v": 0,
     "r": "0 páginas de LLC/Amazon con avisos o fuentes que faltan"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "7394927516",
+    "v": 0,
+    "r": "0 páginas de LLC/Amazon con avisos o fuentes que faltan"
    }
   ],
   "dimensiones_imagen": [
@@ -375,6 +510,15 @@
     "h": "f5617c9c3b",
     "v": 0,
     "r": "541 imágenes · 541 sin ancho/alto · 538 sin carga diferida"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "1c3b381399",
+    "v": 0,
+    "r": "590 imágenes · 590 sin ancho/alto · 587 sin carga diferida"
    }
   ],
   "directorios_gratis": [
@@ -406,6 +550,15 @@
     "h": "1674ae5aa9",
     "v": 0,
     "r": "2 páginas de contenido sin el aviso requerido"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.6,
+    "a": 1,
+    "h": "1674ae5aa9",
+    "v": 0,
+    "r": "2 páginas de contenido sin el aviso requerido"
    }
   ],
   "duplicados_texto": [
@@ -422,6 +575,15 @@
     "f": "2026-12-11",
     "e": "ok",
     "s": 0.0,
+    "a": 0,
+    "h": "a4c3339735",
+    "v": 0,
+    "r": "0 grupos de páginas con texto idéntico"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.1,
     "a": 0,
     "h": "a4c3339735",
     "v": 0,
@@ -457,6 +619,15 @@
     "h": "722260ce3b",
     "v": 0,
     "r": "Correos visibles: {'info@nichopro.com': 549} · personales en páginas: 0"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.8,
+    "a": 0,
+    "h": "76591c19c4",
+    "v": 0,
+    "r": "Correos visibles: {'info@nichopro.com': 597} · personales en páginas: 0"
    }
   ],
   "email_preview_calidad": [
@@ -477,6 +648,15 @@
     "h": "4a745541f8",
     "v": 0,
     "r": "Correo diario: 2 carencias legales"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "78d1dbf6cc",
+    "v": 0,
+    "r": "Correo diario: 1 carencias legales"
    }
   ],
   "email_reactivacion": [
@@ -508,6 +688,15 @@
     "h": "39858813f4",
     "v": 0,
     "r": "15 páginas con problemas de encabezados de 537"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 0.1,
+    "a": 1,
+    "h": "1d66d9ae37",
+    "v": 0,
+    "r": "16 páginas con problemas de encabezados de 586"
    }
   ],
   "enlaces_externos": [
@@ -539,6 +728,15 @@
     "h": "498294df28",
     "v": 0,
     "r": "4839 enlaces internos revisados · 0 destinos rotos"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 1.4,
+    "a": 0,
+    "h": "8497a6acb0",
+    "v": 0,
+    "r": "5276 enlaces internos revisados · 0 destinos rotos"
    }
   ],
   "faq_pendientes": [
@@ -570,6 +768,15 @@
     "h": "c83f514608",
     "v": 0,
     "r": "Faltan: favicon, manifest, 404.html"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "c83f514608",
+    "v": 0,
+    "r": "Faltan: favicon, manifest, 404.html"
    }
   ],
   "fuentes_oficiales": [
@@ -590,6 +797,15 @@
     "h": "ff745f5195",
     "v": 0,
     "r": "1800 indicadores revisados · 0 sin enlace oficial del Banco Mundial"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "3a54303765",
+    "v": 0,
+    "r": "1860 indicadores revisados · 93 sin enlace oficial del Banco Mundial"
    }
   ],
   "guia_pdf_producto": [
@@ -621,6 +837,15 @@
     "h": "b52cf91577",
     "v": 0,
     "r": "0 guías con más de 30 días sin refrescar"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "b52cf91577",
+    "v": 0,
+    "r": "0 guías con más de 30 días sin refrescar"
    }
   ],
   "guias_pendientes": [
@@ -641,6 +866,15 @@
     "h": "b6e04f40cf",
     "v": 1,
     "r": "198 guías pendientes; las 3 mejores: Hungría/ecommerce 47, República Dominicana/retail 47, Chile/b2b 47"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "de81c9a603",
+    "v": 1,
+    "r": "189 guías pendientes; las 3 mejores: Guatemala/b2b 45, Panamá/ecommerce 45, Ecuador/retail 45"
    }
   ],
   "hreflang_pares": [
@@ -661,6 +895,15 @@
     "h": "ee1a1696f8",
     "v": 0,
     "r": "521 páginas con hreflang de 537 · 0 destinos inexistentes · 0 sin recíproco"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 1.3,
+    "a": 0,
+    "h": "0a92d252ca",
+    "v": 0,
+    "r": "569 páginas con hreflang de 586 · 0 destinos inexistentes · 0 sin recíproco"
    }
   ],
   "i18n_pares": [
@@ -681,6 +924,15 @@
     "h": "2bff0dc62d",
     "v": 0,
     "r": "16 páginas sin hreflang · 2 hreflang a páginas inexistentes"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 0.1,
+    "a": 1,
+    "h": "79cc40a822",
+    "v": 0,
+    "r": "17 páginas sin hreflang · 2 hreflang a páginas inexistentes"
    }
   ],
   "indicadores_cobertura": [
@@ -695,6 +947,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "ec4e1da0c9",
+    "v": 0,
+    "r": "20 indicadores · 0 países con indicadores que faltan"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -732,6 +993,15 @@
     "h": "75cd688dba",
     "v": 0,
     "r": "23 JSON revisados · 0 inválidos · 2 con fecha de hace más de 3 días: data/corporate_guide.json, data/business_guide.json"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 0.3,
+    "a": 1,
+    "h": "34453b0f17",
+    "v": 0,
+    "r": "23 JSON revisados · 0 inválidos · 5 con fecha de hace más de 3 días: data/corporate_guide.json, data/viralidad.json, data/suscriptores.json"
    }
   ],
   "jurisdicciones_comparativa": [
@@ -752,6 +1022,15 @@
     "h": "f792fcb998",
     "v": 1,
     "r": "6 jurisdicciones comparables · 0 sin fuente oficial"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "f792fcb998",
+    "v": 1,
+    "r": "6 jurisdicciones comparables · 0 sin fuente oficial"
    }
   ],
   "landings_salud": [
@@ -766,6 +1045,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "e72e706709",
+    "v": 1,
+    "r": "14 landings · 0 sin archivo · 0 fuera del sitemap"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -814,6 +1102,15 @@
     "h": "d7f9ab6dd9",
     "v": 1,
     "r": "llms.txt publicado/actualizado con 25 páginas clave"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "d7f9ab6dd9",
+    "v": 1,
+    "r": "llms.txt publicado/actualizado con 25 páginas clave"
    }
   ],
   "mapa_enlaces_internos": [
@@ -830,6 +1127,15 @@
     "f": "2026-12-11",
     "e": "ok",
     "s": 0.5,
+    "a": 0,
+    "h": "e178ea4f8f",
+    "v": 1,
+    "r": "Enlaces entrantes en páginas clave: [(14, 'en/best-countries-to-start-a-business.html'), (14, 'es/mejores-paises-para-emprender.html'), (16,"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.9,
     "a": 0,
     "h": "e178ea4f8f",
     "v": 1,
@@ -854,6 +1160,15 @@
     "h": "5edc63739a",
     "v": 0,
     "r": "8 plataformas en la guía · 0 incompletas"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "5edc63739a",
+    "v": 0,
+    "r": "8 plataformas en la guía · 0 incompletas"
    }
   ],
   "newsletter_semanal": [
@@ -865,6 +1180,15 @@
     "h": "77633b6b09",
     "v": 1,
     "r": "Boletín semanal (plantilla) con Dinamarca baja en el ranking (de 73.8 a 73.7 puntos); Países Bajos baja en el ranking (de 69.5 a 69.6 puntos"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.7,
+    "a": 2,
+    "h": "6e7f541cab",
+    "v": 1,
+    "r": "Boletín semanal (plantilla) con Servicios B2B en Irlanda (Índice de Viabilidad 84.6/100 (Banco Mundial)); Comercio electrónico en Luxemburgo"
    }
   ],
   "noindex_accidental": [
@@ -879,6 +1203,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "47e19e1cc7",
+    "v": 0,
+    "r": "0 páginas de contenido con noindex"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -905,6 +1238,15 @@
     "h": "8438377c58",
     "v": 0,
     "r": "200 noticias · idiomas {'en': 106, 'es': 94} · 158 fuentes · 0 duplicadas · 0 con promesas"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "979f49c35d",
+    "v": 0,
+    "r": "200 noticias · idiomas {'en': 105, 'es': 95} · 152 fuentes · 0 duplicadas · 0 con promesas"
    }
   ],
   "noticias_temas": [
@@ -925,6 +1267,15 @@
     "h": "54e296d33c",
     "v": 1,
     "r": "Categorías más activas: banca 44, tend 44, opor 40"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "14c73b816f",
+    "v": 1,
+    "r": "Categorías más activas: tend 45, banca 43, opor 40"
    }
   ],
   "oportunidades_top": [
@@ -945,6 +1296,15 @@
     "h": "d9da7c28be",
     "v": 1,
     "r": "Top 10: Irlanda/Automatización 90.6; Irlanda/Servicios digitales 89.7; Dinamarca/Comercio electrónico 85.4"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "0193ebd812",
+    "v": 1,
+    "r": "Top 10: Irlanda/Automatización 90.5; Irlanda/Servicios digitales 90.0; Dinamarca/Comercio electrónico 85.6"
    }
   ],
   "organizacion_schema": [
@@ -959,6 +1319,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "89296e15a0",
+    "v": 1,
+    "r": "Tipos en portada: ['Organization', 'PostalAddress', 'WebSite']"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -985,6 +1354,15 @@
     "h": "0f8b43dedb",
     "v": 0,
     "r": "2 páginas sin ningún enlace interno entrante de 537"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "b93968e855",
+    "v": 0,
+    "r": "2 páginas sin ningún enlace interno entrante de 586"
    }
   ],
   "paises_cobertura": [
@@ -1005,6 +1383,15 @@
     "h": "396f11ca97",
     "v": 1,
     "r": "90 países · 252 guías publicadas · 57 países con guías de sector pendientes (faltan 198)"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "ba842de916",
+    "v": 1,
+    "r": "93 países · 276 guías publicadas · 56 países con guías de sector pendientes (faltan 189)"
    }
   ],
   "partners_salud": [
@@ -1036,6 +1423,15 @@
     "h": "759be0f561",
     "v": 0,
     "r": "10 imágenes (0 de más de 400 KB) · JSON más pesado: data/market_intelligence.json (512 KB) · HTML más pesado: index.html (30 KB)"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 1.2,
+    "a": 0,
+    "h": "d6800369f4",
+    "v": 0,
+    "r": "11 imágenes (0 de más de 400 KB) · JSON más pesado: data/market_intelligence.json (506 KB) · HTML más pesado: index.html (30 KB)"
    }
   ],
   "pinterest_pines": [
@@ -1061,6 +1457,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "11ef203edf",
+    "v": 1,
+    "r": "Premium: estado «waiting» · suscriptores None · enlaces de pago 1 (0 con formato dudoso)"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -1097,6 +1502,15 @@
     "e": "ok",
     "s": 0.0,
     "a": 1,
+    "h": "0a6108feb1",
+    "v": 1,
+    "r": "4 borradores de foro (plantilla)"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.8,
+    "a": 2,
     "h": "0a6108feb1",
     "v": 1,
     "r": "4 borradores de foro (plantilla)"
@@ -1142,6 +1556,15 @@
     "h": "304ee3b2ad",
     "v": 1,
     "r": "robots.txt presente · sitemap declarado: sí · rastreadores de IA bloqueados: ninguno"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "304ee3b2ad",
+    "v": 1,
+    "r": "robots.txt presente · sitemap declarado: sí · rastreadores de IA bloqueados: ninguno"
    }
   ],
   "salto_historial": [
@@ -1162,6 +1585,15 @@
     "h": "d834ad23ea",
     "v": 0,
     "r": "12 días de historial · 0 saltos de más de 8 puntos en un día"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "ae56eb9554",
+    "v": 0,
+    "r": "13 días de historial · 0 saltos de más de 8 puntos en un día"
    }
   ],
   "schema_json": [
@@ -1182,6 +1614,15 @@
     "h": "e192a2fb9e",
     "v": 0,
     "r": "569 bloques JSON-LD · 0 inválidos · tipos: {'BreadcrumbList': 534, 'WebPage': 520, 'FAQPage': 14, 'Article': 14, 'HowTo': 6, 'Organization':"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.2,
+    "a": 0,
+    "h": "efb7dab984",
+    "v": 0,
+    "r": "618 bloques JSON-LD · 0 inválidos · tipos: {'BreadcrumbList': 583, 'WebPage': 569, 'FAQPage': 14, 'Article': 14, 'HowTo': 6, 'Organization':"
    }
   ],
   "secretos_pii": [
@@ -1202,6 +1643,15 @@
     "h": "e73b59a168",
     "v": 0,
     "r": "1 archivos con posibles secretos o correos personales (valores NO mostrados)"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 1.9,
+    "a": 1,
+    "h": "e73b59a168",
+    "v": 0,
+    "r": "1 archivos con posibles secretos o correos personales (valores NO mostrados)"
    }
   ],
   "sectores_balance": [
@@ -1216,6 +1666,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "cacfdc2a7b",
+    "v": 0,
+    "r": "Sectores: ecommerce 50, digital 50, retail 50, automation 50, b2b 50"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -1253,6 +1712,15 @@
     "h": "d174bc6830",
     "v": 1,
     "r": "535 URLs en sitemap · 2 páginas del repo sin entrada · 0 entradas sin archivo · robots ok"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 1.0,
+    "a": 1,
+    "h": "3a96f9ae76",
+    "v": 1,
+    "r": "584 URLs en sitemap · 2 páginas del repo sin entrada · 0 entradas sin archivo · robots ok"
    }
   ],
   "sitemap_reparar": [
@@ -1269,6 +1737,15 @@
     "f": "2026-12-11",
     "e": "ok",
     "s": 0.5,
+    "a": 0,
+    "h": "06f434807e",
+    "v": 1,
+    "r": "2 páginas añadidas al sitemap"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.9,
     "a": 0,
     "h": "06f434807e",
     "v": 1,
@@ -1298,6 +1775,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "e4bbb59585",
+    "v": 1,
+    "r": "Suscriptores: modo seco · falta BREVO_API_KEY"
+   },
+   {
+    "f": "2026-12-12",
     "e": "aviso",
     "s": 0.0,
     "a": 0,
@@ -1335,6 +1821,15 @@
     "h": "b6f4ac3135",
     "v": 0,
     "r": "537 páginas revisadas · 513 avisos de longitud/vacíos · 0 títulos duplicados"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "eebbeb402c",
+    "v": 0,
+    "r": "586 páginas revisadas · 561 avisos de longitud/vacíos · 0 títulos duplicados"
    }
   ],
   "uptime_urls": [
@@ -1355,6 +1850,15 @@
     "h": "5815e38079",
     "v": 0,
     "r": "8/8 direcciones responden 200"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 2.2,
+    "a": 0,
+    "h": "5815e38079",
+    "v": 0,
+    "r": "8/8 direcciones responden 200"
    }
   ],
   "x_hilos": [
@@ -1366,6 +1870,15 @@
     "h": "85d6b87898",
     "v": 1,
     "r": "2 hilos preparados: Países Bajos baja en el ranking (de 69.5 a 69.6 puntos); Suiza baja en el ranking (de 74.9 a 75.0 puntos)"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "20f2fc9f80",
+    "v": 1,
+    "r": "2 hilos preparados: Automatización en Singapur (Índice de Viabilidad 85.3/100 (Banco Mundial)); Comercio electrónico en Suiza (Índice de Via"
    }
   ],
   "youtube_guiones": [
@@ -1377,6 +1890,15 @@
     "h": "9d4a25f478",
     "v": 1,
     "r": "Guion largo sobre «Comercio local en Hong Kong» + 3 Shorts"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "9e9e73aea9",
+    "v": 1,
+    "r": "Guion largo sobre «Automatización en Irlanda» + 3 Shorts"
    }
   ]
  }

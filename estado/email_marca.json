@@ -1,12 +1,12 @@
 {
  "estado": "ok",
- "resumen": "Correos visibles: {'info@nichopro.com': 549} · personales en páginas: 0",
+ "resumen": "Correos visibles: {'info@nichopro.com': 597} · personales en páginas: 0",
  "acciones": [],
  "dueno": [],
- "segundos": 0.4,
+ "segundos": 0.8,
  "ventas": false,
  "rol": "Cumplimiento y Fuentes",
  "motor": "email_marca",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Atlas · NichoPro, Cumplimiento y Fuentes"
 }

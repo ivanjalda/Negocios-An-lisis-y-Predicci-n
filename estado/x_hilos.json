@@ -1,5 +1,5 @@
 {
- "resumen": "2 hilos preparados: Países Bajos baja en el ranking (de 69.5 a 69.6 puntos); Suiza baja en el ranking (de 74.9 a 75.0 puntos)",
+ "resumen": "2 hilos preparados: Automatización en Singapur (Índice de Viabilidad 85.3/100 (Banco Mundial)); Comercio electrónico en Suiza (Índice de Viabilidad 85.0/100 (Banco Mundial))",
  "acciones": [
   "Aprobar hilos de X"
  ],
@@ -8,6 +8,6 @@
  "ventas": true,
  "rol": "Responsable de Redes",
  "motor": "x_hilos",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Atlas · NichoPro, Responsable de Redes"
 }

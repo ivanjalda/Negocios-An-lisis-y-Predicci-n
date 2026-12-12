@@ -19,7 +19,7 @@
   "automation": {
    "media": 50.0,
    "mejor": "Irlanda",
-   "peor": "Argelia"
+   "peor": "Ruanda"
   },
   "b2b": {
    "media": 50.0,
@@ -32,6 +32,6 @@
  "ventas": false,
  "rol": "Analista de Datos del Índice",
  "motor": "sectores_balance",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Atlas · NichoPro, Analista de Datos del Índice"
 }

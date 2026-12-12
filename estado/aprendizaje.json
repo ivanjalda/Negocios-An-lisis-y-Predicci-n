@@ -2,10 +2,10 @@
  "ventana_ejecuciones": 30,
  "minimo_para_puntuar": 5,
  "fuente_workflows": "API de GitHub Actions",
- "resumen": "90 unidades vigiladas (81 motores + 9 workflows) · 4 puntuadas · 86 nuevas sin datos suficientes · puntuación media 96 · 10 % peor: biz_engine.yml",
+ "resumen": "90 unidades vigiladas (81 motores + 9 workflows) · 5 puntuadas · 85 nuevas sin datos suficientes · puntuación media 91 · 10 % peor: motores-diarios.yml",
  "estado": "ok",
  "unidades": 90,
- "evaluadas": 4,
+ "evaluadas": 5,
  "nuevas": [
   "accesibilidad",
   "actions_salud",
@@ -91,30 +91,29 @@
   "autoreparacion.yml",
   "equipo-atlas.yml",
   "guia-pdf.yml",
-  "motores-diarios.yml",
   "semanal.yml"
  ],
- "media": 96,
+ "media": 91,
  "bottom10": [
   {
-   "id": "biz_engine.yml",
+   "id": "motores-diarios.yml",
    "tipo": "workflow",
-   "n": 26,
-   "score": 95,
+   "n": 5,
+   "score": 70,
    "fiab": 1.0,
-   "prod": 1.0,
+   "prod": 0.0,
    "efic": 1.0,
-   "valor": 0.5,
-   "nivel": "alto",
-   "nombre": "Motores diarios",
-   "minutos_medios": 2.2
+   "valor": 1.0,
+   "nivel": "medio",
+   "nombre": "Motores del kit (suscriptores y viralidad)",
+   "minutos_medios": 0.2
   }
  ],
  "ranking": [
   {
    "id": "social-publicar.yml",
    "tipo": "workflow",
-   "n": 6,
+   "n": 7,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -127,7 +126,7 @@
   {
    "id": "biz_engine.yml",
    "tipo": "workflow",
-   "n": 26,
+   "n": 28,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -135,12 +134,12 @@
    "valor": 0.5,
    "nivel": "alto",
    "nombre": "Motores diarios",
-   "minutos_medios": 2.2
+   "minutos_medios": 2.7
   },
   {
    "id": "director-yarvis.yml",
    "tipo": "workflow",
-   "n": 8,
+   "n": 10,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -153,7 +152,7 @@
   {
    "id": "noticias.yml",
    "tipo": "workflow",
-   "n": 23,
+   "n": 24,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -161,13 +160,26 @@
    "valor": 0.5,
    "nivel": "alto",
    "nombre": "Noticias cada hora",
-   "minutos_medios": 1.1
+   "minutos_medios": 1.0
+  },
+  {
+   "id": "motores-diarios.yml",
+   "tipo": "workflow",
+   "n": 5,
+   "score": 70,
+   "fiab": 1.0,
+   "prod": 0.0,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "medio",
+   "nombre": "Motores del kit (suscriptores y viralidad)",
+   "minutos_medios": 0.2
   }
  ],
- "segundos": 8.0,
+ "segundos": 7.8,
  "ventas": false,
  "rol": "Analista de Datos del Índice",
  "motor": "aprendizaje",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Atlas · NichoPro, Analista de Datos del Índice"
 }
