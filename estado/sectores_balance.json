@@ -3,7 +3,7 @@
  "detalle": {
   "ecommerce": {
    "media": 49.9,
-   "mejor": "Dinamarca",
+   "mejor": "Singapur",
    "peor": "Etiopía"
   },
   "digital": {
@@ -32,6 +32,6 @@
  "ventas": false,
  "rol": "Analista de Datos del Índice",
  "motor": "sectores_balance",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "firma": "— Equipo Atlas · NichoPro, Analista de Datos del Índice"
 }

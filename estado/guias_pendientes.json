@@ -1,115 +1,115 @@
 {
- "resumen": "189 guías pendientes; las 3 mejores: Guatemala/b2b 45, Panamá/ecommerce 45, Ecuador/retail 45",
+ "resumen": "180 guías pendientes; las 3 mejores: Costa de Marfil/digital 43, Costa de Marfil/retail 43, Jordania/automation 43",
  "detalle": [
   [
-   44.7,
-   "Guatemala",
-   "b2b"
-  ],
-  [
-   44.6,
-   "Panamá",
-   "ecommerce"
-  ],
-  [
-   44.6,
-   "Ecuador",
-   "retail"
-  ],
-  [
-   44.6,
-   "Croacia",
-   "digital"
-  ],
-  [
-   44.6,
-   "Bulgaria",
-   "ecommerce"
-  ],
-  [
-   44.5,
-   "República Dominicana",
-   "ecommerce"
-  ],
-  [
-   44.5,
-   "Omán",
-   "retail"
-  ],
-  [
-   44.3,
-   "Bulgaria",
-   "retail"
-  ],
-  [
-   44.2,
-   "Marruecos",
-   "ecommerce"
-  ],
-  [
-   44.0,
-   "India",
-   "automation"
-  ],
-  [
-   43.9,
-   "Panamá",
-   "digital"
-  ],
-  [
-   43.8,
-   "Hungría",
-   "retail"
-  ],
-  [
-   43.7,
-   "Indonesia",
-   "automation"
-  ],
-  [
-   43.6,
-   "Indonesia",
-   "digital"
-  ],
-  [
-   43.5,
-   "Vietnam",
-   "digital"
-  ],
-  [
-   43.5,
-   "Croacia",
-   "ecommerce"
-  ],
-  [
    43.3,
-   "República Dominicana",
-   "automation"
-  ],
-  [
-   43.2,
    "Costa de Marfil",
    "digital"
   ],
   [
+   43.1,
+   "Costa de Marfil",
+   "retail"
+  ],
+  [
    43.0,
-   "Guatemala",
+   "Jordania",
+   "automation"
+  ],
+  [
+   43.0,
+   "Albania",
    "digital"
   ],
   [
    42.9,
-   "Costa de Marfil",
+   "Sri Lanka",
+   "automation"
+  ],
+  [
+   42.9,
+   "Colombia",
+   "b2b"
+  ],
+  [
+   42.7,
+   "Colombia",
    "retail"
+  ],
+  [
+   42.6,
+   "Rumanía",
+   "b2b"
+  ],
+  [
+   42.6,
+   "Eslovenia",
+   "retail"
+  ],
+  [
+   42.6,
+   "Croacia",
+   "b2b"
+  ],
+  [
+   42.5,
+   "Bangladés",
+   "retail"
+  ],
+  [
+   42.3,
+   "Trinidad y Tobago",
+   "automation"
+  ],
+  [
+   42.3,
+   "Japón",
+   "digital"
+  ],
+  [
+   42.1,
+   "Lituania",
+   "b2b"
+  ],
+  [
+   42.1,
+   "Albania",
+   "ecommerce"
+  ],
+  [
+   42.0,
+   "Rumanía",
+   "ecommerce"
+  ],
+  [
+   41.2,
+   "Turquía",
+   "digital"
+  ],
+  [
+   41.2,
+   "Brasil",
+   "digital"
+  ],
+  [
+   41.1,
+   "El Salvador",
+   "digital"
+  ],
+  [
+   41.1,
+   "Ecuador",
+   "digital"
   ]
  ],
  "acciones": [
-  "Publicar guía de Guatemala (b2b), índice 45"
+  "Publicar guía de Costa de Marfil (digital), índice 43"
  ],
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "guias_pendientes",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }

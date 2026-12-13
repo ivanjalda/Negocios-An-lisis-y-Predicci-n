@@ -1,9 +1,9 @@
-# INFORME AL DIRECTOR — NichoPro · 2026-12-12
+# INFORME AL DIRECTOR — NichoPro · 2026-12-13
 
 Equipo **Atlas** → ALTAIR (Dirección de Producto, Contenido y Portafolio). Firmado: — Equipo Atlas · NichoPro, Jefatura de Atlas.
 
 ## Resumen
-- Motores nuevos ejecutados hoy: 60 de 83 (ok 50 · avisos 10 · errores 0) en 10 s.
+- Motores nuevos ejecutados hoy: 61 de 83 (ok 52 · avisos 9 · errores 0) en 11 s.
 - Total del equipo: 106 motores reales (23 existentes + 83 nuevos).
 - Cambios aplicados hoy en la web: 3 · propuestas listas: 8.
 
@@ -13,29 +13,29 @@ Equipo **Atlas** → ALTAIR (Dirección de Producto, Contenido y Portafolio). Fi
 
 ## Ventas y captación de clientes
 - **alt_imagenes**: 0 imágenes sin alt arregladas en 0 páginas · quedan 4 en el resto del sitio
-- **canonical_og**: 11 carencias de compartición en 586 páginas: {'og:title': 3, 'og:image': 3, 'twitter:card': 3, 'canonical': 2}
-- **cola_guias**: 276 guías hechas de 465 posibles · ritmo 21.2 al día · faltan 189 (≈ 9 días)
+- **canonical_og**: 11 carencias de compartición en 635 páginas: {'og:title': 3, 'og:image': 3, 'twitter:card': 3, 'canonical': 2}
+- **cola_guias**: 300 guías hechas de 480 posibles · ritmo 21.4 al día · faltan 180 (≈ 8 días)
 - **combos_pais_sector**: 85 combinaciones hispanas; las mejores: Abrir un negocio de b2b desde España; Abrir un negocio de ecommerce desde España; Abrir un negocio de digital desde España
 - **competencia_senales**: Señales que usan los competidores: {'breadcrumbs': 6, 'howto': 2, 'reading_time': 1, 'toc': 7} · nos faltan: ['reading_time']
 - **cro_paginas**: 9 páginas clave puntuadas; la más floja: en/best-countries-to-start-a-business.html (88/100)
-- **guias_pendientes**: 189 guías pendientes; las 3 mejores: Guatemala/b2b 45, Panamá/ecommerce 45, Ecuador/retail 45
+- **cta_variantes**: Variantes para 4 páginas clave
+- **guias_pendientes**: 180 guías pendientes; las 3 mejores: Costa de Marfil/digital 43, Costa de Marfil/retail 43, Jordania/automation 43
 - **jurisdicciones_comparativa**: 6 jurisdicciones comparables · 0 sin fuente oficial
 - **landings_salud**: 14 landings · 0 sin archivo · 0 fuera del sitemap
+- **linkedin_post**: 2 publicaciones (plantilla)
 - **llms_txt**: llms.txt publicado/actualizado con 25 páginas clave
 - **mapa_enlaces_internos**: Enlaces entrantes en páginas clave: [(14, 'en/best-countries-to-start-a-business.html'), (14, 'es/mejores-paises-para-emprender.html'), (16, 'en/best-state-to-form-llc.html'), (16, 'en/sell-on-amazon-us-from-abroad.html'), (16, 'es/llc-estados-unidos-extranjero.html')]
-- **newsletter_semanal**: Boletín semanal (plantilla) con Servicios B2B en Irlanda (Índice de Viabilidad 84.6/100 (Banco Mundial)); Comercio electrónico en Luxemburgo (Índice de Viabilidad 83.8/100 (Banco Mundial)); Comercio electrónico en Emiratos Árabes Unidos (Índice de Viabilidad 83.5/100 (Banco Mundial))
-- **noticias_temas**: Categorías más activas: tend 45, banca 43, opor 40
-- **oportunidades_top**: Top 10: Irlanda/Automatización 90.5; Irlanda/Servicios digitales 90.0; Dinamarca/Comercio electrónico 85.6
+- **noticias_temas**: Categorías más activas: tend 45, banca 41, opor 38
+- **oportunidades_top**: Top 10: Irlanda/Servicios digitales 90.2; Irlanda/Automatización 90.2; Singapur/Comercio electrónico 85.7
 - **organizacion_schema**: Tipos en portada: ['Organization', 'PostalAddress', 'WebSite']
-- **paises_cobertura**: 93 países · 276 guías publicadas · 56 países con guías de sector pendientes (faltan 189)
+- **paises_cobertura**: 96 países · 300 guías publicadas · 58 países con guías de sector pendientes (faltan 180)
 - **premium_estado**: Premium: estado «waiting» · suscriptores None · enlaces de pago 1 (0 con formato dudoso)
-- **reddit_quora**: 4 borradores de foro (plantilla)
+- **resenas_reales**: 0 opiniones válidas de 0 en data/opiniones.json
 - **robots_ia**: robots.txt presente · sitemap declarado: sí · rastreadores de IA bloqueados: ninguno
-- **sitemap_cobertura**: 584 URLs en sitemap · 2 páginas del repo sin entrada · 0 entradas sin archivo · robots ok
+- **seo_brechas**: 19 búsquedas objetivo: 9 cubiertas · 10 sin página
+- **sitemap_cobertura**: 633 URLs en sitemap · 2 páginas del repo sin entrada · 0 entradas sin archivo · robots ok
 - **sitemap_reparar**: 2 páginas añadidas al sitemap
 - **suscriptores_estado**: Suscriptores: modo seco · falta BREVO_API_KEY
-- **x_hilos**: 2 hilos preparados: Automatización en Singapur (Índice de Viabilidad 85.3/100 (Banco Mundial)); Comercio electrónico en Suiza (Índice de Viabilidad 85.0/100 (Banco Mundial))
-- **youtube_guiones**: Guion largo sobre «Automatización en Irlanda» + 3 Shorts
 
 ## Top 5 acciones para la Dirección
 - canonical_og: Añadir og:title a legal.html
@@ -51,25 +51,24 @@ Equipo **Atlas** → ALTAIR (Dirección de Producto, Contenido y Portafolio). Fi
 
 ## Propuestas pendientes de aprobación (precios, correos, redes, marketplaces)
 - `propuestas/cro_paginas.md`
+- `propuestas/cta_variantes.md`
 - `propuestas/jurisdicciones_comparativa.md`
-- `propuestas/newsletter_semanal.md`
+- `propuestas/linkedin_post.md`
 - `propuestas/noticias_temas.md`
 - `propuestas/oportunidades_top.md`
-- `propuestas/reddit_quora.md`
-- `propuestas/x_hilos.md`
-- `propuestas/youtube_guiones.md`
+- `propuestas/resenas_reales.md`
+- `propuestas/seo_brechas.md`
 
 ## Alertas
-- titulos_meta (aviso): 586 páginas revisadas · 561 avisos de longitud/vacíos · 0 títulos duplicados
-- encabezados (aviso): 16 páginas con problemas de encabezados de 586
-- i18n_pares (aviso): 17 páginas sin hreflang · 2 hreflang a páginas inexistentes
-- dimensiones_imagen (aviso): 590 imágenes · 590 sin ancho/alto · 587 sin carga diferida
+- titulos_meta (aviso): 635 páginas revisadas · 609 avisos de longitud/vacíos · 0 títulos duplicados
+- encabezados (aviso): 17 páginas con problemas de encabezados de 635
+- i18n_pares (aviso): 18 páginas sin hreflang · 2 hreflang a páginas inexistentes
+- dimensiones_imagen (aviso): 639 imágenes · 639 sin ancho/alto · 636 sin carga diferida
 - favicon_manifest (aviso): Faltan: favicon, manifest, 404.html
-- json_publicos_salud (aviso): 23 JSON revisados · 0 inválidos · 5 con fecha de hace más de 3 días: data/corporate_guide.json, data/viralidad.json, data/suscriptores.json
+- json_publicos_salud (aviso): 23 JSON revisados · 0 inválidos · 5 con fecha de hace más de 3 días: data/suscriptores.json, data/viralidad.json, data/business_guide.json
 - suscriptores_estado (aviso): Suscriptores: modo seco · falta BREVO_API_KEY
+- email_preview_calidad (aviso): Correo diario: 2 carencias legales
 - secretos_pii (aviso): 1 archivos con posibles secretos o correos personales (valores NO mostrados)
-- email_preview_calidad (aviso): Correo diario: 1 carencias legales
-- fuentes_oficiales (aviso): 1860 indicadores revisados · 93 sin enlace oficial del Banco Mundial
 
 ## Necesita al dueño
 - Aprobar (o descartar) las propuestas de precio, correos y redes en `propuestas/`; nada de eso se aplica solo.

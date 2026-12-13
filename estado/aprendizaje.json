@@ -98,7 +98,7 @@
   {
    "id": "motores-diarios.yml",
    "tipo": "workflow",
-   "n": 5,
+   "n": 6,
    "score": 70,
    "fiab": 1.0,
    "prod": 0.0,
@@ -113,7 +113,7 @@
   {
    "id": "social-publicar.yml",
    "tipo": "workflow",
-   "n": 7,
+   "n": 9,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -126,7 +126,7 @@
   {
    "id": "biz_engine.yml",
    "tipo": "workflow",
-   "n": 28,
+   "n": 30,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -134,12 +134,12 @@
    "valor": 0.5,
    "nivel": "alto",
    "nombre": "Motores diarios",
-   "minutos_medios": 2.7
+   "minutos_medios": 2.8
   },
   {
    "id": "director-yarvis.yml",
    "tipo": "workflow",
-   "n": 10,
+   "n": 11,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -152,7 +152,7 @@
   {
    "id": "noticias.yml",
    "tipo": "workflow",
-   "n": 24,
+   "n": 26,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -165,7 +165,7 @@
   {
    "id": "motores-diarios.yml",
    "tipo": "workflow",
-   "n": 5,
+   "n": 6,
    "score": 70,
    "fiab": 1.0,
    "prod": 0.0,
@@ -176,10 +176,10 @@
    "minutos_medios": 0.2
   }
  ],
- "segundos": 7.8,
+ "segundos": 7.5,
  "ventas": false,
  "rol": "Analista de Datos del Índice",
  "motor": "aprendizaje",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "firma": "— Equipo Atlas · NichoPro, Analista de Datos del Índice"
 }
