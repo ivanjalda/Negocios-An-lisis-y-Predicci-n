@@ -293,6 +293,27 @@
    "en": "Sri Lanka",
    "region": "Asia-Pacífico",
    "since": "2026-12-12"
+  },
+  {
+   "iso": "NPL",
+   "es": "Nepal",
+   "en": "Nepal",
+   "region": "Asia-Pacífico",
+   "since": "2026-12-13"
+  },
+  {
+   "iso": "KAZ",
+   "es": "Kazajistán",
+   "en": "Kazakhstan",
+   "region": "Asia-Pacífico",
+   "since": "2026-12-13"
+  },
+  {
+   "iso": "UZB",
+   "es": "Uzbekistán",
+   "en": "Uzbekistan",
+   "region": "Asia-Pacífico",
+   "since": "2026-12-13"
   }
  ]
 }
