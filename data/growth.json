@@ -311,22 +311,30 @@
   "rou-b2b": "2026-12-13",
   "hrv-b2b": "2026-12-13",
   "bgd-retail": "2026-12-13",
-  "jpn-digital": "2026-12-13"
+  "jpn-digital": "2026-12-13",
+  "kaz-digital": "2026-12-13",
+  "kaz-b2b": "2026-12-13",
+  "kaz-automation": "2026-12-13",
+  "kaz-ecommerce": "2026-12-13",
+  "uzb-digital": "2026-12-13",
+  "uzb-b2b": "2026-12-13",
+  "uzb-automation": "2026-12-13",
+  "tto-automation": "2026-12-13",
+  "rou-ecommerce": "2026-12-13",
+  "alb-ecommerce": "2026-12-13",
+  "ltu-b2b": "2026-12-13",
+  "bra-digital": "2026-12-13"
  },
- "total_guides": 312,
- "updated": "2026-12-13 06:56 UTC",
+ "total_guides": 324,
+ "updated": "2026-12-13 19:59 UTC",
  "improvements": [
-  {
-   "es": "Cobertura ampliada: Nepal, Kazajistán, Uzbekistán",
-   "en": "Coverage expanded: Nepal, Kazakhstan, Uzbekistan"
-  },
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"
   },
   {
-   "es": "312 guías en inglés al día",
-   "en": "312 English guides up to date"
+   "es": "324 guías en inglés al día",
+   "en": "324 English guides up to date"
   }
  ],
  "countries_covered": 99,

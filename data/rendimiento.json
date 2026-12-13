@@ -1,7 +1,7 @@
 {
  "dentro_del_limite_pct": 100.0,
  "fuera_de_limite": {},
- "generado": "2026-12-13T06:57:03+00:00",
+ "generado": "2026-12-13T19:59:50+00:00",
  "limites_kb": {
   "guias": 120,
   "portada": 600
@@ -9,15 +9,15 @@
  "mas_pesadas": [
   [
    "index.html",
-   146.2
+   146.6
   ],
   [
    "guias/index.html",
-   37.2
+   38.2
   ],
   [
    "en/guides/index.html",
-   36.0
+   36.9
   ],
   [
    "informes/2026-12-10.html",
@@ -28,7 +28,7 @@
    20.0
   ]
  ],
- "media_kb": 16.0,
+ "media_kb": 15.9,
  "negocio": "NichoPro",
- "paginas": 658
+ "paginas": 682
 }

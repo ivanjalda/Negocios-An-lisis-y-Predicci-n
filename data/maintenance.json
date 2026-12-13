@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13 06:57 UTC",
- "ok": 4,
+ "updated": "2026-12-13 19:59 UTC",
+ "ok": 5,
  "total": 6,
  "checks": [
   {
@@ -42,12 +42,10 @@
    "id": "links",
    "es": "Enlaces oficiales revisados (63)",
    "en": "Official links checked (63)",
-   "ok": false,
-   "detail": "https://www.registradores.org/ (0)"
+   "ok": true,
+   "detail": ""
   }
  ],
  "fixes": [],
- "broken_links": [
-  "https://www.registradores.org/ (0)"
- ]
+ "broken_links": []
 }
