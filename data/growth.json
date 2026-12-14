@@ -335,22 +335,30 @@
   "slv-digital": "2026-12-14",
   "alb-automation": "2026-12-14",
   "ury-automation": "2026-12-14",
-  "mar-retail": "2026-12-14"
+  "mar-retail": "2026-12-14",
+  "khm-automation": "2026-12-14",
+  "grc-digital": "2026-12-14",
+  "pry-automation": "2026-12-14",
+  "geo-automation": "2026-12-14",
+  "arg-automation": "2026-12-14",
+  "egy-b2b": "2026-12-14",
+  "svn-b2b": "2026-12-14",
+  "dza-retail": "2026-12-14",
+  "srb-ecommerce": "2026-12-14",
+  "zaf-b2b": "2026-12-14",
+  "hun-b2b": "2026-12-14",
+  "svk-b2b": "2026-12-14"
  },
- "total_guides": 336,
- "updated": "2026-12-14 07:05 UTC",
+ "total_guides": 348,
+ "updated": "2026-12-14 22:45 UTC",
  "improvements": [
-  {
-   "es": "Cobertura ampliada: Camboya, Mongolia, Fiyi",
-   "en": "Coverage expanded: Cambodia, Mongolia, Fiji"
-  },
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"
   },
   {
-   "es": "336 guías en inglés al día",
-   "en": "336 English guides up to date"
+   "es": "348 guías en inglés al día",
+   "en": "348 English guides up to date"
   }
  ],
  "countries_covered": 102,
