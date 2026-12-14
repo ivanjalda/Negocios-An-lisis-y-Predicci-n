@@ -1,5 +1,5 @@
 {
- "resumen": "7 pines preparados (plantilla) con temas: Servicios digitales en Irlanda (Índice de Viabilidad 89.5/100 (Banco Mundial)); Automatización en Singapur (Índice de Viabilidad 85.6/100 (Banco Mundial)); Comercio electrónico en Dinamarca (Índice de Viabilidad 85.4/100 (Banco Mundial))",
+ "resumen": "7 pines preparados (plantilla) con temas: Automatización en Hong Kong (Índice de Viabilidad 81.1/100 (Banco Mundial)); Comercio electrónico en Noruega (Índice de Viabilidad 80.7/100 (Banco Mundial)); Comercio local en Hong Kong (Índice de Viabilidad 80.6/100 (Banco Mundial))",
  "acciones": [
   "Aprobar los 7 pines de la semana (propuestas/pinterest_pines.md)"
  ],
@@ -8,6 +8,6 @@
  "ventas": true,
  "rol": "Responsable de Redes",
  "motor": "pinterest_pines",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-14",
  "firma": "— Equipo Atlas · NichoPro, Responsable de Redes"
 }

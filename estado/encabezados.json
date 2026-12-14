@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "17 páginas con problemas de encabezados de 635",
+ "resumen": "18 páginas con problemas de encabezados de 684",
  "detalle": [
   [
    "index.html",
@@ -15,27 +15,15 @@
    "H1=0"
   ],
   [
+   "informes/2026-12-08.html",
+   "salto de nivel"
+  ],
+  [
    "informes/2026-12-03.html",
    "salto de nivel"
   ],
   [
-   "informes/2026-11-29.html",
-   "salto de nivel"
-  ],
-  [
-   "informes/2026-12-06.html",
-   "salto de nivel"
-  ],
-  [
-   "informes/2026-12-05.html",
-   "salto de nivel"
-  ],
-  [
-   "informes/2026-12-12.html",
-   "salto de nivel"
-  ],
-  [
-   "informes/2026-12-08.html",
+   "informes/2026-12-07.html",
    "salto de nivel"
   ],
   [
@@ -43,19 +31,11 @@
    "salto de nivel"
   ],
   [
-   "informes/2026-11-30.html",
-   "salto de nivel"
-  ],
-  [
    "informes/2026-12-01.html",
    "salto de nivel"
   ],
   [
-   "informes/2026-12-11.html",
-   "salto de nivel"
-  ],
-  [
-   "informes/2026-12-02.html",
+   "informes/2026-12-12.html",
    "salto de nivel"
   ],
   [
@@ -63,11 +43,35 @@
    "salto de nivel"
   ],
   [
+   "informes/2026-11-30.html",
+   "salto de nivel"
+  ],
+  [
    "informes/2026-12-10.html",
    "salto de nivel"
   ],
   [
-   "informes/2026-12-07.html",
+   "informes/2026-12-11.html",
+   "salto de nivel"
+  ],
+  [
+   "informes/2026-11-29.html",
+   "salto de nivel"
+  ],
+  [
+   "informes/2026-12-05.html",
+   "salto de nivel"
+  ],
+  [
+   "informes/2026-12-06.html",
+   "salto de nivel"
+  ],
+  [
+   "informes/2026-12-02.html",
+   "salto de nivel"
+  ],
+  [
+   "informes/2026-12-13.html",
    "salto de nivel"
   ]
  ],
@@ -78,6 +82,6 @@
  "ventas": false,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "encabezados",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }

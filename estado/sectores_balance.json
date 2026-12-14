@@ -13,7 +13,7 @@
   },
   "retail": {
    "media": 50.0,
-   "mejor": "Hong Kong",
+   "mejor": "Japón",
    "peor": "Georgia"
   },
   "automation": {
@@ -32,6 +32,6 @@
  "ventas": false,
  "rol": "Analista de Datos del Índice",
  "motor": "sectores_balance",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "firma": "— Equipo Atlas · NichoPro, Analista de Datos del Índice"
 }

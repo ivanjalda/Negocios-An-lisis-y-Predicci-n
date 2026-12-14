@@ -1,136 +1,136 @@
 {
  "estado": "aviso",
- "resumen": "635 páginas revisadas · 609 avisos de longitud/vacíos · 0 títulos duplicados",
+ "resumen": "684 páginas revisadas · 657 avisos de longitud/vacíos · 0 títulos duplicados",
  "acciones": [],
  "detalle": {
   "problemas": [
    [
-    "es/mejor-estado-para-abrir-llc.html",
-    "título largo (85)"
+    "guias/gbr-ecommerce.html",
+    "título largo (91)"
    ],
    [
-    "es/mejores-paises-para-emprender.html",
-    "título largo (72)"
+    "guias/ltu-ecommerce.html",
+    "título largo (88)"
    ],
    [
-    "es/que-vender-online.html",
-    "título largo (85)"
-   ],
-   [
-    "es/productos-lujo-vs-normales.html",
+    "guias/tur-b2b.html",
     "título largo (80)"
    ],
    [
-    "data/email_preview_en.html",
-    "sin descripción"
+    "guias/deu-ecommerce.html",
+    "título largo (88)"
    ],
    [
-    "data/email_preview.html",
-    "sin descripción"
+    "guias/bgr-ecommerce.html",
+    "título largo (88)"
    ],
    [
-    "en/what-to-sell-online.html",
+    "guias/bra-digital.html",
+    "título largo (85)"
+   ],
+   [
+    "guias/phl-b2b.html",
     "título largo (82)"
    ],
    [
-    "en/luxury-vs-regular-products.html",
-    "título largo (71)"
+    "guias/rou-b2b.html",
+    "título largo (80)"
    ],
    [
-    "en/best-state-to-form-llc.html",
-    "título largo (78)"
+    "guias/pan-ecommerce.html",
+    "título largo (86)"
    ],
    [
-    "en/guides/nzl-retail.html",
+    "guias/kaz-automation.html",
+    "título largo (84)"
+   ],
+   [
+    "guias/kor-automation.html",
+    "título largo (87)"
+   ],
+   [
+    "guias/are-b2b.html",
+    "título largo (95)"
+   ],
+   [
+    "guias/usa-digital.html",
+    "título largo (93)"
+   ],
+   [
+    "guias/isl-automation.html",
+    "título largo (82)"
+   ],
+   [
+    "guias/rou-ecommerce.html",
+    "título largo (87)"
+   ],
+   [
+    "guias/cri-automation.html",
+    "título largo (84)"
+   ],
+   [
+    "guias/vnm-b2b.html",
+    "título largo (80)"
+   ],
+   [
+    "guias/lux-automation.html",
+    "título largo (84)"
+   ],
+   [
+    "guias/nzl-digital.html",
+    "título largo (92)"
+   ],
+   [
+    "guias/ita-digital.html",
+    "título largo (85)"
+   ],
+   [
+    "guias/ita-ecommerce.html",
+    "título largo (86)"
+   ],
+   [
+    "guias/fin-automation.html",
     "título largo (83)"
    ],
    [
-    "en/guides/chn-digital.html",
-    "título largo (81)"
-   ],
-   [
-    "en/guides/nzl-automation.html",
-    "título largo (82)"
-   ],
-   [
-    "en/guides/irl-ecommerce.html",
-    "título largo (78)"
-   ],
-   [
-    "en/guides/irl-b2b.html",
-    "título largo (79)"
-   ],
-   [
-    "en/guides/dnk-ecommerce.html",
-    "título largo (78)"
-   ],
-   [
-    "en/guides/vnm-automation.html",
-    "título largo (78)"
-   ],
-   [
-    "en/guides/dnk-retail.html",
-    "título largo (79)"
-   ],
-   [
-    "en/guides/ind-automation.html",
-    "título largo (76)"
-   ],
-   [
-    "en/guides/idn-b2b.html",
-    "título largo (81)"
-   ],
-   [
-    "en/guides/jpn-b2b.html",
-    "título largo (77)"
-   ],
-   [
-    "en/guides/pol-retail.html",
-    "título largo (78)"
-   ],
-   [
-    "en/guides/bhr-b2b.html",
-    "título largo (79)"
-   ],
-   [
-    "en/guides/pan-digital.html",
-    "título largo (82)"
-   ],
-   [
-    "en/guides/gbr-automation.html",
-    "título largo (89)"
-   ],
-   [
-    "en/guides/est-digital.html",
+    "guias/arg-retail.html",
     "título largo (83)"
    ],
    [
-    "en/guides/chn-ecommerce.html",
-    "título largo (76)"
+    "guias/aus-b2b.html",
+    "título largo (82)"
    ],
    [
-    "en/guides/nor-ecommerce.html",
-    "título largo (77)"
+    "guias/hun-retail.html",
+    "título largo (81)"
    ],
    [
-    "en/guides/swe-automation.html",
-    "título largo (77)"
+    "guias/che-retail.html",
+    "título largo (79)"
    ],
    [
-    "en/guides/per-ecommerce.html",
-    "título largo (75)"
+    "guias/rou-digital.html",
+    "título largo (86)"
    ],
    [
-    "en/guides/fra-retail.html",
-    "título largo (78)"
+    "guias/gbr-automation.html",
+    "título largo (85)"
+   ],
+   [
+    "guias/omn-digital.html",
+    "título largo (83)"
+   ],
+   [
+    "guias/jor-ecommerce.html",
+    "título largo (88)"
    ]
   ],
   "duplicados": []
  },
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": false,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "titulos_meta",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }

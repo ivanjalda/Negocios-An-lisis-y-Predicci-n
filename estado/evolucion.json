@@ -1,7 +1,103 @@
 {
  "estado": "ok",
- "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
+ "resumen": "7 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
+  {
+   "unidad": "actions_salud",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Fiabilidad y coste",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "presupuesto_minutos",
+     "idea": "Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar"
+    },
+    {
+     "id": "pruebas_de_humo",
+     "idea": "Prueba de humo semanal de las páginas clave en móvil"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "bancos_guia_salud",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Fiabilidad y coste",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "presupuesto_minutos",
+     "idea": "Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar"
+    },
+    {
+     "id": "pruebas_de_humo",
+     "idea": "Prueba de humo semanal de las páginas clave en móvil"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "cobertura_legal",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Calidad y cumplimiento",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "revision_claims_ia",
+     "idea": "Segunda revisión de cada texto generado por IA contra una lista de frases prohibidas antes de publicarlo"
+    },
+    {
+     "id": "auditoria_enlaces_afiliados",
+     "idea": "Comprobar que cada enlace de afiliación lleve su aviso visible"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "contenido_mixto",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "cumplimiento_llc",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Calidad y cumplimiento",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "revision_claims_ia",
+     "idea": "Segunda revisión de cada texto generado por IA contra una lista de frases prohibidas antes de publicarlo"
+    },
+    {
+     "id": "auditoria_enlaces_afiliados",
+     "idea": "Comprobar que cada enlace de afiliación lleve su aviso visible"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "duplicados_texto",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
   {
    "unidad": "motores-diarios.yml",
    "tipo": "workflow",
@@ -9,12 +105,7 @@
    "area": "Redes sociales",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
-   "sustitutos": [
-    {
-     "id": "colaboraciones_micro",
-     "idea": "Lista de 20 cuentas pequeñas del sector para colaboraciones sin coste"
-    }
-   ],
+   "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
  ],
@@ -35,12 +126,12 @@
  },
  "solo_propone": true,
  "acciones": [
-  "Revisar propuestas/evolucion.md: 1 sustituciones y 0 motores nuevos"
+  "Revisar propuestas/evolucion.md: 7 sustituciones y 0 motores nuevos"
  ],
  "segundos": 0.0,
  "ventas": false,
  "rol": "Analista de Datos del Índice",
  "motor": "evolucion",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "firma": "— Equipo Atlas · NichoPro, Analista de Datos del Índice"
 }

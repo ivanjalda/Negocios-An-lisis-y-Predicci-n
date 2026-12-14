@@ -19,6 +19,22 @@
   "colaboraciones_micro": {
    "fecha": "2026-12-13",
    "idea": "Lista de 20 cuentas pequeñas del sector para colaboraciones sin coste"
+  },
+  "presupuesto_minutos": {
+   "fecha": "2026-12-14",
+   "idea": "Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar"
+  },
+  "pruebas_de_humo": {
+   "fecha": "2026-12-14",
+   "idea": "Prueba de humo semanal de las páginas clave en móvil"
+  },
+  "revision_claims_ia": {
+   "fecha": "2026-12-14",
+   "idea": "Segunda revisión de cada texto generado por IA contra una lista de frases prohibidas antes de publicarlo"
+  },
+  "auditoria_enlaces_afiliados": {
+   "fecha": "2026-12-14",
+   "idea": "Comprobar que cada enlace de afiliación lleve su aviso visible"
   }
  }
 }

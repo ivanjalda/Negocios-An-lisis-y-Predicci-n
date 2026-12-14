@@ -2,54 +2,59 @@
  "resumen": "85 combinaciones hispanas; las mejores: Abrir un negocio de b2b desde España; Abrir un negocio de ecommerce desde España; Abrir un negocio de digital desde España",
  "detalle": [
   [
-   70.9,
+   71.0,
    "Abrir un negocio de b2b desde España",
    "ESP"
   ],
   [
-   69.7,
+   70.3,
    "Abrir un negocio de ecommerce desde España",
    "ESP"
   ],
   [
-   65.1,
+   65.4,
    "Abrir un negocio de digital desde España",
    "ESP"
   ],
   [
-   64.4,
+   64.6,
    "Abrir un negocio de digital desde Costa Rica",
    "CRI"
   ],
   [
-   58.4,
+   59.2,
+   "Abrir un negocio de retail desde México",
+   "MEX"
+  ],
+  [
+   59.2,
    "Abrir un negocio de retail desde España",
    "ESP"
   ],
   [
    58.3,
-   "Abrir un negocio de retail desde México",
-   "MEX"
-  ],
-  [
-   57.6,
-   "Abrir un negocio de ecommerce desde Costa Rica",
-   "CRI"
-  ],
-  [
-   57.4,
    "Abrir un negocio de ecommerce desde Chile",
    "CHL"
   ],
   [
-   57.3,
+   58.2,
+   "Abrir un negocio de ecommerce desde Costa Rica",
+   "CRI"
+  ],
+  [
+   57.9,
    "Abrir un negocio de automation desde España",
    "ESP"
   ],
   [
-   56.0,
+   56.2,
    "Abrir un negocio de b2b desde Argentina",
    "ARG"
+  ],
+  [
+   55.8,
+   "Abrir un negocio de ecommerce desde Uruguay",
+   "URY"
   ],
   [
    55.5,
@@ -57,59 +62,54 @@
    "CRI"
   ],
   [
-   55.4,
-   "Abrir un negocio de ecommerce desde Uruguay",
-   "URY"
-  ],
-  [
-   54.6,
+   55.0,
    "Abrir un negocio de digital desde Uruguay",
    "URY"
   ],
   [
-   54.2,
+   54.6,
    "Abrir un negocio de automation desde México",
    "MEX"
   ],
   [
-   52.1,
+   52.6,
    "Abrir un negocio de automation desde Costa Rica",
    "CRI"
   ],
   [
-   52.0,
+   52.4,
    "Abrir un negocio de retail desde El Salvador",
    "SLV"
   ],
   [
-   51.7,
+   52.0,
    "Abrir un negocio de digital desde Argentina",
    "ARG"
   ],
   [
-   51.2,
+   51.7,
    "Abrir un negocio de b2b desde Perú",
    "PER"
   ],
   [
-   50.7,
+   51.3,
    "Abrir un negocio de ecommerce desde Argentina",
    "ARG"
   ],
   [
-   50.3,
-   "Abrir un negocio de b2b desde Panamá",
-   "PAN"
+   50.4,
+   "Abrir un negocio de retail desde Perú",
+   "PER"
   ]
  ],
  "acciones": [
   "Crear landing «Abrir un negocio de b2b desde España»"
  ],
  "estado": "ok",
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": true,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "combos_pais_sector",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }
