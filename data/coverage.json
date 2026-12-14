@@ -314,6 +314,27 @@
    "en": "Uzbekistan",
    "region": "Asia-Pacífico",
    "since": "2026-12-13"
+  },
+  {
+   "iso": "KHM",
+   "es": "Camboya",
+   "en": "Cambodia",
+   "region": "Asia-Pacífico",
+   "since": "2026-12-14"
+  },
+  {
+   "iso": "MNG",
+   "es": "Mongolia",
+   "en": "Mongolia",
+   "region": "Asia-Pacífico",
+   "since": "2026-12-14"
+  },
+  {
+   "iso": "FJI",
+   "es": "Fiyi",
+   "en": "Fiji",
+   "region": "Asia-Pacífico",
+   "since": "2026-12-14"
   }
  ]
 }
