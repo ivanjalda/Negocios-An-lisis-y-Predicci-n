@@ -1,0 +1,405 @@
+{
+ "fuentes": {
+  "https://doola.com": {
+   "estado": "leida",
+   "portada": {
+    "descripcion": "Formation, EIN, Registered Agent, Annual State Filings, Federal Tax Filings and a Dedicated Account Manager. Grow your business and let doola handle your busine",
+    "h1": [
+     "The Easiest Way to Start and Run Your U.S. Business."
+    ],
+    "titulo": "Home - doola is for Do&#039;ers: LLC Formation, Bookkeeping, Business Taxes, and E-Commerce Analytics"
+   },
+   "secciones_top": [],
+   "urls_en_sitemap": 0
+  },
+  "https://www.bizee.com": {
+   "estado": "leida",
+   "portada": {
+    "descripcion": "Start your business today for as little as $0 + state fees. Bizee helps you quickly and easily create your LLC or other business entity. Learn more.",
+    "h1": [
+     "Build your business. We handle the rest."
+    ],
+    "titulo": "Bizee® | LLC Filing &amp; Business Formation | Start a Company"
+   },
+   "secciones_top": [
+    [
+     "llc",
+     306
+    ],
+    [
+     "start-a-business",
+     169
+    ],
+    [
+     "llc-guides",
+     124
+    ],
+    [
+     "corporation",
+     88
+    ],
+    [
+     "taxes",
+     42
+    ],
+    [
+     "business-management",
+     40
+    ],
+    [
+     "compliance-guides",
+     33
+    ],
+    [
+     "author",
+     28
+    ],
+    [
+     "finance",
+     26
+    ],
+    [
+     "contract-template-library",
+     25
+    ],
+    [
+     "legal",
+     23
+    ],
+    [
+     "marketing",
+     22
+    ]
+   ],
+   "urls_en_sitemap": 1141
+  },
+  "https://www.firstbase.io": {
+   "estado": "leida",
+   "portada": {
+    "descripcion": "",
+    "h1": [
+     "The all-in-one startup operating system",
+     "30,000+ companies started with Firstbase",
+     "Everything you need to start and run your business."
+    ],
+    "titulo": "Firstbase | Incorporation, compliance, bookkeeping, and taxes – all in one place."
+   },
+   "secciones_top": [
+    [
+     "vc-database",
+     1329
+    ],
+    [
+     "rewards",
+     551
+    ],
+    [
+     "rewards-2025",
+     198
+    ],
+    [
+     "country-specific",
+     192
+    ],
+    [
+     "blog",
+     93
+    ],
+    [
+     "industries-categories",
+     42
+    ],
+    [
+     "partnership",
+     30
+    ],
+    [
+     "launches",
+     20
+    ],
+    [
+     "rewards-categories",
+     14
+    ],
+    [
+     "locations-categories",
+     10
+    ],
+    [
+     "rewards-categories-2025",
+     7
+    ],
+    [
+     "business-name-search",
+     6
+    ]
+   ],
+   "urls_en_sitemap": 2552
+  },
+  "https://www.legalzoom.com": {
+   "estado": "leida",
+   "portada": {
+    "descripcion": "LegalZoom has step-by-step tools and attorney guidance for your business and personal legal needs.",
+    "h1": [
+     "Legal solutions trusted&nbsp;by millions, designed for you"
+    ],
+    "titulo": "LegalZoom | Legal Solutions Trusted By Millions, Designed for You"
+   },
+   "secciones_top": [],
+   "urls_en_sitemap": 0
+  },
+  "https://www.llcuniversity.com": {
+   "estado": "leida",
+   "portada": {
+    "descripcion": "Learn how to start an LLC in any state. LLC University® offers free, step-by-step guides on how to form an LLC in all 50 states.",
+    "h1": [
+     "Learn how to form your own LLC today"
+    ],
+    "titulo": "Starting an LLC - Step-by-Step Guides by LLC University®"
+   },
+   "secciones_top": [
+    [
+     "change-llc-name",
+     52
+    ],
+    [
+     "irs",
+     29
+    ],
+    [
+     "california-llc",
+     18
+    ],
+    [
+     "new-york-llc",
+     15
+    ],
+    [
+     "texas-llc",
+     14
+    ],
+    [
+     "pennsylvania-llc",
+     14
+    ],
+    [
+     "district-of-columbia-llc",
+     14
+    ],
+    [
+     "arizona-llc",
+     13
+    ],
+    [
+     "nebraska-llc",
+     12
+    ],
+    [
+     "connecticut-llc",
+     12
+    ],
+    [
+     "wyoming-llc",
+     12
+    ],
+    [
+     "louisiana-llc",
+     12
+    ]
+   ],
+   "urls_en_sitemap": 1068
+  },
+  "https://www.northwestregisteredagent.com": {
+   "estado": "leida",
+   "portada": {
+    "descripcion": "When you want more, Northwest goes further by helping you set up and manage your entire Business Identity in one place. Our registered agent service is the foun",
+    "h1": [
+     "When You Want More"
+    ],
+    "titulo": "Northwest Registered Agent - When You Want More"
+   },
+   "secciones_top": [
+    [
+     "llc",
+     476
+    ],
+    [
+     "corporation",
+     264
+    ],
+    [
+     "maintain-a-business",
+     167
+    ],
+    [
+     "registered-agent",
+     123
+    ],
+    [
+     "start-a-business",
+     88
+    ],
+    [
+     "nonprofit",
+     68
+    ],
+    [
+     "legal-forms",
+     67
+    ],
+    [
+     "annual-report",
+     56
+    ],
+    [
+     "dba",
+     54
+    ],
+    [
+     "business-address",
+     54
+    ],
+    [
+     "websites",
+     38
+    ],
+    [
+     "email",
+     21
+    ]
+   ],
+   "urls_en_sitemap": 1643
+  },
+  "https://www.startupblink.com": {
+   "estado": "leida",
+   "portada": {
+    "descripcion": "StartupBlink is a global startup ecosystem map and research center that works with over 100 governments, multilateral organizations, and corporate startup progr",
+    "h1": [
+     "Uncover Global Innovation Winners"
+    ],
+    "titulo": "StartupBlink | Uncover the Global Innovation Economy Winners"
+   },
+   "secciones_top": [
+    [
+     "startup-ecosystem",
+     1784
+    ],
+    [
+     "startup",
+     200
+    ],
+    [
+     "unicorn",
+     50
+    ]
+   ],
+   "urls_en_sitemap": 2055
+  },
+  "https://www.zenbusiness.com": {
+   "estado": "leida",
+   "portada": {
+    "descripcion": "Confidently build and plan your business idea or start an LLC today for $0 plus state fees with personalized Velo&reg; AI guidance and expert support.",
+    "h1": [
+     "Launch and Protect Your Side Hustle or Dream Business"
+    ],
+    "titulo": "Build, Start and Grow Your Business with ZenBusiness"
+   },
+   "secciones_top": [
+    [
+     "info",
+     8
+    ],
+    [
+     "velo",
+     2
+    ],
+    [
+     "louisiana-llc",
+     1
+    ],
+    [
+     "florida-llc",
+     1
+    ],
+    [
+     "alabama-llc",
+     1
+    ],
+    [
+     "south-carolina-llc",
+     1
+    ],
+    [
+     "massachusetts-llc",
+     1
+    ],
+    [
+     "maryland-llc",
+     1
+    ],
+    [
+     "georgia-llc",
+     1
+    ],
+    [
+     "nowweknow",
+     1
+    ],
+    [
+     "colorado-llc",
+     1
+    ],
+    [
+     "llc",
+     1
+    ]
+   ],
+   "urls_en_sitemap": 1489
+  }
+ },
+ "generado": "2026-12-15T05:16:34+00:00",
+ "ideas_secciones_que_nos_faltan": [
+  {
+   "ejemplos": [
+    "https://www.firstbase.io",
+    "https://www.northwestregisteredagent.com"
+   ],
+   "seccion": "legal-forms",
+   "webs": 2
+  },
+  {
+   "ejemplos": [
+    "https://www.bizee.com",
+    "https://www.northwestregisteredagent.com"
+   ],
+   "seccion": "start-a-business",
+   "webs": 2
+  },
+  {
+   "ejemplos": [
+    "https://www.bizee.com",
+    "https://www.northwestregisteredagent.com"
+   ],
+   "seccion": "registered-agent",
+   "webs": 2
+  },
+  {
+   "ejemplos": [
+    "https://www.bizee.com",
+    "https://www.northwestregisteredagent.com"
+   ],
+   "seccion": "corporation",
+   "webs": 2
+  },
+  {
+   "ejemplos": [
+    "https://www.bizee.com",
+    "https://www.northwestregisteredagent.com"
+   ],
+   "seccion": "llc",
+   "webs": 2
+  }
+ ],
+ "negocio": "NichoPro",
+ "nota": "Solo estructura pública (sitemap y portada). No se copia contenido."
+}
