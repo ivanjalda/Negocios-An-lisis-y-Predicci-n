@@ -100,6 +100,13 @@ function toggleFav(id,el){const i=favs.indexOf(id);if(i>=0)favs.splice(i,1);else
 const cname=c=>c[lang]||c.es;
 function applyLang(){
   document.documentElement.lang=lang;
+  // Título y descripción en el idioma de la página (turno 15/12): antes la pestaña y Google enseñaban
+  // el título en español al visitante de EE. UU. La canónica solo cambia con ?lang=en explícito.
+  try{const HD={es:["NichoPro · Inteligencia de negocio global con datos oficiales","Índice de Viabilidad diario por país y sector, qué vender online y cómo abrir tu empresa en el extranjero (LLC, S.L., LTD). Datos oficiales cada día."],
+    en:["NichoPro · Global business intelligence with official data","Daily Viability Index by country and sector, what to sell online and how to set up your company abroad (US LLC, Spanish S.L., UK LTD). Official data every day."]}[lang];
+    if(HD&&/^NichoPro · /.test(document.title)){document.title=HD[0];const md=document.querySelector('meta[name="description"]');if(md)md.setAttribute('content',HD[1]);
+      const cn=document.querySelector('link[rel="canonical"]');const qp=new URLSearchParams(location.search).get('lang');
+      if(cn&&(location.pathname==='/'||/\/index\.html$/.test(location.pathname)))cn.setAttribute('href',qp==='en'?'https://nichopro.com/?lang=en':'https://nichopro.com/')}}catch(e){}
   document.querySelectorAll('[data-i]').forEach(el=>{el.textContent=t(el.dataset.i)});
   document.getElementById('langBtn').textContent=lang==='es'?'EN':'ES';
   document.getElementById('q').placeholder=lang==='es'?'Escribe tu pregunta…':'Type your question…';

@@ -309,7 +309,7 @@ def cro_paginas(ctx):
         t = texto_plano(h)
         pts = {"titular": bool(re.search(r"(?i)<h1", h)), "botón": bool(re.search(r"(?i)<(a|button)[^>]*(class=[\"'][^\"']*(btn|button|cta)|role=[\"']button)", h)),
                "prueba (datos/cifras)": len(re.findall(r"\d", t)) > 40, "preguntas frecuentes": bool(re.search(r"(?i)faq|preguntas frecuentes|frequently asked", h)),
-               "contacto": EMAIL.lower() in h.lower() or "contact" in h.lower(), "aviso": bool(re.search(r"(?i)aviso|disclaimer|informativ|not financial|no es asesor|responsible|responsable|afiliaci|affiliate", h)),
+               "contacto": EMAIL.lower() in h.lower() or "contact" in h.lower(), "aviso": bool(re.search(r"(?i)aviso|disclaimer|informativ|not financial|not legal|financial advice|legal notice|no es asesor|responsible|responsable|afiliaci|affiliate", h)),
                "móvil": "viewport" in h, "compartir": "og:image" in h}
         res.append((round(100 * sum(pts.values()) / len(pts)), rel, [k for k, v in pts.items() if not v]))
     res.sort()
