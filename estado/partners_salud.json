@@ -1,40 +1,11 @@
 {
- "estado": "aviso",
- "resumen": "7 sitios aliados · 7 no responden",
- "detalle": [
-  [
-   "SportEVLab",
-   "<urlopen error Tunnel connecti"
-  ],
-  [
-   "Equity Intrinsic",
-   "<urlopen error Tunnel connecti"
-  ],
-  [
-   "Nexus Terminal",
-   "<urlopen error Tunnel connecti"
-  ],
-  [
-   "LotoPulse",
-   "<urlopen error Tunnel connecti"
-  ],
-  [
-   "Valmont & Co.",
-   "<urlopen error Tunnel connecti"
-  ],
-  [
-   "DAZMOND & Co.",
-   "<urlopen error Tunnel connecti"
-  ],
-  [
-   "DAZ Performance",
-   "<urlopen error Tunnel connecti"
-  ]
- ],
- "segundos": 1.4,
+ "estado": "ok",
+ "resumen": "7 sitios aliados · 0 no responden",
+ "detalle": [],
+ "segundos": 1.6,
  "ventas": true,
  "rol": "Jefe de Crecimiento",
  "motor": "partners_salud",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Atlas · NichoPro, Jefe de Crecimiento"
 }

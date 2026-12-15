@@ -1,115 +1,115 @@
 {
- "resumen": "171 guías pendientes; las 3 mejores: Trinidad y Tobago/retail 41, Georgia/ecommerce 41, Turquía/digital 41",
+ "resumen": "162 guías pendientes; las 3 mejores: Jordania/b2b 40, Ucrania/digital 40, Uganda/retail 40",
  "detalle": [
   [
-   41.2,
-   "Trinidad y Tobago",
-   "retail"
-  ],
-  [
-   41.2,
-   "Georgia",
-   "ecommerce"
-  ],
-  [
-   41.1,
-   "Turquía",
-   "digital"
-  ],
-  [
-   41.1,
-   "Pakistán",
-   "b2b"
-  ],
-  [
-   41.1,
-   "Grecia",
-   "automation"
-  ],
-  [
-   41.1,
-   "Bulgaria",
-   "b2b"
-  ],
-  [
-   41.0,
-   "El Salvador",
-   "digital"
-  ],
-  [
-   41.0,
-   "Ecuador",
-   "digital"
-  ],
-  [
-   41.0,
-   "Brasil",
-   "ecommerce"
-  ],
-  [
-   41.0,
-   "Albania",
-   "automation"
-  ],
-  [
-   40.9,
-   "Uruguay",
-   "automation"
-  ],
-  [
-   40.7,
-   "Marruecos",
-   "retail"
-  ],
-  [
-   40.7,
-   "Egipto",
-   "b2b"
-  ],
-  [
-   40.6,
-   "Paraguay",
-   "automation"
-  ],
-  [
-   40.6,
-   "Argentina",
-   "automation"
-  ],
-  [
    40.5,
-   "Grecia",
-   "digital"
-  ],
-  [
-   40.4,
-   "Georgia",
-   "automation"
+   "Jordania",
+   "b2b"
   ],
   [
    40.3,
+   "Ucrania",
+   "digital"
+  ],
+  [
+   40.2,
+   "Uganda",
+   "retail"
+  ],
+  [
+   39.9,
+   "Islandia",
+   "b2b"
+  ],
+  [
+   39.7,
+   "Senegal",
+   "digital"
+  ],
+  [
+   39.6,
+   "México",
+   "ecommerce"
+  ],
+  [
+   39.6,
+   "Mongolia",
+   "ecommerce"
+  ],
+  [
+   39.6,
+   "Fiyi",
+   "ecommerce"
+  ],
+  [
+   39.5,
+   "Ghana",
+   "retail"
+  ],
+  [
+   39.4,
    "Sudáfrica",
+   "retail"
+  ],
+  [
+   39.3,
+   "República Dominicana",
    "b2b"
   ],
   [
-   40.2,
-   "Eslovenia",
-   "b2b"
+   39.3,
+   "Paraguay",
+   "ecommerce"
   ],
   [
-   40.2,
-   "Argelia",
+   39.3,
+   "Panamá",
+   "retail"
+  ],
+  [
+   39.2,
+   "Serbia",
+   "automation"
+  ],
+  [
+   39.1,
+   "Ecuador",
+   "ecommerce"
+  ],
+  [
+   38.9,
+   "Jamaica",
+   "retail"
+  ],
+  [
+   38.8,
+   "Perú",
+   "digital"
+  ],
+  [
+   38.8,
+   "Nepal",
+   "retail"
+  ],
+  [
+   38.7,
+   "Senegal",
+   "automation"
+  ],
+  [
+   38.7,
+   "Egipto",
    "retail"
   ]
  ],
  "acciones": [
-  "Publicar guía de Trinidad y Tobago (retail), índice 41"
+  "Publicar guía de Jordania (b2b), índice 40"
  ],
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "guias_pendientes",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }

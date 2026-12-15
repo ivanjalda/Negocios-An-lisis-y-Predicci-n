@@ -12,9 +12,9 @@
    "peor": "Nigeria"
   },
   "retail": {
-   "media": 50.0,
+   "media": 49.9,
    "mejor": "Japón",
-   "peor": "Georgia"
+   "peor": "Mongolia"
   },
   "automation": {
    "media": 50.0,
@@ -32,6 +32,6 @@
  "ventas": false,
  "rol": "Analista de Datos del Índice",
  "motor": "sectores_balance",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Atlas · NichoPro, Analista de Datos del Índice"
 }

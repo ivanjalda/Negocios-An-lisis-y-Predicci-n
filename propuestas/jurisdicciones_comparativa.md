@@ -1,6 +1,6 @@
 # Comparativa de jurisdicciones
 
-> borrador de contenido · Equipo Atlas · NichoPro · generado el 2026-12-14
+> borrador de contenido · Equipo Atlas · NichoPro · generado el 2026-12-15
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ## Tabla (fuentes oficiales enlazadas)

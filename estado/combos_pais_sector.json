@@ -7,97 +7,97 @@
    "ESP"
   ],
   [
-   70.3,
+   70.6,
    "Abrir un negocio de ecommerce desde España",
    "ESP"
   ],
   [
-   65.4,
+   65.7,
    "Abrir un negocio de digital desde España",
    "ESP"
   ],
   [
-   64.6,
+   65.2,
    "Abrir un negocio de digital desde Costa Rica",
    "CRI"
   ],
   [
-   59.2,
+   59.8,
    "Abrir un negocio de retail desde México",
    "MEX"
   ],
   [
-   59.2,
+   59.7,
    "Abrir un negocio de retail desde España",
    "ESP"
   ],
   [
-   58.3,
-   "Abrir un negocio de ecommerce desde Chile",
-   "CHL"
-  ],
-  [
-   58.2,
+   59.0,
    "Abrir un negocio de ecommerce desde Costa Rica",
    "CRI"
   ],
   [
-   57.9,
+   58.9,
+   "Abrir un negocio de ecommerce desde Chile",
+   "CHL"
+  ],
+  [
+   58.0,
    "Abrir un negocio de automation desde España",
    "ESP"
   ],
   [
-   56.2,
+   56.7,
    "Abrir un negocio de b2b desde Argentina",
    "ARG"
   ],
   [
-   55.8,
+   56.5,
    "Abrir un negocio de ecommerce desde Uruguay",
    "URY"
   ],
   [
-   55.5,
+   56.3,
    "Abrir un negocio de b2b desde Costa Rica",
    "CRI"
   ],
   [
-   55.0,
+   55.6,
    "Abrir un negocio de digital desde Uruguay",
    "URY"
   ],
   [
-   54.6,
+   55.1,
    "Abrir un negocio de automation desde México",
    "MEX"
   ],
   [
-   52.6,
-   "Abrir un negocio de automation desde Costa Rica",
-   "CRI"
-  ],
-  [
-   52.4,
+   53.2,
    "Abrir un negocio de retail desde El Salvador",
    "SLV"
   ],
   [
-   52.0,
+   53.0,
+   "Abrir un negocio de automation desde Costa Rica",
+   "CRI"
+  ],
+  [
+   52.6,
    "Abrir un negocio de digital desde Argentina",
    "ARG"
   ],
   [
-   51.7,
+   52.5,
    "Abrir un negocio de b2b desde Perú",
    "PER"
   ],
   [
-   51.3,
+   52.2,
    "Abrir un negocio de ecommerce desde Argentina",
    "ARG"
   ],
   [
-   50.4,
+   51.2,
    "Abrir un negocio de retail desde Perú",
    "PER"
   ]
@@ -106,10 +106,10 @@
   "Crear landing «Abrir un negocio de b2b desde España»"
  ],
  "estado": "ok",
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "combos_pais_sector",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }
