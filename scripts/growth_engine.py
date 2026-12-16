@@ -57,7 +57,7 @@ main{padding:28px clamp(16px,3vw,48px) 60px}h1{font-size:clamp(26px,4vw,40px);li
 .v{font-family:monospace;font-size:30px;font-weight:800;color:var(--accent)}.r{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}.r:last-child{border-bottom:none}
 .bar{height:8px;border-radius:5px;background:#16202c;overflow:hidden;margin-top:4px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2))}
 .cta{display:inline-block;margin:24px 10px 0 0;background:var(--accent);color:#04120d;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none}
-.cta.g2{background:var(--gold);color:#1a1205}footer{border-top:1px solid var(--line);padding:22px clamp(16px,3vw,48px);color:var(--muted);font-size:13px}"""
+.cta.g2{background:var(--gold);color:#1a1205}.cta.g3{background:transparent;color:var(--accent);border:1px solid var(--accent)}footer{border-top:1px solid var(--line);padding:22px clamp(16px,3vw,48px);color:var(--muted);font-size:13px}"""
 
 
 def load(name, default):
@@ -143,6 +143,7 @@ def guide(c, sector, m, rank, total):
     legal_txt = (f"Para operar en {escape(c['es'])} lo habitual es constituir {legal[1]}. En la web tienes los pasos con los formularios y enlaces oficiales."
                  if legal else f"Para operar en {escape(c['es'])} puedes constituir la empresa en su registro mercantil oficial o, si vendes solo online, usar una LLC de EE. UU. o una OÜ de Estonia.")
     verdict = "muy favorable" if (score or 0) >= 70 else "favorable" if (score or 0) >= 50 else "con cautela" if (score or 0) >= 35 else "poco favorable"
+    extra_es, cta_free_es = extras("es", c, sector, m, rank, total, score)
     title = f"Abrir un negocio de {ses.lower()} en {c['es']} ({NOW.year}): viabilidad, demanda y pasos"
     desc = f"{ses} en {c['es']}: nota {score}/100 (puesto {rank} de {total}), riesgo, qué compra el país y cómo crear la empresa. Datos oficiales actualizados."
     body = (f'<div class="k">Guía · {escape(c.get("region_es", ""))}</div><h1>{escape(title)}</h1>'
@@ -156,9 +157,56 @@ def guide(c, sector, m, rank, total):
             f'<h2>Mejores países para {escape(ses.lower())}</h2><div class="c">'
             + "".join(f'<div class="r"><span>{i}. {escape(x["es"])}</span><span>{x["sectors"][sk]}</span></div>' for i, x in enumerate(best, 1)) +
             f'</div><h2>Cómo empezar</h2><div class="c"><p>{legal_txt}</p></div>'
-            f'<a class="cta" href="../#plan">Crea tu plan de negocio gratis</a><a class="cta g2" href="../#planes">Alertas diarias Premium</a>')
+            + extra_es + cta_free_es +
+            f'<a class="cta g3" href="../#plan">Crea tu plan de negocio gratis</a><a class="cta g2" href="../#planes">Alertas diarias Premium</a>')
     slug = f"{c['iso'].lower()}-{sk}"
     return title, desc, page(title, desc, body, f"guias/{slug}.html", f"en/guides/{slug}.html")
+
+
+def extras(lang, c, sector, m, rank, total, score, the=""):
+    """Preguntas frecuentes (con datos reales de la propia guía), guías relacionadas y botón de alta gratis."""
+    en = lang == "en"
+    sk, iso = sector["key"], c["iso"].lower()
+    cname = c["en"] if en else c["es"]
+    sname = sector["en"] if en else sector["es"]
+    low = sname if sname[:3].isupper() else sname[0].lower() + sname[1:]
+    ranked = sorted([x for x in m["countries"] if x["sectors"].get(sk) is not None], key=lambda x: -x["sectors"][sk])
+    top = ranked[0] if ranked else None
+    top_n = (top["en"] if en else top["es"]) if top else ""
+    if en:
+        q1 = f"Is {the}{cname} a good country to start a {low} business?"
+        a1 = (f"On NichoPro's Viability Index, {the}{cname} scores {score}/100 for {low}, rank {rank} of {total} countries. "
+              f"Country risk is {c.get('risk')} (0 = very low, 100 = very high). It is an indicator based on official World Bank data, not a guarantee.")
+        q2 = f"Which country ranks first for {low}?"
+        a2 = f"{top_n} ranks first for {low} with {top['sectors'][sk]}/100 in the current ranking." if top else ""
+        rel_h, rel_p, same, faq_h = "Keep exploring", "Other sectors in this country and key steps for the US:", "in " + the + cname, "Frequently asked questions"
+        free, free_href = "Create my free space", "../../?lang=en#espacio"
+        keys = [("../us-llc-non-resident.html", "How to form a US LLC as a non-resident"), ("../best-state-to-form-llc.html", "Best state to form an LLC"),
+                ("../best-countries-to-start-a-business.html", "Best countries to start a business")]
+        sec_of = {x["key"]: x["en"] for x in m["sectors"]}
+    else:
+        q1 = f"¿Es {cname} un buen país para abrir un negocio de {low}?"
+        a1 = (f"En el Índice de Viabilidad de NichoPro, {cname} obtiene {score}/100 en {low}, puesto {rank} de {total} países. "
+              f"El riesgo del país es {c.get('risk')} (0 = muy bajo, 100 = muy alto). Es un indicador basado en datos oficiales del Banco Mundial, no una garantía.")
+        q2 = f"¿Qué país lidera el ranking de {low}?"
+        a2 = f"{top_n} ocupa el primer puesto en {low} con {top['sectors'][sk]}/100 en el ranking actual." if top else ""
+        rel_h, rel_p, same, faq_h = "Sigue explorando", "Otros sectores en este país y pasos clave para EE. UU.:", "en " + cname, "Preguntas frecuentes"
+        free, free_href = "Crear mi espacio gratis", "../#espacio"
+        keys = [("../es/llc-estados-unidos-extranjero.html", "Abrir una LLC en EE. UU. siendo extranjero"), ("../es/mejor-estado-para-abrir-llc.html", "Mejor estado para abrir una LLC"),
+                ("../es/mejores-paises-para-emprender.html", "Mejores países para emprender")]
+        sec_of = {x["key"]: x["es"] for x in m["sectors"]}
+    faq = [(q1, a1)] + ([(q2, a2)] if a2 else [])
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
+    ld_s = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+    faq_html = f'<h2>{faq_h}</h2>' + "".join(f'<div class="c" style="margin-bottom:10px"><h3>{escape(q)}</h3><p class="m" style="margin-top:6px">{escape(a)}</p></div>' for q, a in faq)
+    sibl = [x for x in m["sectors"] if x["key"] != sk and c["sectors"].get(x["key"]) is not None
+            and os.path.exists(os.path.join(GUIDES, f"{iso}-{x['key']}.html"))]
+    sib = "".join(f'<div class="r"><a href="{iso}-{x["key"]}.html">{escape(sec_of[x["key"]])} {escape(same)}</a><span>{c["sectors"][x["key"]]}</span></div>' for x in sibl)
+    ks = "".join(f'<div class="r"><a href="{h}">{escape(t)}</a></div>' for h, t in keys)
+    rel = (f'<h2>{rel_h}</h2><p class="m">{escape(rel_p)}</p><div class="g" style="margin-top:12px">'
+           + (f'<div class="c">{sib}</div>' if sib else "") + f'<div class="c">{ks}</div></div>')
+    return ld_s + faq_html + rel, f'<a class="cta" href="{free_href}">{free}</a>'
 
 
 LEGAL_EN = {"ESP": "a Sociedad Limitada (S.L.)", "GBR": "a LTD at Companies House",
@@ -187,6 +235,7 @@ def guide_en(c, sector, m, rank, total):
     verdict = "very favourable" if (score or 0) >= 70 else "favourable" if (score or 0) >= 50 else "proceed with caution" if (score or 0) >= 35 else "unfavourable"
     low = sen if sen[:3].isupper() else sen[0].lower() + sen[1:]
     art = "an" if low[0] in "aeiouAEIOU" else "a"
+    extra_en, cta_free_en = extras("en", c, sector, m, rank, total, score, the)
     title = f"Starting {art} {low} business in {the}{cname} ({NOW.year}): viability, demand and steps"
     desc = f"{sen} in {the}{cname}: score {score}/100 (rank {rank} of {total}), risk, what the country buys and how to set up the company. Up-to-date official data."
     body = (f'<div class="k">Guide · {escape(c.get("region_en", ""))}</div><h1>{escape(title)}</h1>'
@@ -200,7 +249,8 @@ def guide_en(c, sector, m, rank, total):
             f'<h2>Best countries for {escape(low)}</h2><div class="c">'
             + "".join(f'<div class="r"><span>{i}. {escape(x["en"])}</span><span>{x["sectors"][sk]}</span></div>' for i, x in enumerate(best, 1)) +
             f'</div><h2>How to get started</h2><div class="c"><p>{legal_txt}</p></div>'
-            f'<a class="cta" href="../../?lang=en#plan">Build your free business plan</a><a class="cta g2" href="../../?lang=en#planes">Daily Premium alerts</a>')
+            + extra_en + cta_free_en +
+            f'<a class="cta g3" href="../../?lang=en#plan">Build your free business plan</a><a class="cta g2" href="../../?lang=en#planes">Daily Premium alerts</a>')
     slug = f"{c['iso'].lower()}-{sk}"
     return title, desc, page_en(title, desc, body, f"en/guides/{slug}.html", f"guias/{slug}.html")
 
