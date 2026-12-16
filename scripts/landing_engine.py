@@ -259,8 +259,26 @@ def p_countries(lang):
     tops = M.get("top_opportunities", [])[:15]
     rows = [[str(i + 1), e(o.get("country_" + lang, "")), e(o.get("sector_" + lang, "")), f"<strong>{o.get('score')}</strong>"] for i, o in enumerate(tops)]
     body = table(["#", "País" if es else "Country", "Sector", "Índice" if es else "Index"], rows) if rows else f"<p>{T[lang]['nodata']}</p>"
-    qas = [(("¿Cuál es el mejor país para abrir un negocio hoy?" if es else "Which is the best country to start a business today?"),
-            (f"Según nuestro índice de hoy: {tops[0]['country_' + lang]} en {tops[0]['sector_' + lang]} ({tops[0]['score']}/100)." if tops else T[lang]["nodata"]))]
+    if tops:
+        best = (f"Según nuestro índice de hoy: {tops[0]['country_es']} en {tops[0]['sector_es']} ({tops[0]['score']}/100)." if es
+                else f"According to today's index: {tops[0]['country_en']} in {tops[0]['sector_en']} ({tops[0]['score']}/100).")
+    else:
+        best = T[lang]["nodata"]
+    qas = [(("¿Cuál es el mejor país para abrir un negocio hoy?" if es else "Which is the best country to start a business today?"), best)]
+    # EE. UU. (país principal del negocio): puesto y mejor sector con los mismos datos del Banco Mundial.
+    paises = M.get("countries", [])
+    usa = next((c for c in paises if c.get("iso") == "USA"), None)
+    secs = {s["key"]: s for s in M.get("sectors", [])}
+    if usa and usa.get("rank") and usa.get("sectors"):
+        k, v = max(((k, v) for k, v in usa["sectors"].items() if v is not None and k in secs), key=lambda x: x[1], default=(None, None))
+        if k:
+            sec = secs[k][lang]
+            txt = (f"Estados Unidos es el n.º {usa['rank']} de {len(paises)} países hoy ({usa['index']}/100); su mejor sector es {sec} ({v}/100)." if es
+                   else f"The United States is #{usa['rank']} of {len(paises)} countries today ({usa['index']}/100); its strongest sector is {sec} ({v}/100).")
+            guia = "llc-estados-unidos-extranjero.html" if es else "us-llc-non-resident.html"
+            body += (f"<p><strong>{e(txt)}</strong> "
+                     f"<a href='{SITE}/{lang}/{guia}'>{'Cómo abrir tu LLC en EE. UU. →' if es else 'How to form your US LLC →'}</a></p>")
+            qas.append((("¿En qué puesto está Estados Unidos?" if es else "Where does the United States rank?"), txt))
     return h, d, body, qas, [WB]
 
 
