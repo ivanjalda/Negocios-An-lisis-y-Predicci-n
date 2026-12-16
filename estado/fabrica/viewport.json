@@ -1,0 +1,17 @@
+{
+ "estado": "aviso",
+ "resumen": "2 páginas sin meta viewport",
+ "acciones": [
+  "Añadir <meta name=viewport content='width=device-width, initial-scale=1'>"
+ ],
+ "muestra": [
+  "data/email_preview_en.html",
+  "data/email_preview.html"
+ ],
+ "n": 2,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "viewport",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Predecir Negocios, Ingeniería Web"
+}

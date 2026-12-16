@@ -1,0 +1,23 @@
+{
+ "estado": "aviso",
+ "resumen": "832 páginas públicas no están en el sitemap",
+ "acciones": [
+  "Añadir al sitemap.xml las páginas que faltan"
+ ],
+ "muestra": [
+  "data/email_preview.html",
+  "data/email_preview_en.html",
+  "en/best-countries-to-start-a-business.html",
+  "en/best-state-to-form-llc.html",
+  "en/florida-llc-miami.html",
+  "en/guides/alb-automation.html",
+  "en/guides/alb-b2b.html",
+  "en/guides/alb-digital.html"
+ ],
+ "n": 832,
+ "segundos": 0.0,
+ "rol": "Jefa de SEO",
+ "motor": "sitemap_cobertura",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Predecir Negocios, Jefa de SEO"
+}

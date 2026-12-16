@@ -1,0 +1,18 @@
+{
+ "estado": "aviso",
+ "resumen": "3 páginas sin favicon declarado",
+ "acciones": [
+  "Añadir <link rel=icon> en la cabecera"
+ ],
+ "muestra": [
+  "mapa-web.html",
+  "data/email_preview_en.html",
+  "data/email_preview.html"
+ ],
+ "n": 3,
+ "segundos": 0.01,
+ "rol": "Ingeniería Web",
+ "motor": "favicon",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Predecir Negocios, Ingeniería Web"
+}
