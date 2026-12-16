@@ -1,0 +1,23 @@
+{
+ "estado": "aviso",
+ "resumen": "18 paginas que saltan niveles de encabezado en informes",
+ "acciones": [
+  "No saltar de H1 a H3 sin H2 (orden de encabezados)"
+ ],
+ "muestra": [
+  "informes/2026-11-29.html",
+  "informes/2026-11-30.html",
+  "informes/2026-12-01.html",
+  "informes/2026-12-02.html",
+  "informes/2026-12-03.html",
+  "informes/2026-12-04.html",
+  "informes/2026-12-05.html",
+  "informes/2026-12-06.html"
+ ],
+ "n": 18,
+ "segundos": 0.0,
+ "rol": "Jefa de SEO",
+ "motor": "heading_orden_informes",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Predecir Negocios, Jefa de SEO"
+}

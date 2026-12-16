@@ -1,0 +1,17 @@
+{
+ "estado": "aviso",
+ "resumen": "2 páginas sin enlace canónico en data",
+ "acciones": [
+  "Añadir <link rel=canonical> con la URL preferida de la página"
+ ],
+ "muestra": [
+  "data/email_preview.html",
+  "data/email_preview_en.html"
+ ],
+ "n": 2,
+ "segundos": 0.0,
+ "rol": "Jefa de SEO",
+ "motor": "canonical_data",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Predecir Negocios, Jefa de SEO"
+}

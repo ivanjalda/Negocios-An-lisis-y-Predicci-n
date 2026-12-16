@@ -1,0 +1,22 @@
+{
+ "estado": "aviso",
+ "resumen": "7 paginas con ancho fijo en px en es (regla: ocupar todo el ancho)",
+ "acciones": [
+  "Usar ancho fluido (%, vw o max-width:100%) para que ocupe toda la pantalla"
+ ],
+ "muestra": [
+  "es/abrir-llc-florida-miami.html",
+  "es/llc-estados-unidos-extranjero.html",
+  "es/mejor-estado-para-abrir-llc.html",
+  "es/mejores-paises-para-emprender.html",
+  "es/productos-lujo-vs-normales.html",
+  "es/que-vender-online.html",
+  "es/vender-en-amazon-usa-desde-fuera.html"
+ ],
+ "n": 7,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "ancho_completo_es",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Predecir Negocios, Ingeniería Web"
+}

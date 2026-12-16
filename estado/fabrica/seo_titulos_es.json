@@ -1,0 +1,19 @@
+{
+ "estado": "aviso",
+ "resumen": "4 páginas con el título mejorable en es",
+ "acciones": [
+  "Dejar un <title> único de 15-65 caracteres con la palabra clave"
+ ],
+ "muestra": [
+  "es/mejor-estado-para-abrir-llc.html (título largo, 85)",
+  "es/mejores-paises-para-emprender.html (título largo, 72)",
+  "es/productos-lujo-vs-normales.html (título largo, 80)",
+  "es/que-vender-online.html (título largo, 85)"
+ ],
+ "n": 4,
+ "segundos": 0.0,
+ "rol": "Jefa de SEO",
+ "motor": "seo_titulos_es",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Predecir Negocios, Jefa de SEO"
+}

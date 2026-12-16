@@ -1,0 +1,17 @@
+{
+ "estado": "aviso",
+ "resumen": "2 paginas sin atributo lang en <html> en data",
+ "acciones": [
+  "Poner <html lang=es> o el idioma correcto de la pagina"
+ ],
+ "muestra": [
+  "data/email_preview.html",
+  "data/email_preview_en.html"
+ ],
+ "n": 2,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "html_lang_data",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Predecir Negocios, Ingeniería Web"
+}

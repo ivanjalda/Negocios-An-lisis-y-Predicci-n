@@ -1,0 +1,17 @@
+{
+ "estado": "aviso",
+ "resumen": "2 páginas sin un H1 único en data",
+ "acciones": [
+  "Dejar exactamente un <h1> por página con el tema principal"
+ ],
+ "muestra": [
+  "data/email_preview.html (0 h1)",
+  "data/email_preview_en.html (0 h1)"
+ ],
+ "n": 2,
+ "segundos": 0.0,
+ "rol": "Jefa de SEO",
+ "motor": "h1_unico_data",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Predecir Negocios, Jefa de SEO"
+}

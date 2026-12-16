@@ -1,0 +1,23 @@
+{
+ "estado": "aviso",
+ "resumen": "396 páginas con el título mejorable en guias",
+ "acciones": [
+  "Dejar un <title> único de 15-65 caracteres con la palabra clave"
+ ],
+ "muestra": [
+  "guias/alb-automation.html (título largo, 81)",
+  "guias/alb-b2b.html (título largo, 80)",
+  "guias/alb-digital.html (título largo, 86)",
+  "guias/alb-ecommerce.html (título largo, 87)",
+  "guias/are-automation.html (título largo, 96)",
+  "guias/are-b2b.html (título largo, 95)",
+  "guias/are-digital.html (título largo, 101)",
+  "guias/are-ecommerce.html (título largo, 102)"
+ ],
+ "n": 396,
+ "segundos": 0.0,
+ "rol": "Jefa de SEO",
+ "motor": "seo_titulos_guias",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Predecir Negocios, Jefa de SEO"
+}

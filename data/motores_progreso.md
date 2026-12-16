@@ -1,3 +1,13 @@
 # Progreso de la fábrica de motores — Predecir Negocios
 - 2026-12-16: +12 motores nuevos → total 12/200  (Predecir Negocios)
 - 2026-12-16: +12 motores nuevos → total 24/200  (Predecir Negocios)
+- 2026-12-16: +15 motores nuevos → total 39/200  (Predecir Negocios)
+- 2026-12-16: +15 motores nuevos → total 54/200  (Predecir Negocios)
+- 2026-12-16: +15 motores nuevos → total 69/200  (Predecir Negocios)
+- 2026-12-16: +15 motores nuevos → total 84/200  (Predecir Negocios)
+- 2026-12-16: +15 motores nuevos → total 99/200  (Predecir Negocios)
+- 2026-12-16: +15 motores nuevos → total 114/200  (Predecir Negocios)
+- 2026-12-16: +15 motores nuevos → total 129/200  (Predecir Negocios)
+- 2026-12-16: +15 motores nuevos → total 144/200  (Predecir Negocios)
+- 2026-12-16: +7 motores nuevos → total 151/200  (Predecir Negocios)
+- 2026-12-16: +0 motores nuevos → total 151/200  (Predecir Negocios)

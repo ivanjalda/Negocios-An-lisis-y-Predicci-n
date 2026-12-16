@@ -1,9 +1,171 @@
 {
  "marca": "Predecir Negocios",
- "generado": "2026-12-16T17:02:07.490418+00:00",
- "total": 24,
+ "generado": "2026-12-16T19:30:47.109231+00:00",
+ "total": 151,
  "tope": 200,
  "motores": [
+  {
+   "id": "ancho_completo_data",
+   "rol": "Ingeniería Web",
+   "desc": "Ancho completo (regla del dueno) en la seccion data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_ancho_completo_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "ancho_completo_en",
+   "rol": "Ingeniería Web",
+   "desc": "Ancho completo (regla del dueno) en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_ancho_completo_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "ancho_completo_es",
+   "rol": "Ingeniería Web",
+   "desc": "Ancho completo (regla del dueno) en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_ancho_completo_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "ancho_completo_guias",
+   "rol": "Ingeniería Web",
+   "desc": "Ancho completo (regla del dueno) en la seccion guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_ancho_completo_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "ancho_completo_informes",
+   "rol": "Ingeniería Web",
+   "desc": "Ancho completo (regla del dueno) en la seccion informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_ancho_completo_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "ancho_completo_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Ancho completo (regla del dueno) en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_ancho_completo_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_absoluto_data",
+   "rol": "Jefa de SEO",
+   "desc": "Canonical absoluto (https) en la seccion data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_absoluto_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_absoluto_en",
+   "rol": "Jefa de SEO",
+   "desc": "Canonical absoluto (https) en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_absoluto_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_absoluto_es",
+   "rol": "Jefa de SEO",
+   "desc": "Canonical absoluto (https) en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_absoluto_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_absoluto_guias",
+   "rol": "Jefa de SEO",
+   "desc": "Canonical absoluto (https) en la seccion guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_absoluto_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_absoluto_informes",
+   "rol": "Jefa de SEO",
+   "desc": "Canonical absoluto (https) en la seccion informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_absoluto_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_absoluto_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Canonical absoluto (https) en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_absoluto_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_data",
+   "rol": "Jefa de SEO",
+   "desc": "Enlace canónico en la sección data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_en",
+   "rol": "Jefa de SEO",
+   "desc": "Enlace canónico en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_es",
+   "rol": "Jefa de SEO",
+   "desc": "Enlace canónico en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_guias",
+   "rol": "Jefa de SEO",
+   "desc": "Enlace canónico en la sección guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_informes",
+   "rol": "Jefa de SEO",
+   "desc": "Enlace canónico en la sección informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Enlace canónico en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_raiz",
+   "creado": "2026-12-16"
+  },
   {
    "id": "cobertura_completa",
    "rol": "Analista de Datos",
@@ -29,6 +191,60 @@
    "fuente": "data/*.json",
    "freq": "diaria",
    "modulo": "m_datos_validos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlace_externo_seguro_data",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces externos en nueva pestana seguros en la seccion data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlace_externo_seguro_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlace_externo_seguro_en",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces externos en nueva pestana seguros en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlace_externo_seguro_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlace_externo_seguro_es",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces externos en nueva pestana seguros en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlace_externo_seguro_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlace_externo_seguro_guias",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces externos en nueva pestana seguros en la seccion guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlace_externo_seguro_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlace_externo_seguro_informes",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces externos en nueva pestana seguros en la seccion informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlace_externo_seguro_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlace_externo_seguro_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces externos en nueva pestana seguros en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlace_externo_seguro_raiz",
    "creado": "2026-12-16"
   },
   {
@@ -113,6 +329,222 @@
    "creado": "2026-12-16"
   },
   {
+   "id": "h1_unico_data",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h1_unico_en",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h1_unico_es",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h1_unico_guias",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h1_unico_informes",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h1_unico_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h2_presente_data",
+   "rol": "Jefa de SEO",
+   "desc": "Subtitulos H2 presentes en la seccion data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h2_presente_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h2_presente_en",
+   "rol": "Jefa de SEO",
+   "desc": "Subtitulos H2 presentes en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h2_presente_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h2_presente_es",
+   "rol": "Jefa de SEO",
+   "desc": "Subtitulos H2 presentes en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h2_presente_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h2_presente_guias",
+   "rol": "Jefa de SEO",
+   "desc": "Subtitulos H2 presentes en la seccion guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h2_presente_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h2_presente_informes",
+   "rol": "Jefa de SEO",
+   "desc": "Subtitulos H2 presentes en la seccion informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h2_presente_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h2_presente_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Subtitulos H2 presentes en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h2_presente_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "heading_orden_data",
+   "rol": "Jefa de SEO",
+   "desc": "Orden de encabezados sin saltos en la seccion data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_heading_orden_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "heading_orden_en",
+   "rol": "Jefa de SEO",
+   "desc": "Orden de encabezados sin saltos en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_heading_orden_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "heading_orden_es",
+   "rol": "Jefa de SEO",
+   "desc": "Orden de encabezados sin saltos en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_heading_orden_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "heading_orden_guias",
+   "rol": "Jefa de SEO",
+   "desc": "Orden de encabezados sin saltos en la seccion guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_heading_orden_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "heading_orden_informes",
+   "rol": "Jefa de SEO",
+   "desc": "Orden de encabezados sin saltos en la seccion informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_heading_orden_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "heading_orden_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Orden de encabezados sin saltos en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_heading_orden_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "html_lang_data",
+   "rol": "Ingeniería Web",
+   "desc": "Atributo lang en <html> en la seccion data",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_html_lang_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "html_lang_en",
+   "rol": "Ingeniería Web",
+   "desc": "Atributo lang en <html> en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_html_lang_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "html_lang_es",
+   "rol": "Ingeniería Web",
+   "desc": "Atributo lang en <html> en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_html_lang_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "html_lang_guias",
+   "rol": "Ingeniería Web",
+   "desc": "Atributo lang en <html> en la seccion guias",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_html_lang_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "html_lang_informes",
+   "rol": "Ingeniería Web",
+   "desc": "Atributo lang en <html> en la seccion informes",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_html_lang_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "html_lang_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Atributo lang en <html> en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_html_lang_raiz",
+   "creado": "2026-12-16"
+  },
+  {
    "id": "img_alt_data",
    "rol": "Ingeniería Web",
    "desc": "Imágenes con texto alternativo en la sección data",
@@ -149,12 +581,129 @@
    "creado": "2026-12-16"
   },
   {
+   "id": "img_alt_informes",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_informes",
+   "creado": "2026-12-16"
+  },
+  {
    "id": "img_alt_raiz",
    "rol": "Ingeniería Web",
    "desc": "Imágenes con texto alternativo en la sección (raíz)",
    "fuente": "HTML del sitio",
    "freq": "semanal",
    "modulo": "m_img_alt_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_src_existe_data",
+   "rol": "Ingeniería Web",
+   "desc": "Imagenes internas que existen en la seccion data",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_img_src_existe_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_src_existe_en",
+   "rol": "Ingeniería Web",
+   "desc": "Imagenes internas que existen en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_img_src_existe_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_src_existe_es",
+   "rol": "Ingeniería Web",
+   "desc": "Imagenes internas que existen en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_img_src_existe_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_src_existe_guias",
+   "rol": "Ingeniería Web",
+   "desc": "Imagenes internas que existen en la seccion guias",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_img_src_existe_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_src_existe_informes",
+   "rol": "Ingeniería Web",
+   "desc": "Imagenes internas que existen en la seccion informes",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_img_src_existe_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_src_existe_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Imagenes internas que existen en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_img_src_existe_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "jsonld_data",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "jsonld_en",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "jsonld_es",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "jsonld_guias",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "jsonld_informes",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "jsonld_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_raiz",
    "creado": "2026-12-16"
   },
   {
@@ -167,6 +716,114 @@
    "creado": "2026-12-16"
   },
   {
+   "id": "logo_marca_data",
+   "rol": "Ingeniería Web",
+   "desc": "Logo o nombre de marca visible en la seccion data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_logo_marca_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "logo_marca_en",
+   "rol": "Ingeniería Web",
+   "desc": "Logo o nombre de marca visible en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_logo_marca_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "logo_marca_es",
+   "rol": "Ingeniería Web",
+   "desc": "Logo o nombre de marca visible en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_logo_marca_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "logo_marca_guias",
+   "rol": "Ingeniería Web",
+   "desc": "Logo o nombre de marca visible en la seccion guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_logo_marca_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "logo_marca_informes",
+   "rol": "Ingeniería Web",
+   "desc": "Logo o nombre de marca visible en la seccion informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_logo_marca_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "logo_marca_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Logo o nombre de marca visible en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_logo_marca_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "meta_charset_data",
+   "rol": "Ingeniería Web",
+   "desc": "Codificacion <meta charset> en la seccion data",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_meta_charset_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "meta_charset_en",
+   "rol": "Ingeniería Web",
+   "desc": "Codificacion <meta charset> en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_meta_charset_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "meta_charset_es",
+   "rol": "Ingeniería Web",
+   "desc": "Codificacion <meta charset> en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_meta_charset_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "meta_charset_guias",
+   "rol": "Ingeniería Web",
+   "desc": "Codificacion <meta charset> en la seccion guias",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_meta_charset_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "meta_charset_informes",
+   "rol": "Ingeniería Web",
+   "desc": "Codificacion <meta charset> en la seccion informes",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_meta_charset_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "meta_charset_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Codificacion <meta charset> en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_meta_charset_raiz",
+   "creado": "2026-12-16"
+  },
+  {
    "id": "metas_duplicadas",
    "rol": "Jefa de SEO",
    "desc": "Meta descripciones repetidas en varias páginas",
@@ -176,12 +833,336 @@
    "creado": "2026-12-16"
   },
   {
+   "id": "metas_unicas_data",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones unicas dentro de la seccion data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_unicas_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_unicas_en",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones unicas dentro de la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_unicas_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_unicas_es",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones unicas dentro de la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_unicas_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_unicas_guias",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones unicas dentro de la seccion guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_unicas_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_unicas_informes",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones unicas dentro de la seccion informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_unicas_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_unicas_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones unicas dentro de la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_unicas_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "og_imagen_data",
+   "rol": "Jefa de SEO",
+   "desc": "Imagen social (og:image) declarada y real en la seccion data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_og_imagen_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "og_imagen_en",
+   "rol": "Jefa de SEO",
+   "desc": "Imagen social (og:image) declarada y real en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_og_imagen_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "og_imagen_es",
+   "rol": "Jefa de SEO",
+   "desc": "Imagen social (og:image) declarada y real en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_og_imagen_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "og_imagen_guias",
+   "rol": "Jefa de SEO",
+   "desc": "Imagen social (og:image) declarada y real en la seccion guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_og_imagen_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "og_imagen_informes",
+   "rol": "Jefa de SEO",
+   "desc": "Imagen social (og:image) declarada y real en la seccion informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_og_imagen_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "og_imagen_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Imagen social (og:image) declarada y real en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_og_imagen_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "open_graph_data",
+   "rol": "Jefa de SEO",
+   "desc": "Open Graph para compartir en redes en la sección data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_open_graph_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "open_graph_en",
+   "rol": "Jefa de SEO",
+   "desc": "Open Graph para compartir en redes en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_open_graph_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "open_graph_es",
+   "rol": "Jefa de SEO",
+   "desc": "Open Graph para compartir en redes en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_open_graph_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "open_graph_guias",
+   "rol": "Jefa de SEO",
+   "desc": "Open Graph para compartir en redes en la sección guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_open_graph_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "open_graph_informes",
+   "rol": "Jefa de SEO",
+   "desc": "Open Graph para compartir en redes en la sección informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_open_graph_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "open_graph_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Open Graph para compartir en redes en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_open_graph_raiz",
+   "creado": "2026-12-16"
+  },
+  {
    "id": "robots_sitemap",
    "rol": "Cumplimiento y Transparencia",
    "desc": "robots.txt presente y con el sitemap indicado",
    "fuente": "robots.txt",
    "freq": "semanal",
    "modulo": "m_robots_sitemap",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_meta_data",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_meta_en",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_meta_es",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_meta_guias",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_meta_informes",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_meta_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_data",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_en",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_es",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_guias",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_informes",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sin_placeholder_data",
+   "rol": "Jefa de SEO",
+   "desc": "Sin texto de relleno en la seccion data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_sin_placeholder_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sin_placeholder_en",
+   "rol": "Jefa de SEO",
+   "desc": "Sin texto de relleno en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_sin_placeholder_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sin_placeholder_es",
+   "rol": "Jefa de SEO",
+   "desc": "Sin texto de relleno en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_sin_placeholder_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sin_placeholder_guias",
+   "rol": "Jefa de SEO",
+   "desc": "Sin texto de relleno en la seccion guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_sin_placeholder_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sin_placeholder_informes",
+   "rol": "Jefa de SEO",
+   "desc": "Sin texto de relleno en la seccion informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_sin_placeholder_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sin_placeholder_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Sin texto de relleno en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_sin_placeholder_raiz",
    "creado": "2026-12-16"
   },
   {
@@ -203,12 +1184,174 @@
    "creado": "2026-12-16"
   },
   {
+   "id": "texto_pobre_data",
+   "rol": "Analista de Conversión",
+   "desc": "Páginas con poco contenido en la sección data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_texto_pobre_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "texto_pobre_en",
+   "rol": "Analista de Conversión",
+   "desc": "Páginas con poco contenido en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_texto_pobre_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "texto_pobre_es",
+   "rol": "Analista de Conversión",
+   "desc": "Páginas con poco contenido en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_texto_pobre_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "texto_pobre_guias",
+   "rol": "Analista de Conversión",
+   "desc": "Páginas con poco contenido en la sección guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_texto_pobre_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "texto_pobre_informes",
+   "rol": "Analista de Conversión",
+   "desc": "Páginas con poco contenido en la sección informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_texto_pobre_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "texto_pobre_raiz",
+   "rol": "Analista de Conversión",
+   "desc": "Páginas con poco contenido en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_texto_pobre_raiz",
+   "creado": "2026-12-16"
+  },
+  {
    "id": "titulos_duplicados",
    "rol": "Jefa de SEO",
    "desc": "Títulos repetidos en varias páginas",
    "fuente": "HTML del sitio",
    "freq": "semanal",
    "modulo": "m_titulos_duplicados",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_unicos_data",
+   "rol": "Jefa de SEO",
+   "desc": "Titulos unicos dentro de la seccion data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_unicos_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_unicos_en",
+   "rol": "Jefa de SEO",
+   "desc": "Titulos unicos dentro de la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_unicos_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_unicos_es",
+   "rol": "Jefa de SEO",
+   "desc": "Titulos unicos dentro de la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_unicos_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_unicos_guias",
+   "rol": "Jefa de SEO",
+   "desc": "Titulos unicos dentro de la seccion guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_unicos_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_unicos_informes",
+   "rol": "Jefa de SEO",
+   "desc": "Titulos unicos dentro de la seccion informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_unicos_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_unicos_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Titulos unicos dentro de la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_unicos_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "twitter_card_data",
+   "rol": "Jefa de SEO",
+   "desc": "Tarjeta de Twitter/X declarada en la seccion data",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_twitter_card_data",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "twitter_card_en",
+   "rol": "Jefa de SEO",
+   "desc": "Tarjeta de Twitter/X declarada en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_twitter_card_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "twitter_card_es",
+   "rol": "Jefa de SEO",
+   "desc": "Tarjeta de Twitter/X declarada en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_twitter_card_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "twitter_card_guias",
+   "rol": "Jefa de SEO",
+   "desc": "Tarjeta de Twitter/X declarada en la seccion guias",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_twitter_card_guias",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "twitter_card_informes",
+   "rol": "Jefa de SEO",
+   "desc": "Tarjeta de Twitter/X declarada en la seccion informes",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_twitter_card_informes",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "twitter_card_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Tarjeta de Twitter/X declarada en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_twitter_card_raiz",
    "creado": "2026-12-16"
   },
   {

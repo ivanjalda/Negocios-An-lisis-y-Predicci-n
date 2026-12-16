@@ -1,0 +1,20 @@
+{
+ "estado": "aviso",
+ "resumen": "5 meta descripciones repetidas en informes",
+ "acciones": [
+  "Escribir una meta descripcion unica por pagina"
+ ],
+ "muestra": [
+  "informes/2026-11-29.html, informes/2026-11-30.html",
+  "informes/2026-12-01.html, informes/2026-12-02.html",
+  "informes/2026-12-03.html, informes/2026-12-04.html",
+  "informes/2026-12-06.html, informes/2026-12-07.html, informes/2026-12-16.html",
+  "informes/2026-12-14.html, informes/2026-12-15.html"
+ ],
+ "n": 5,
+ "segundos": 0.0,
+ "rol": "Jefa de SEO",
+ "motor": "metas_unicas_informes",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Predecir Negocios, Jefa de SEO"
+}

@@ -1,0 +1,17 @@
+{
+ "estado": "aviso",
+ "resumen": "2 paginas con og:image ausente o rota en data",
+ "acciones": [
+  "Declarar og:image con una imagen real del repositorio"
+ ],
+ "muestra": [
+  "data/email_preview.html (sin og:image)",
+  "data/email_preview_en.html (sin og:image)"
+ ],
+ "n": 2,
+ "segundos": 0.0,
+ "rol": "Jefa de SEO",
+ "motor": "og_imagen_data",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Predecir Negocios, Jefa de SEO"
+}
