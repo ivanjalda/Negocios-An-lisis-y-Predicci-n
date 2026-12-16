@@ -3,7 +3,7 @@
  "repo": "Negocios-An-lisis-y-Predicci-n",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-16T05:54:03+00:00",
+ "actualizado": "2026-12-16T17:06:00+00:00",
  "dominio": "nichopro.com",
  "web": {
   "responde": true,
@@ -47,6 +47,9 @@
   "equipo-atlas.yml": [
    "13 11 * * *"
   ],
+  "fabrica-motores.yml": [
+   "41 3 * * *"
+  ],
   "guia-pdf.yml": [
    "23 9 1 * *"
   ],
@@ -64,6 +67,36 @@
   ]
  },
  "ejecuciones": {
+  "fabrica-motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T17:02:14Z",
+   "fallos_recientes": 0
+  },
+  "autoreparacion.yml": {
+   "resultado": "skipped",
+   "fecha": "2026-12-16T16:07:17Z",
+   "fallos_recientes": 0
+  },
+  "biz_engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T16:07:08Z",
+   "fallos_recientes": 0
+  },
+  "social-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T12:23:49Z",
+   "fallos_recientes": 0
+  },
+  "noticias.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T07:11:54Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T05:54:09Z",
+   "fallos_recientes": 0
+  },
   "equipo-atlas.yml": {
    "resultado": "success",
    "fecha": "2026-12-16T05:00:22Z",
@@ -74,34 +107,9 @@
    "fecha": "2026-12-16T02:38:49Z",
    "fallos_recientes": 0
   },
-  "autoreparacion.yml": {
-   "resultado": "skipped",
-   "fecha": "2026-12-16T01:17:15Z",
-   "fallos_recientes": 0
-  },
-  "biz_engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T01:17:12Z",
-   "fallos_recientes": 0
-  },
-  "social-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T00:22:12Z",
-   "fallos_recientes": 0
-  },
   "c16-seo-diario.yml": {
    "resultado": "success",
    "fecha": "2026-12-15T15:34:25Z",
-   "fallos_recientes": 0
-  },
-  "noticias.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T14:27:45Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T11:59:00Z",
    "fallos_recientes": 0
   },
   "semanal.yml": {
