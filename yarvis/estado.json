@@ -3,7 +3,7 @@
  "repo": "Negocios-An-lisis-y-Predicci-n",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-15T11:58:53+00:00",
+ "actualizado": "2026-12-16T05:54:03+00:00",
  "dominio": "nichopro.com",
  "web": {
   "responde": true,
@@ -38,6 +38,9 @@
    "17 5 * * *",
    "17 17 * * *"
   ],
+  "c16-seo-diario.yml": [
+   "37 9 * * *"
+  ],
   "director-yarvis.yml": [
    "11 */3 * * *"
   ],
@@ -63,42 +66,47 @@
  "ejecuciones": {
   "equipo-atlas.yml": {
    "resultado": "success",
-   "fecha": "2026-12-15T08:34:48Z",
+   "fecha": "2026-12-16T05:00:22Z",
+   "fallos_recientes": 0
+  },
+  "motores-diarios.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T02:38:49Z",
+   "fallos_recientes": 0
+  },
+  "autoreparacion.yml": {
+   "resultado": "skipped",
+   "fecha": "2026-12-16T01:17:15Z",
+   "fallos_recientes": 0
+  },
+  "biz_engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T01:17:12Z",
+   "fallos_recientes": 0
+  },
+  "social-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T00:22:12Z",
+   "fallos_recientes": 0
+  },
+  "c16-seo-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T15:34:25Z",
+   "fallos_recientes": 0
+  },
+  "noticias.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T14:27:45Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T11:59:00Z",
    "fallos_recientes": 0
   },
   "semanal.yml": {
    "resultado": "success",
    "fecha": "2026-12-15T05:16:39Z",
-   "fallos_recientes": 0
-  },
-  "social-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T03:37:16Z",
-   "fallos_recientes": 0
-  },
-  "motores-diarios.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T02:41:05Z",
-   "fallos_recientes": 0
-  },
-  "autoreparacion.yml": {
-   "resultado": "skipped",
-   "fecha": "2026-12-14T22:46:43Z",
-   "fallos_recientes": 0
-  },
-  "biz_engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T22:46:40Z",
-   "fallos_recientes": 0
-  },
-  "noticias.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T18:00:18Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T13:56:29Z",
    "fallos_recientes": 0
   }
  },
