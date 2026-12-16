@@ -1,0 +1,17 @@
+{
+ "estado": "aviso",
+ "resumen": "2 páginas con imágenes sin alt en data",
+ "acciones": [
+  "Añadir un alt descriptivo a cada <img> (accesibilidad y SEO de imágenes)"
+ ],
+ "muestra": [
+  "data/email_preview.html (2 sin alt)",
+  "data/email_preview_en.html (2 sin alt)"
+ ],
+ "n": 2,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "img_alt_data",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Predecir Negocios, Ingeniería Web"
+}

@@ -1,0 +1,23 @@
+{
+ "estado": "aviso",
+ "resumen": "397 páginas con imágenes sin alt en guias",
+ "acciones": [
+  "Añadir un alt descriptivo a cada <img> (accesibilidad y SEO de imágenes)"
+ ],
+ "muestra": [
+  "guias/alb-automation.html (1 sin alt)",
+  "guias/alb-b2b.html (1 sin alt)",
+  "guias/alb-digital.html (1 sin alt)",
+  "guias/alb-ecommerce.html (1 sin alt)",
+  "guias/are-automation.html (1 sin alt)",
+  "guias/are-b2b.html (1 sin alt)",
+  "guias/are-digital.html (1 sin alt)",
+  "guias/are-ecommerce.html (1 sin alt)"
+ ],
+ "n": 397,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "img_alt_guias",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Predecir Negocios, Ingeniería Web"
+}
