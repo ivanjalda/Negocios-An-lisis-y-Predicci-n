@@ -1,6 +1,6 @@
 # Top 10 oportunidades del día
 
-> borrador de ventas · Equipo Atlas · NichoPro · generado el 2026-12-15
+> borrador de ventas · Equipo Atlas · NichoPro · generado el 2026-12-16
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ## Top 10 oportunidades de hoy (Índice de Viabilidad, Banco Mundial)

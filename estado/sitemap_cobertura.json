@@ -1,20 +1,21 @@
 {
  "estado": "ok",
- "resumen": "731 URLs en sitemap · 2 páginas del repo sin entrada · 0 entradas sin archivo · robots ok",
+ "resumen": "781 URLs en sitemap · 3 páginas del repo sin entrada · 0 entradas sin archivo · robots ok",
  "acciones": [
-  "Añadir al sitemap: https://nichopro.com/data/email_preview.html, https://nichopro.com/data/email_preview_en.html"
+  "Añadir al sitemap: https://nichopro.com/data/email_preview.html, https://nichopro.com/data/email_preview_en.html, https://nichopro.com/mapa-web.html"
  ],
  "detalle": {
   "faltan": [
    "https://nichopro.com/data/email_preview.html",
-   "https://nichopro.com/data/email_preview_en.html"
+   "https://nichopro.com/data/email_preview_en.html",
+   "https://nichopro.com/mapa-web.html"
   ],
   "sobran": []
  },
- "segundos": 1.3,
+ "segundos": 1.1,
  "ventas": true,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "sitemap_cobertura",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }

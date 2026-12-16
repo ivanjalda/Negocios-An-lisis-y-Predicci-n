@@ -1,16 +1,16 @@
-# Evolución del equipo de motores · 2026-12-15
+# Evolución del equipo de motores · 2026-12-16
 
 > PROPUESTA (no se aplica sola, no se borra ningún motor). — Equipo Atlas · NichoPro
 
 Basado en `estado/aprendizaje.json` (puntuación de utilidad en las últimas 30 ejecuciones).
 
 ## Sustituciones y reformas (10 % peor de cada grupo)
-- **actions_salud** (motor, 70/100, área: Fiabilidad y coste). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **bancos_guia_salud** (motor, 70/100, área: Fiabilidad y coste). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **cobertura_legal** (motor, 70/100, área: Calidad y cumplimiento). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **contenido_mixto** (motor, 70/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **cumplimiento_llc** (motor, 70/100, área: Calidad y cumplimiento). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
-- **duplicados_texto** (motor, 70/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **actions_salud** (motor, 69/100, área: Fiabilidad y coste). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **bancos_guia_salud** (motor, 69/100, área: Fiabilidad y coste). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **cobertura_legal** (motor, 69/100, área: Calidad y cumplimiento). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **contenido_mixto** (motor, 69/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **cumplimiento_llc** (motor, 69/100, área: Calidad y cumplimiento). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
+- **duplicados_texto** (motor, 69/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 - **equipo-atlas.yml** (workflow, 65/100, área: Datos y producto). Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.
 
 ## Motores nuevos propuestos hoy para los huecos

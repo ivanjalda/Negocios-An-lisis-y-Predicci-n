@@ -1,115 +1,115 @@
 {
- "resumen": "162 guías pendientes; las 3 mejores: Jordania/b2b 40, Ucrania/digital 40, Uganda/retail 40",
+ "resumen": "138 guías pendientes; las 3 mejores: Chile/automation 38, Uzbekistán/ecommerce 38, Paraguay/b2b 38",
  "detalle": [
   [
-   40.5,
-   "Jordania",
-   "b2b"
+   38.2,
+   "Chile",
+   "automation"
   ],
   [
-   40.3,
-   "Ucrania",
-   "digital"
-  ],
-  [
-   40.2,
-   "Uganda",
-   "retail"
-  ],
-  [
-   39.9,
-   "Islandia",
-   "b2b"
-  ],
-  [
-   39.7,
-   "Senegal",
-   "digital"
-  ],
-  [
-   39.6,
-   "México",
+   37.8,
+   "Uzbekistán",
    "ecommerce"
   ],
   [
-   39.6,
-   "Mongolia",
-   "ecommerce"
-  ],
-  [
-   39.6,
-   "Fiyi",
-   "ecommerce"
-  ],
-  [
-   39.5,
-   "Ghana",
-   "retail"
-  ],
-  [
-   39.4,
-   "Sudáfrica",
-   "retail"
-  ],
-  [
-   39.3,
-   "República Dominicana",
-   "b2b"
-  ],
-  [
-   39.3,
+   37.8,
    "Paraguay",
-   "ecommerce"
+   "b2b"
   ],
   [
-   39.3,
-   "Panamá",
-   "retail"
-  ],
-  [
-   39.2,
-   "Serbia",
-   "automation"
-  ],
-  [
-   39.1,
-   "Ecuador",
-   "ecommerce"
-  ],
-  [
-   38.9,
-   "Jamaica",
-   "retail"
-  ],
-  [
-   38.8,
-   "Perú",
+   37.8,
+   "Colombia",
    "digital"
   ],
   [
-   38.8,
-   "Nepal",
+   37.7,
+   "Mongolia",
+   "digital"
+  ],
+  [
+   37.7,
+   "Jamaica",
+   "ecommerce"
+  ],
+  [
+   37.7,
+   "Eslovaquia",
    "retail"
   ],
   [
-   38.7,
-   "Senegal",
+   37.5,
+   "Albania",
+   "b2b"
+  ],
+  [
+   37.1,
+   "El Salvador",
+   "ecommerce"
+  ],
+  [
+   37.1,
+   "Argelia",
+   "digital"
+  ],
+  [
+   36.9,
+   "Tanzania",
+   "retail"
+  ],
+  [
+   36.9,
+   "Camboya",
+   "retail"
+  ],
+  [
+   36.8,
+   "Trinidad y Tobago",
+   "digital"
+  ],
+  [
+   36.7,
+   "Camboya",
+   "b2b"
+  ],
+  [
+   36.6,
+   "Argelia",
+   "ecommerce"
+  ],
+  [
+   36.5,
+   "Trinidad y Tobago",
+   "ecommerce"
+  ],
+  [
+   36.5,
+   "Rumanía",
+   "retail"
+  ],
+  [
+   36.5,
+   "República Dominicana",
+   "digital"
+  ],
+  [
+   36.5,
+   "Brasil",
    "automation"
   ],
   [
-   38.7,
-   "Egipto",
-   "retail"
+   36.3,
+   "Panamá",
+   "automation"
   ]
  ],
  "acciones": [
-  "Publicar guía de Jordania (b2b), índice 40"
+  "Publicar guía de Chile (automation), índice 38"
  ],
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO y Guías por País",
  "motor": "guias_pendientes",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Atlas · NichoPro, Jefa de SEO y Guías por País"
 }

@@ -1,17 +1,18 @@
 {
- "estado": "ok",
- "resumen": "2 páginas de contenido sin el aviso requerido",
+ "estado": "aviso",
+ "resumen": "3 páginas de contenido sin el aviso requerido",
  "acciones": [
-  "Añadir el aviso a index.html, data/email_preview_en.html"
+  "Añadir el aviso a index.html, mapa-web.html, data/email_preview_en.html"
  ],
  "detalle": [
   "index.html",
+  "mapa-web.html",
   "data/email_preview_en.html"
  ],
- "segundos": 0.9,
+ "segundos": 0.8,
  "ventas": false,
  "rol": "Cumplimiento y Fuentes",
  "motor": "disclaimers",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Atlas · NichoPro, Cumplimiento y Fuentes"
 }

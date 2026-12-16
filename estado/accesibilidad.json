@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "resumen": "4 fallos básicos en 733 páginas: {'enlaces vacíos': 0, 'botones sin texto': 0, 'inputs sin label': 0, 'sin lang': 2, 'sin viewport': 2}",
+ "resumen": "4 fallos básicos en 784 páginas: {'enlaces vacíos': 0, 'botones sin texto': 0, 'inputs sin label': 0, 'sin lang': 2, 'sin viewport': 2}",
  "metricas": {
   "enlaces vacíos": 0,
   "botones sin texto": 0,
@@ -8,10 +8,10 @@
   "sin lang": 2,
   "sin viewport": 2
  },
- "segundos": 0.1,
+ "segundos": 0.2,
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "accesibilidad",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Atlas · NichoPro, Ingeniería Web"
 }
