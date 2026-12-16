@@ -1,7 +1,7 @@
 {
  "dentro_del_limite_pct": 100.0,
  "fuera_de_limite": {},
- "generado": "2026-12-15T13:22:27+00:00",
+ "generado": "2026-12-16T01:16:29+00:00",
  "limites_kb": {
   "guias": 120,
   "portada": 600
@@ -9,26 +9,26 @@
  "mas_pesadas": [
   [
    "index.html",
-   146.6
+   148.0
+  ],
+  [
+   "mapa-web.html",
+   114.3
   ],
   [
    "guias/index.html",
-   40.9
+   41.7
   ],
   [
    "en/guides/index.html",
-   39.5
+   40.3
   ],
   [
    "informes/2026-12-10.html",
    20.2
-  ],
-  [
-   "es/llc-estados-unidos-extranjero.html",
-   20.0
   ]
  ],
- "media_kb": 15.9,
+ "media_kb": 16.0,
  "negocio": "NichoPro",
- "paginas": 756
+ "paginas": 782
 }

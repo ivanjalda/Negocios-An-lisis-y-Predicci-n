@@ -290,7 +290,7 @@
   "reading_time": 1,
   "toc": 7
  },
- "generado": "2026-12-15T13:22:26+00:00",
+ "generado": "2026-12-16T01:16:29+00:00",
  "historial": [
   {
    "competidores_leidos": 1,
@@ -330,6 +330,11 @@
   {
    "competidores_leidos": 8,
    "dia": "2026-12-15",
+   "resultado": "sin mejora nueva hoy"
+  },
+  {
+   "competidores_leidos": 8,
+   "dia": "2026-12-16",
    "resultado": "sin mejora nueva hoy"
   }
  ],
