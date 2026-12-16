@@ -174,7 +174,8 @@ def extras(lang, c, sector, m, rank, total, score, the=""):
     top = ranked[0] if ranked else None
     top_n = (top["en"] if en else top["es"]) if top else ""
     if en:
-        q1 = f"Is {the}{cname} a good country to start a {low} business?"
+        art = "an" if low[:1].lower() in "aeiou" else "a"
+        q1 = f"Is {the}{cname} a good country to start {art} {low} business?"
         a1 = (f"On NichoPro's Viability Index, {the}{cname} scores {score}/100 for {low}, rank {rank} of {total} countries. "
               f"Country risk is {c.get('risk')} (0 = very low, 100 = very high). It is an indicator based on official World Bank data, not a guarantee.")
         q2 = f"Which country ranks first for {low}?"
