@@ -1,9 +1,9 @@
 {
  "dentro_del_limite_pct": 99.9,
  "fuera_de_limite": {
-  "mapa-web.html": 125.1
+  "mapa-web.html": 133.5
  },
- "generado": "2026-12-17T11:45:01+00:00",
+ "generado": "2026-12-17T21:33:58+00:00",
  "limites_kb": {
   "guias": 120,
   "portada": 600
@@ -11,26 +11,26 @@
  "mas_pesadas": [
   [
    "index.html",
-   151.3
+   151.7
   ],
   [
    "mapa-web.html",
-   125.1
+   133.5
   ],
   [
    "guias/index.html",
-   45.2
+   46.0
   ],
   [
    "en/guides/index.html",
-   43.6
+   44.3
   ],
   [
-   "es/abrir-negocio-b2b-desde-espana.html",
-   21.4
+   "es/abrir-llc-wyoming-paso-a-paso.html",
+   21.6
   ]
  ],
- "media_kb": 18.2,
+ "media_kb": 17.8,
  "negocio": "NichoPro",
- "paginas": 886
+ "paginas": 916
 }
