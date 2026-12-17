@@ -668,6 +668,50 @@ def p_fl_vs_wy(lang):
     return h, d, body, qas, [F["src"], W["fees_src"], W["faq"], F5472_SRC, SS4_SRC]
 
 
+TEXAS = {
+    "fee": "300 US$", "threshold": "2.650.000 US$", "threshold_en": "$2,650,000",
+    "instr": "https://www.sos.state.tx.us/corp/instructions/205.shtml",
+    "form": "https://www.sos.state.tx.us/corp/forms/205_boc.pdf",
+    "fees": "https://www.sos.state.tx.us/corp/forms/806_boc.pdf",
+    "sosdirect": "https://direct.sos.state.tx.us/",
+    "franchise": "https://comptroller.texas.gov/taxes/franchise/filing-requirements.php",
+    "franchise26": "https://comptroller.texas.gov/taxes/franchise/forms/2026-franchise.php",
+}
+
+
+def p_texas(lang):
+    es = lang == "es"
+    X = TEXAS
+    th = X["threshold"] if es else X["threshold_en"]
+    h = (f"LLC en Texas paso a paso ({SEASON_YEAR}): coste y plazos" if es
+         else f"Texas LLC step by step ({SEASON_YEAR}): cost and deadlines")
+    d = (f"Alta {X['fee']} con el formulario 205. Sin informe anual del Secretario de Estado: cada 15 de mayo, el informe de información al Contralor (y franchise tax solo si facturas más de {th}). Pasos oficiales." if es
+         else f"Filing {X['fee']} with Form 205. No Secretary of State annual report: every May 15, an information report to the Comptroller (franchise tax only above {th} in revenue). Official steps.")
+    st = ([("Elige el nombre y comprueba que está libre (búsqueda en SOSDirect)", X["sosdirect"]),
+           ("Nombra un agente registrado con oficina en Texas: si no lo mantienes, la LLC puede darse de baja de oficio", X["instr"]),
+           (f"Presenta el «Certificate of Formation» (formulario 205) en SOSDirect o por correo: {X['fee']}", X["form"]),
+           ("Pide el EIN al IRS (gratis); sin SSN se pide con el formulario SS-4", SS4_SRC),
+           (f"Cada 15 de mayo (desde el año siguiente): informe de información al Contralor (Public Information Report u Ownership Information Report). Si facturas hasta {th} no pagas franchise tax ni presentas el informe «No Tax Due»", X["franchise"]),
+           ("Si el único socio es extranjero: cada año el Formulario 5472 con un 1120 informativo al IRS", F5472_SRC)] if es else
+          [("Pick the name and check it is available (SOSDirect search)", X["sosdirect"]),
+           ("Appoint a registered agent with a Texas office: failing to keep one can end the LLC involuntarily", X["instr"]),
+           (f"File the Certificate of Formation (Form 205) on SOSDirect or by mail: {X['fee']}", X["form"]),
+           ("Get your EIN from the IRS (free); without an SSN you apply with Form SS-4", SS4_SRC),
+           (f"Every May 15 (from the following year): an information report to the Comptroller (Public Information Report or Ownership Information Report). Up to {th} in revenue you owe no franchise tax and file no No Tax Due Report", X["franchise"]),
+           ("If the only owner is foreign: Form 5472 with a pro forma 1120 to the IRS every year", F5472_SRC)])
+    body = _steps_html(st) + _states_vs(lang)
+    qas = [(("¿Cuánto cuesta abrir una LLC en Texas?" if es else "How much does a Texas LLC cost?"),
+            (f"{X['fee']} al presentar el Certificate of Formation (formulario 205). El agente registrado se paga aparte." if es
+             else f"{X['fee']} to file the Certificate of Formation (Form 205). The registered agent is a separate cost.")),
+           (("¿Una LLC de Texas paga impuesto cada año?" if es else "Does a Texas LLC pay tax every year?"),
+            (f"Solo si sus ingresos superan {th} (umbral de 2026 y 2027). Por debajo no paga franchise tax, pero presenta cada 15 de mayo el informe de información." if es
+             else f"Only if revenue is above {th} (2026 and 2027 threshold). Below it there is no franchise tax, but the information report is still due every May 15.")),
+           (("¿Puedo abrirla sin vivir en EE. UU.?" if es else "Can I form it without living in the US?"),
+            ("Sí: con un agente registrado en Texas y presentando el alta en SOSDirect; el EIN se pide al IRS con el SS-4." if es
+             else "Yes: with a Texas registered agent and filing on SOSDirect; the EIN is requested from the IRS with Form SS-4."))]
+    return h, d, body, qas, [X["instr"], X["form"], X["fees"], X["franchise"], X["franchise26"], SS4_SRC, IRS_SRC, F5472_SRC]
+
+
 PAGES = [
     ("us-llc-non-resident", "llc-estados-unidos-extranjero", p_llc),
     ("best-state-to-form-llc", "mejor-estado-para-abrir-llc", p_state),
@@ -683,6 +727,7 @@ PAGES = [
     ("delaware-llc-step-by-step", "abrir-llc-delaware-paso-a-paso", p_delaware),
     ("delaware-vs-wyoming-llc", "llc-delaware-o-wyoming", p_de_vs_wy),
     ("florida-vs-wyoming-llc", "llc-florida-o-wyoming", p_fl_vs_wy),
+    ("texas-llc-step-by-step", "abrir-llc-texas-paso-a-paso", p_texas),
 ]
 
 
