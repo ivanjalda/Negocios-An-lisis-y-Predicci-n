@@ -87,7 +87,7 @@ table{width:100%;border-collapse:collapse;background:var(--panel);border:1px sol
 .box{margin:24px 0;padding:18px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(120deg,#0f1a22,#121b14);display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .cta{display:inline-block;background:var(--accent);color:#04120d;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none}.cta.p{background:var(--gold);color:#1a1205}
 .small{font-size:13px}details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:10px}summary{cursor:pointer;font-weight:600}
-.toc{margin:18px 0}.toc ol{margin-top:6px}
+li,td,p{overflow-wrap:anywhere}.toc{margin:18px 0}.toc ol{margin-top:6px}
 footer{border-top:1px solid var(--line);padding:22px clamp(16px,3vw,48px);color:var(--muted);font-size:13px}"""
 
 
@@ -464,6 +464,49 @@ def p_newmexico(lang):
     return h, d, body, qas, [N["forms"], N["law"], N["home"], SS4_SRC, IRS_SRC, F5472_SRC]
 
 
+DELAWARE = {
+    "fee": "110 US$", "tax": "400 US$", "late": "200 US$",
+    "fees_src": "https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf",
+    "tax_src": "https://corp.delaware.gov/alt-entitytaxinstructions/",
+    "form": "https://corpfiles.delaware.gov/LLC_Forms/LLC%20Formation.pdf",
+    "search": "https://icis.corp.delaware.gov/ecorp/entitysearch/namesearch.aspx",
+    "home": "https://corp.delaware.gov/",
+}
+
+
+def p_delaware(lang):
+    es = lang == "es"
+    D = DELAWARE
+    h = (f"LLC en Delaware paso a paso ({SEASON_YEAR}): coste y plazos" if es
+         else f"Delaware LLC step by step ({SEASON_YEAR}): cost and deadlines")
+    d = (f"Alta {D['fee']} y un impuesto anual fijo de {D['tax']} antes del 1 de junio, sin informe anual. Pasos oficiales de la División de Sociedades, también desde fuera de EE. UU." if es
+         else f"Filing {D['fee']} and a flat annual tax of {D['tax']} due by June 1, with no annual report. Official Division of Corporations steps, also from outside the US.")
+    st = ([("Elige el nombre y compruébalo en el buscador oficial de entidades de Delaware", D["search"]),
+           ("Nombra un agente registrado con dirección en Delaware (recibe las cartas oficiales de tu LLC)", D["home"]),
+           (f"Presenta el «Certificate of Formation» ({D['fee']} según la tabla oficial de tasas)", D["form"]),
+           ("Pide el EIN al IRS (gratis); sin SSN se pide con el formulario SS-4", SS4_SRC),
+           (f"Cada año, el impuesto fijo de {D['tax']} antes del 1 de junio por el año anterior; no hay informe anual. Si se paga tarde: {D['late']} de recargo más 1,5 % al mes", D["tax_src"]),
+           ("Si el único socio es extranjero: cada año el Formulario 5472 con un 1120 informativo al IRS", F5472_SRC)] if es else
+          [("Pick the name and check it in the official Delaware entity search", D["search"]),
+           ("Appoint a registered agent with a Delaware address (it receives official mail for your LLC)", D["home"]),
+           (f"File the Certificate of Formation ({D['fee']} per the official fee schedule)", D["form"]),
+           ("Get your EIN from the IRS (free); without an SSN you apply with Form SS-4", SS4_SRC),
+           (f"Every year, the flat {D['tax']} tax by June 1 for the previous year; there is no annual report. Late payment: a {D['late']} penalty plus 1.5% per month", D["tax_src"]),
+           ("If the only owner is foreign: Form 5472 with a pro forma 1120 to the IRS every year", F5472_SRC)])
+    j = jur("us-de")
+    body = _steps_html(st)
+    if j.get("tax_" + lang):
+        body += f"<p class='m'>{e(j['tax_' + lang])}</p>"
+    body += _states_vs(lang)
+    qas = [(("¿Cuánto cuesta una LLC en Delaware?" if es else "How much does a Delaware LLC cost?"),
+            (f"{D['fee']} al presentar el Certificate of Formation y {D['tax']} cada año antes del 1 de junio. El agente registrado se paga aparte." if es
+             else f"{D['fee']} to file the Certificate of Formation and {D['tax']} every year by June 1. The registered agent is a separate cost.")),
+           (("¿Delaware o Wyoming si vivo fuera?" if es else "Delaware or Wyoming if I live abroad?"),
+            ("Delaware es el estado que más conocen los inversores; si no buscas inversores, Wyoming o Nuevo México cuestan bastante menos cada año." if es
+             else "Delaware is the state investors know best; if you are not raising money, Wyoming or New Mexico cost much less every year."))]
+    return h, d, body, qas, [D["fees_src"], D["tax_src"], D["form"], D["search"], SS4_SRC, IRS_SRC, F5472_SRC]
+
+
 def p_wy_vs_nm(lang):
     """Comparativa directa Wyoming vs Nuevo México (búsqueda «Wyoming vs New Mexico LLC» en EE. UU.).
     Solo usa los hechos oficiales ya citados arriba (WYOMING, NEWMEX) y data/corporate_guide.json."""
@@ -534,6 +577,7 @@ PAGES = [
     ("wyoming-llc-step-by-step", "abrir-llc-wyoming-paso-a-paso", p_wyoming),
     ("new-mexico-llc-step-by-step", "abrir-llc-nuevo-mexico-paso-a-paso", p_newmexico),
     ("wyoming-vs-new-mexico-llc", "llc-wyoming-o-nuevo-mexico", p_wy_vs_nm),
+    ("delaware-llc-step-by-step", "abrir-llc-delaware-paso-a-paso", p_delaware),
 ]
 
 
