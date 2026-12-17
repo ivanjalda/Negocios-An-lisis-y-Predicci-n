@@ -3,7 +3,7 @@
  "repo": "Negocios-An-lisis-y-Predicci-n",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-17T12:53:58+00:00",
+ "actualizado": "2026-12-17T19:42:04+00:00",
  "dominio": "nichopro.com",
  "web": {
   "responde": true,
@@ -67,6 +67,41 @@
   ]
  },
  "ejecuciones": {
+  "guia-pdf.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T19:34:13Z",
+   "fallos_recientes": 0
+  },
+  "noticias.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T19:20:49Z",
+   "fallos_recientes": 0
+  },
+  "equipo-atlas.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T17:12:11Z",
+   "fallos_recientes": 0
+  },
+  "social-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T16:34:05Z",
+   "fallos_recientes": 0
+  },
+  "c16-seo-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T16:01:01Z",
+   "fallos_recientes": 0
+  },
+  "motores-diarios.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T13:45:04Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T12:54:06Z",
+   "fallos_recientes": 0
+  },
   "autoreparacion.yml": {
    "resultado": "skipped",
    "fecha": "2026-12-17T11:45:39Z",
@@ -80,36 +115,6 @@
   "fabrica-motores.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T10:29:14Z",
-   "fallos_recientes": 0
-  },
-  "social-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T09:48:41Z",
-   "fallos_recientes": 0
-  },
-  "noticias.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T06:39:29Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T05:43:28Z",
-   "fallos_recientes": 0
-  },
-  "equipo-atlas.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T20:15:22Z",
-   "fallos_recientes": 0
-  },
-  "c16-seo-diario.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T19:37:48Z",
-   "fallos_recientes": 0
-  },
-  "motores-diarios.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T17:34:35Z",
    "fallos_recientes": 0
   },
   "semanal.yml": {
