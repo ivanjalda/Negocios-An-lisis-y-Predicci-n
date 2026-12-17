@@ -616,6 +616,58 @@ def p_de_vs_wy(lang):
     return h, d, body, qas, [D["fees_src"], D["tax_src"], W["fees_src"], W["faq"], F5472_SRC, SS4_SRC]
 
 
+def p_fl_vs_wy(lang):
+    """Comparativa Florida vs Wyoming para quien vive o trabaja en Miami. Solo hechos oficiales ya citados (FLORIDA, WYOMING)."""
+    es = lang == "es"
+    F, W = FLORIDA, WYOMING
+    num = lambda x: float(re.sub(r"[^0-9.]", "", x))
+    ffee, fann, wfee, wann = num(F["fee"]), num(F["annual"]), num(W["fee"]), num(W["annual"])
+    fl = lambda y: ffee + fann * (y - 1)          # informe anual de Florida desde el 2.º año (1 de enero a 1 de mayo)
+    wy = lambda y: wfee + wann * (y - 1)          # informe anual de Wyoming al año de crearla
+    both = lambda y: wy(y) + fl(y)                # LLC de Wyoming que además se registra como «foreign LLC» en Florida
+    def money(v):
+        t = f"{v:,.0f}" if float(v).is_integer() else f"{v:,.2f}"
+        if es:
+            t = t.replace(",", "§").replace(".", ",").replace("§", ".")
+        return t + " US$"
+    h = (f"LLC en Florida o Wyoming ({SEASON_YEAR}): cuál conviene en Miami" if es
+         else f"Florida vs. Wyoming LLC ({SEASON_YEAR}): the best pick for Miami")
+    d = (f"Florida: alta {F['fee']} e informe anual {F['annual']}. Wyoming: alta {W['fee']} e informe desde {W['annual']}, pero si trabajas en Florida también tendrás que registrarla allí. Costes a 1, 3 y 5 años con fuentes oficiales." if es
+         else f"Florida: {F['fee']} to file and a {F['annual']} annual report. Wyoming: {W['fee']} to file and a report from {W['annual']}, but if you do business in Florida you also have to register it there. 1, 3 and 5-year costs with official sources.")
+    rows = [
+        ["Alta" if es else "Filing", F["fee"] + " · " + link(F["src"], "↗"), W["fee"] + " · " + link(W["fees_src"], "↗")],
+        ["Informe anual" if es else "Annual report",
+         (f"{F['annual']} del 1 de enero al 1 de mayo; después, {F['late']}" if es else f"{F['annual']} from January 1 to May 1; after that, {F['late']}") + " · " + link(F["src"], "↗"),
+         (f"Desde {W['annual']}, el día 1 del mes de creación" if es else f"From {W['annual']}, due the 1st of your formation month") + " · " + link(W["fees_src"], "↗")],
+        ["Si vives o trabajas en Florida" if es else "If you live or do business in Florida",
+         "Ya está registrada donde trabajas" if es else "Already registered where you operate",
+         (f"Además hay que registrarla en Florida como «foreign LLC» ({F['fee']}) y presentar allí su informe anual" if es
+          else f"You must also register it in Florida as a foreign LLC ({F['fee']}) and file its Florida annual report") + " · " + link(F["src"], "↗")],
+        ["Socio extranjero (IRS)" if es else "Foreign owner (IRS)", "Formulario 5472 + 1120" if es else "Form 5472 + 1120", "Formulario 5472 + 1120" if es else "Form 5472 + 1120"],
+    ]
+    body = ("<h2>" + ("Las dos, lado a lado" if es else "Side by side") + "</h2>"
+            + table(["", "Florida", "Wyoming"], [[f"<strong>{r[0]}</strong>", r[1], r[2]] for r in rows]))
+    hdr = ["Plazo" if es else "Period", "Florida", "Wyoming" + (" (vendes fuera de Florida)" if es else " (business outside Florida)"),
+           "Wyoming + Florida" + (" (trabajas en Miami)" if es else " (you work in Miami)")]
+    cost_rows = [[(f"{y} año" if y == 1 else f"{y} años") if es else (f"{y} year" if y == 1 else f"{y} years"), money(fl(y)), money(wy(y)), money(both(y))] for y in (1, 3, 5)]
+    body += ("<h2>" + ("Tasas del estado en 1, 3 y 5 años" if es else "State fees over 1, 3 and 5 years") + "</h2>" + table(hdr, cost_rows)
+             + "<p class='small m'>" + ("Solo tasas del estado, con el primer informe anual al año siguiente de crearla. El agente registrado se paga aparte (en el caso de las dos, uno en cada estado)." if es
+                else "State fees only, with the first annual report the year after formation. The registered agent is extra (one in each state if you have both).") + "</p>")
+    body += ("<h2>" + ("¿Cuál elegir?" if es else "Which one should you pick?") + "</h2><div class='g'>"
+             + "<div class='c'><h3>" + ("Florida si…" if es else "Florida if…") + "</h3><p>"
+             + ("vas a vivir, tener oficina o clientes en persona en Miami: pagas un solo estado." if es else "you will live, have an office or meet clients in Miami: you pay one state only.")
+             + "</p><p><a href=\"" + ("abrir-llc-florida-miami" if es else "florida-llc-miami") + ".html\">" + ("LLC en Florida paso a paso" if es else "Florida LLC steps") + " →</a></p></div>"
+             + "<div class='c'><h3>" + ("Wyoming si…" if es else "Wyoming if…") + "</h3><p>"
+             + ("vives fuera de EE. UU. y vendes online, sin oficina en Florida." if es else "you live outside the US and sell online, with no Florida office.")
+             + "</p><p><a href=\"" + ("abrir-llc-wyoming-paso-a-paso" if es else "wyoming-llc-step-by-step") + ".html\">" + ("LLC en Wyoming paso a paso" if es else "Wyoming LLC steps") + " →</a></p></div></div>")
+    qas = [(("Si vivo en Miami, ¿me conviene una LLC de Wyoming?" if es else "If I live in Miami, should I form a Wyoming LLC?"),
+            (f"Normalmente no: al trabajar en Florida tendrías que registrarla también allí, y en 3 años pagarías unos {money(both(3))} en tasas frente a {money(fl(3))} con una LLC de Florida." if es
+             else f"Usually not: doing business in Florida means registering it there too, so over 3 years you would pay about {money(both(3))} in state fees vs. {money(fl(3))} with a Florida LLC.")),
+           (("¿Cuándo se presenta el informe anual de Florida?" if es else "When is the Florida annual report due?"),
+            (f"Entre el 1 de enero y el 1 de mayo; cuesta {F['annual']} y {F['late']} si se presenta tarde." if es else f"Between January 1 and May 1; it costs {F['annual']}, or {F['late']} if late."))]
+    return h, d, body, qas, [F["src"], W["fees_src"], W["faq"], F5472_SRC, SS4_SRC]
+
+
 PAGES = [
     ("us-llc-non-resident", "llc-estados-unidos-extranjero", p_llc),
     ("best-state-to-form-llc", "mejor-estado-para-abrir-llc", p_state),
@@ -630,6 +682,7 @@ PAGES = [
     ("wyoming-vs-new-mexico-llc", "llc-wyoming-o-nuevo-mexico", p_wy_vs_nm),
     ("delaware-llc-step-by-step", "abrir-llc-delaware-paso-a-paso", p_delaware),
     ("delaware-vs-wyoming-llc", "llc-delaware-o-wyoming", p_de_vs_wy),
+    ("florida-vs-wyoming-llc", "llc-florida-o-wyoming", p_fl_vs_wy),
 ]
 
 
