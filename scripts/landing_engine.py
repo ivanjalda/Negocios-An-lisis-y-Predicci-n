@@ -323,6 +323,38 @@ def p_amazon(lang):
     return h, d, body, qas, ["https://sell.amazon.com/"]
 
 
+def p_b2b_spain(lang):
+    es = lang == "es"
+    c = next((x for x in M.get("countries", []) if x.get("iso") == "ESP"), {})
+    sec = c.get("sectors", {})
+    nombres = {x["key"]: x[lang] for x in M.get("sectors", [])}
+    h = (f"Abrir un negocio B2B desde España en {SEASON_YEAR}: datos oficiales y pasos" if es
+         else f"Start a B2B business from Spain in {SEASON_YEAR}: official data and steps")
+    d = ("Por qué los servicios entre empresas son la mejor combinación para España en nuestro índice, qué servicios compra el país y cómo abrir la S.L. (o una LLC de EE. UU.)." if es
+         else "Why business-to-business services are Spain's best combination in our index, which services the country buys and how to open an S.L. (or a US LLC).")
+    filas = sorted(((nombres.get(k, k), v) for k, v in sec.items() if v is not None), key=lambda kv: -kv[1])
+    tabla = table(["Sector", "Índice" if es else "Index"], [[e(n), f"<strong>{v}</strong>" if i == 0 else str(v)] for i, (n, v) in enumerate(filas)]) if filas else f"<p>{T[lang]['nodata']}</p>"
+    serv = c.get("services", [])
+    serv_t = table(["Servicio que compra España" if es else "Service Spain buys", "% de sus importaciones de servicios" if es else "% of its services imports", "Año" if es else "Year"],
+                   [[e(x.get(lang, "")), f"{x.get('share')}%", str(x.get("year", ""))] for x in serv]) if serv else f"<p>{T[lang]['nodata']}</p>"
+    sl = next((x for x in B.get("company_setup", []) if x.get("id") == "es-sl"), {})
+    li = "".join(f"<li><strong>{e(st.get(lang, ''))}</strong><br><span class='m'>{e(st.get('d_' + lang, ''))}</span> {link(st['url'], '↗') if st.get('url') else ''}</li>"
+                 for st in sl.get("steps", []))
+    body = (f"<h2>{'España por sectores en el Índice de Viabilidad' if es else 'Spain by sector in the Viability Index'}</h2>{tabla}"
+            f"<p class='small m'>{'Índice de 0 a 100 calculado con datos oficiales del Banco Mundial; España es la posición' if es else 'Index from 0 to 100 built from official World Bank data; Spain ranks'} {c.get('rank', '—')}.</p>"
+            f"<h2>{'Qué servicios compra España' if es else 'Which services Spain buys'}</h2>{serv_t}"
+            f"<h2>{'Cómo abrir la S.L. paso a paso' if es else 'How to open the S.L. step by step'}</h2><ol>{li}</ol>"
+            f"<h2>{'¿Y si vendes sobre todo a clientes de EE. UU.?' if es else 'What if you sell mostly to US clients?'}</h2>"
+            f"<p>{'Una LLC de EE. UU. te da cobros en dólares y acceso directo a ese mercado; mira' if es else 'A US LLC gives you dollar payouts and direct access to that market; see'} "
+            f"<a href=\"{'llc-estados-unidos-extranjero' if es else 'us-llc-non-resident'}.html\">{'la guía de LLC para extranjeros' if es else 'the LLC guide for non-residents'}</a>.</p>")
+    top = filas[0] if filas else None
+    qas = [(("¿Qué negocio tiene más futuro en España?" if es else "Which business has the best outlook in Spain?"),
+            (f"En nuestro índice de hoy, {top[0]} con {top[1]}/100, calculado con datos oficiales." if es else f"In today's index, {top[0]} with {top[1]}/100, built from official data.") if top else T[lang]["nodata"]),
+           (("¿Puedo abrir una S.L. sin vivir en España?" if es else "Can I open an S.L. without living in Spain?"),
+            ("Sí, pero necesitas el NIE (formulario EX-15) antes de firmar en la notaría." if es else "Yes, but you need an NIE (form EX-15) before signing at the notary."))]
+    return h, d, body, qas, [WB] + [st.get("url", "") for st in sl.get("steps", [])]
+
+
 PAGES = [
     ("us-llc-non-resident", "llc-estados-unidos-extranjero", p_llc),
     ("best-state-to-form-llc", "mejor-estado-para-abrir-llc", p_state),
@@ -331,6 +363,7 @@ PAGES = [
     ("best-countries-to-start-a-business", "mejores-paises-para-emprender", p_countries),
     ("luxury-vs-regular-products", "productos-lujo-vs-normales", p_luxury),
     ("sell-on-amazon-us-from-abroad", "vender-en-amazon-usa-desde-fuera", p_amazon),
+    ("start-a-b2b-business-from-spain", "abrir-negocio-b2b-desde-espana", p_b2b_spain),
 ]
 
 
