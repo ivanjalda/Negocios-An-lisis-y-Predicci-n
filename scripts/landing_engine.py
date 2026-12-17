@@ -21,6 +21,9 @@ SITE = os.environ.get("SITE_URL", "https://nichopro.com/").rstrip("/")
 PAY = "https://buy.stripe.com/7sYbJ2cnqcKU1Ma7mu1gZ2K"
 TODAY = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 YEAR = TODAY[:4]
+# Año de temporada para los títulos de búsqueda: desde el 15 de diciembre la gente ya busca
+# «… en 2027», así que esos títulos pasan al año siguiente (el © del pie sigue con el año real).
+SEASON_YEAR = str(int(YEAR) + 1) if TODAY[5:] >= "12-15" else YEAR
 
 
 def load(name):
@@ -233,8 +236,8 @@ def p_florida(lang):
 
 def p_sell(lang):
     es = lang == "es"
-    h = (f"Qué vender online en {YEAR}: demanda real y listas oficiales de más vendidos" if es
-         else f"What to sell online in {YEAR}: real demand and official best-seller lists")
+    h = (f"Qué vender online en {SEASON_YEAR}: demanda real y listas oficiales de más vendidos" if es
+         else f"What to sell online in {SEASON_YEAR}: real demand and official best-seller lists")
     d = ("Productos con demanda sin cubrir según datos oficiales y las listas de Amazon, Walmart, TikTok y Google Trends." if es
          else "Products with unmet demand from official data plus Amazon, Walmart, TikTok and Google Trends lists.")
     ud = M.get("unmet_demand", [])[:10]
@@ -253,7 +256,7 @@ def p_sell(lang):
 
 def p_countries(lang):
     es = lang == "es"
-    h = (f"Mejores países para abrir un negocio en {YEAR} (ranking diario)" if es else f"Best countries to start a business in {YEAR} (daily ranking)")
+    h = (f"Mejores países para abrir un negocio en {SEASON_YEAR} (ranking diario)" if es else f"Best countries to start a business in {SEASON_YEAR} (daily ranking)")
     d = ("Índice de Viabilidad por país y sector, calculado cada día con datos oficiales del Banco Mundial." if es
          else "Viability Index by country and sector, computed daily from official World Bank data.")
     tops = M.get("top_opportunities", [])[:15]
