@@ -379,7 +379,9 @@ def _states_vs(lang):
             + table(["Estado" if es else "State", "Alta" if es else "Filing", "Cada año" if es else "Yearly", "Fuente" if es else "Source"], rows)
             + "<p class='small m'>" + ("¿Dudas entre los dos? Mira " if es else "Torn between them? See ")
             + f"<a href=\"{'mejor-estado-para-abrir-llc' if es else 'best-state-to-form-llc'}.html\">"
-            + ("la comparativa de estados" if es else "the state comparison") + "</a>.</p>")
+            + ("la comparativa de estados" if es else "the state comparison") + "</a>"
+            + (" · <a href=\"llc-wyoming-o-nuevo-mexico.html\">Wyoming o Nuevo México: coste a 3 y 5 años</a>" if es
+               else " · <a href=\"wyoming-vs-new-mexico-llc.html\">Wyoming vs. New Mexico: 3- and 5-year cost</a>") + ".</p>")
 
 
 def p_wyoming(lang):
@@ -462,6 +464,64 @@ def p_newmexico(lang):
     return h, d, body, qas, [N["forms"], N["law"], N["home"], SS4_SRC, IRS_SRC, F5472_SRC]
 
 
+def p_wy_vs_nm(lang):
+    """Comparativa directa Wyoming vs Nuevo México (búsqueda «Wyoming vs New Mexico LLC» en EE. UU.).
+    Solo usa los hechos oficiales ya citados arriba (WYOMING, NEWMEX) y data/corporate_guide.json."""
+    es = lang == "es"
+    W, N = WYOMING, NEWMEX
+    wy, nm = jur("us-wy"), jur("us-nm")
+    wfee, wann, nfee = (int(re.sub(r"\D", "", x["fee"] if isinstance(x, dict) else x)) for x in (W, W["annual"], N))
+    tot = lambda years, f, a: f + a * (years - 1)
+    h = (f"LLC en Wyoming o Nuevo México ({SEASON_YEAR}): qué cuesta cada una" if es
+         else f"Wyoming vs. New Mexico LLC ({SEASON_YEAR}): cost comparison")
+    d = (f"Nuevo México: alta {N['fee']} y sin informe anual. Wyoming: alta {W['fee']} e informe anual desde {W['annual']}. Coste a 3 años, plazos y cuál elegir, con fuentes oficiales." if es
+         else f"New Mexico: {N['fee']} to file, no annual report. Wyoming: {W['fee']} to file plus an annual report from {W['annual']}. 3-year cost, deadlines and which to pick, with official sources.")
+    si, no = ("Sí", "No") if es else ("Yes", "No")
+    rows = [
+        ["Alta (Articles of Organization)" if es else "Filing (Articles of Organization)", W["fee"] + " · " + link(W["fees_src"], "↗"), N["fee"] + " · " + link(N["law"], "↗")],
+        ["Informe anual estatal" if es else "State annual report",
+         (f"Desde {W['annual']} (o el 0,02 % de los activos en Wyoming), el día 1 del mes de creación" if es
+          else f"From {W['annual']} (or 0.02% of Wyoming assets), due the 1st of your formation month") + " · " + link(W["fees_src"], "↗"),
+         e(nm.get("annual_fee_" + lang) or "") + " · " + link(N["home"], "↗")],
+        ["Impuesto estatal sobre la renta" if es else "State income tax", e(wy.get("pros_" + lang, [""])[0]) if wy.get("pros_" + lang) else "", "—"],
+        ["Capital mínimo" if es else "Minimum capital", e(wy.get("min_capital_" + lang, "")), e(nm.get("min_capital_" + lang, ""))],
+        ["Gestión en remoto" if es else "Remote management", si if wy.get("remote") == "yes" else no, si if nm.get("remote") == "yes" else no],
+        ["Agente registrado en el estado" if es else "Registered agent in the state", si, si],
+        ["Socio extranjero (IRS)" if es else "Foreign owner (IRS)", "Formulario 5472 + 1120" if es else "Form 5472 + 1120", "Formulario 5472 + 1120" if es else "Form 5472 + 1120"],
+    ]
+    body = ("<h2>" + ("Las dos, lado a lado" if es else "Side by side") + "</h2>"
+            + table(["" , "Wyoming", "Nuevo México" if es else "New Mexico"], [[f"<strong>{r[0]}</strong>", r[1], r[2]] for r in rows]))
+    cost_rows = [[(f"{y} año" if y == 1 else f"{y} años") if es else (f"{y} year" if y == 1 else f"{y} years"),
+                  f"{tot(y, wfee, wann)} US$", f"{tot(y, nfee, 0)} US$"] for y in (1, 3, 5)]
+    body += ("<h2>" + ("Tasas del estado en 1, 3 y 5 años" if es else "State fees over 1, 3 and 5 years") + "</h2>"
+             + table(["Plazo" if es else "Period", "Wyoming", "Nuevo México" if es else "New Mexico"], cost_rows)
+             + "<p class='small m'>" + ("Solo tasas del estado y con el informe anual mínimo de Wyoming (el primero vence al año de crearla). No incluye el agente registrado, que se paga aparte en los dos." if es
+                else "State fees only, using Wyoming's minimum annual report (the first one is due a year after formation). The registered agent is extra in both states.") + "</p>")
+    body += ("<h2>" + ("¿Cuál elegir?" if es else "Which one should you pick?") + "</h2><div class='g'>"
+             + "<div class='c'><h3>" + ("Nuevo México si…" if es else "New Mexico if…") + "</h3><p>"
+             + ("quieres la LLC más barata de abrir y de mantener: sin informe anual estatal que recordar cada año." if es
+                else "you want the cheapest LLC to open and keep: no state annual report to remember every year.") + "</p><p><a href=\""
+             + ("abrir-llc-nuevo-mexico-paso-a-paso" if es else "new-mexico-llc-step-by-step") + ".html\">" + ("Pasos para Nuevo México" if es else "New Mexico steps") + " →</a></p></div>"
+             + "<div class='c'><h3>" + ("Wyoming si…" if es else "Wyoming if…") + "</h3><p>"
+             + ("prefieres un estado sin impuesto estatal sobre la renta y no te importa el informe anual desde " + W["annual"] + "." if es
+                else "you prefer a state with no state income tax and don't mind the annual report from " + W["annual"] + ".") + "</p><p><a href=\""
+             + ("abrir-llc-wyoming-paso-a-paso" if es else "wyoming-llc-step-by-step") + ".html\">" + ("Pasos para Wyoming" if es else "Wyoming steps") + " →</a></p></div>"
+             + "<div class='c'><h3>" + ("Vives en Florida o vendes allí" if es else "You live or sell in Florida") + "</h3><p>"
+             + ("Si la LLC va a operar en tu estado, mira también la guía de Florida: puede que tengas que registrarla allí igualmente." if es
+                else "If the LLC will operate in your own state, also read the Florida guide: you may have to register there anyway.") + "</p><p><a href=\""
+             + ("abrir-llc-florida-miami" if es else "florida-llc-miami") + ".html\">" + ("LLC en Florida" if es else "Florida LLC") + " →</a></p></div></div>")
+    qas = [(("¿Qué es más barato, Wyoming o Nuevo México?" if es else "Which is cheaper, Wyoming or New Mexico?"),
+            (f"Nuevo México: {N['fee']} de alta y sin informe anual estatal. Wyoming: {W['fee']} de alta y un informe anual desde {W['annual']}. En 3 años, solo en tasas del estado: {tot(3, nfee, 0)} US$ frente a {tot(3, wfee, wann)} US$ como mínimo." if es
+             else f"New Mexico: {N['fee']} to file and no state annual report. Wyoming: {W['fee']} to file and an annual report from {W['annual']}. Over 3 years, state fees only: {tot(3, nfee, 0)} US$ vs. at least {tot(3, wfee, wann)} US$.")),
+           (("¿Puedo abrir cualquiera de las dos sin vivir en EE. UU.?" if es else "Can I form either one without living in the US?"),
+            ("Sí. Las dos se gestionan en remoto con un agente registrado en el estado; el EIN se pide al IRS con el formulario SS-4." if es
+             else "Yes. Both can be managed remotely with a registered agent in the state; the EIN is requested from the IRS with Form SS-4.")),
+           (("¿Cambian las obligaciones con el IRS según el estado?" if es else "Do IRS filings change by state?"),
+            ("No. Si el único socio es extranjero, en los dos casos se presenta cada año el Formulario 5472 con un 1120 informativo." if es
+             else "No. If the only owner is foreign, both file Form 5472 with a pro forma 1120 every year."))]
+    return h, d, body, qas, [W["fees_src"], W["faq"], N["law"], N["home"], N["forms"], F5472_SRC, SS4_SRC]
+
+
 PAGES = [
     ("us-llc-non-resident", "llc-estados-unidos-extranjero", p_llc),
     ("best-state-to-form-llc", "mejor-estado-para-abrir-llc", p_state),
@@ -473,6 +533,7 @@ PAGES = [
     ("start-a-b2b-business-from-spain", "abrir-negocio-b2b-desde-espana", p_b2b_spain),
     ("wyoming-llc-step-by-step", "abrir-llc-wyoming-paso-a-paso", p_wyoming),
     ("new-mexico-llc-step-by-step", "abrir-llc-nuevo-mexico-paso-a-paso", p_newmexico),
+    ("wyoming-vs-new-mexico-llc", "llc-wyoming-o-nuevo-mexico", p_wy_vs_nm),
 ]
 
 
