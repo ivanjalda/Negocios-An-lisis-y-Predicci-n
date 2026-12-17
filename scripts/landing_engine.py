@@ -48,6 +48,19 @@ WB = "https://data.worldbank.org/"  # Banco Mundial (datos abiertos)
 IRS_PHONE = "+1 267-941-1099"
 IRS_SRC = "https://www.taxpayeradvocate.irs.gov/get-help/general/getting-an-ein"
 SS4_SRC = "https://www.irs.gov/instructions/iss4"
+F5472_SRC = "https://www.irs.gov/forms-pubs/about-form-5472"
+# Wyoming y Nuevo México: hechos oficiales comprobados el 17/12/2026 (tabla de tasas en vigor desde el 1/7/2026).
+WYOMING = {
+    "fee": "100 US$", "annual": "60 US$", "home": "https://sos.wyo.gov/business/",
+    "fees_src": "https://sos.wyo.gov/business/docs/businessfees.pdf",
+    "form": "https://sos.wyo.gov/forms/business/llc/llc-articlesorganization.pdf",
+    "faq": "https://sos.wyo.gov/faqs.aspx?root=BUS",
+}
+NEWMEX = {
+    "fee": "50 US$", "forms": "https://enterprise.sos.nm.gov/forms/business",
+    "law": "https://law.justia.com/codes/new-mexico/chapter-53/article-19/section-53-19-63/",
+    "home": "https://www.sos.nm.gov/business-services/",
+}
 
 T = {
     "en": {"home": "Home", "guides": "Key guides", "free": "Create your free space", "prem": "Get the daily report · Premium €5/month",
@@ -355,6 +368,100 @@ def p_b2b_spain(lang):
     return h, d, body, qas, [WB] + [st.get("url", "") for st in sl.get("steps", [])]
 
 
+def _steps_html(st):
+    return "<ol>" + "".join(f"<li>{e(a)} · {link(u, '↗')}</li>" for a, u in st) + "</ol>"
+
+
+def _states_vs(lang):
+    es = lang == "es"
+    rows = [r for r in states_rows(lang) if "New Mexico" in r[0] or "Wyoming" in r[0]]
+    return ("<h2>" + ("Wyoming y Nuevo México, lado a lado" if es else "Wyoming and New Mexico side by side") + "</h2>"
+            + table(["Estado" if es else "State", "Alta" if es else "Filing", "Cada año" if es else "Yearly", "Fuente" if es else "Source"], rows)
+            + "<p class='small m'>" + ("¿Dudas entre los dos? Mira " if es else "Torn between them? See ")
+            + f"<a href=\"{'mejor-estado-para-abrir-llc' if es else 'best-state-to-form-llc'}.html\">"
+            + ("la comparativa de estados" if es else "the state comparison") + "</a>.</p>")
+
+
+def p_wyoming(lang):
+    es = lang == "es"
+    W = WYOMING
+    h = (f"LLC en Wyoming paso a paso ({SEASON_YEAR}): coste y plazos" if es
+         else f"Wyoming LLC step by step ({SEASON_YEAR}): cost and deadlines")
+    d = (f"Alta {W['fee']}, informe anual desde {W['annual']} cada año en el mes en que se creó. Pasos oficiales, también desde fuera de EE. UU." if es
+         else f"Filing {W['fee']}, annual report from {W['annual']} every year in your formation month. Official Wyoming Secretary of State steps, also from outside the US.")
+    st = ([("Elige el nombre: debe incluir «LLC», «Limited Liability Company» o una abreviatura aceptada; compruébalo en el buscador de empresas", W["home"]),
+           ("Nombra un agente registrado con dirección física en Wyoming (recibe las cartas oficiales en nombre de tu LLC)", W["faq"]),
+           (f"Presenta los Articles of Organization en línea o por correo ({W['fee']}; el formulario pide un correo electrónico)", W["form"]),
+           ("Pide el EIN al IRS (gratis); sin SSN se pide con el formulario SS-4", SS4_SRC),
+           (f"Cada año, informe anual antes del día 1 del mes en que se creó la LLC: {W['annual']} o el 0,02 % de los activos en Wyoming, lo que sea mayor", W["fees_src"]),
+           ("Si el único socio es extranjero: cada año el Formulario 5472 con un 1120 informativo al IRS", F5472_SRC)] if es else
+          [("Pick the name: it must include \"LLC\", \"Limited Liability Company\" or an accepted abbreviation; check it in the business search", W["home"]),
+           ("Appoint a registered agent with a physical Wyoming address (it receives official mail for your LLC)", W["faq"]),
+           (f"File the Articles of Organization online or by mail ({W['fee']}; the form asks for an email address)", W["form"]),
+           ("Get your EIN from the IRS (free); without an SSN you apply with Form SS-4", SS4_SRC),
+           (f"Every year, file the annual report by the 1st day of your formation month: {W['annual']} or 0.02% of your Wyoming assets, whichever is greater", W["fees_src"]),
+           ("If the only owner is foreign: Form 5472 with a pro forma 1120 to the IRS every year", F5472_SRC)])
+    j = jur("us-wy")
+    pros = j.get("pros_" + lang, [])
+    body = _steps_html(st)
+    if pros:
+        body += ("<h2>" + ("Por qué Wyoming" if es else "Why Wyoming") + "</h2><div class='g'>"
+                 + "".join(f"<div class='c'><p>{e(x)}</p></div>" for x in pros) + "</div>")
+    if j.get("tax_" + lang):
+        body += f"<p class='m'>{e(j['tax_' + lang])}</p>"
+    body += _states_vs(lang)
+    qas = [(("¿Cuánto cuesta abrir una LLC en Wyoming?" if es else "How much does a Wyoming LLC cost?"),
+            (f"{W['fee']} al presentar los Articles of Organization y, cada año, un informe anual de {W['annual']} como mínimo (más si tienes muchos activos en Wyoming). El agente registrado se paga aparte." if es
+             else f"{W['fee']} to file the Articles of Organization and, every year, an annual report of at least {W['annual']} (more if you hold large Wyoming assets). The registered agent is a separate cost.")),
+           (("¿Cuándo vence el informe anual de Wyoming?" if es else "When is the Wyoming annual report due?"),
+            ("El día 1 del mes en que se creó la LLC. Ejemplo oficial: si se creó el 15 de enero, vence cada 1 de enero." if es
+             else "On the 1st day of the month your LLC was formed. Official example: formed on January 15, due every January 1.")),
+           (("¿Puedo abrirla sin vivir en EE. UU.?" if es else "Can I form it without living in the US?"),
+            ("Sí. Necesitas un agente registrado en Wyoming y presentar el alta en línea; el EIN se pide al IRS con el SS-4." if es
+             else "Yes. You need a Wyoming registered agent and file online; the EIN is requested from the IRS with Form SS-4."))]
+    return h, d, body, qas, [W["fees_src"], W["form"], W["faq"], W["home"], SS4_SRC, IRS_SRC, F5472_SRC]
+
+
+def p_newmexico(lang):
+    es = lang == "es"
+    N = NEWMEX
+    h = (f"LLC en Nuevo México paso a paso ({SEASON_YEAR}): {N['fee']}" if es
+         else f"New Mexico LLC step by step ({SEASON_YEAR}): {N['fee']}, no annual report")
+    d = (f"La LLC más barata de mantener: alta de {N['fee']} y sin informe anual estatal. Pasos oficiales, también desde fuera de EE. UU." if es
+         else f"The cheapest LLC to keep: {N['fee']} to file and no state annual report. Official New Mexico Secretary of State steps, also from outside the US.")
+    st = ([("Elige el nombre y comprueba que está libre en el portal de empresas de la Secretaría de Estado", N["home"]),
+           ("Nombra un agente registrado con dirección en Nuevo México", N["home"]),
+           (f"Presenta los «Domestic LLC Articles of Organization» en línea ({N['fee']}, fijado por la ley 53-19-63)", N["forms"]),
+           ("Pide el EIN al IRS (gratis); sin SSN se pide con el formulario SS-4", SS4_SRC),
+           ("Sin informe anual estatal para la LLC: solo mantén al día el agente registrado", N["home"]),
+           ("Si el único socio es extranjero: cada año el Formulario 5472 con un 1120 informativo al IRS", F5472_SRC)] if es else
+          [("Pick the name and check it is available on the Secretary of State business portal", N["home"]),
+           ("Appoint a registered agent with a New Mexico address", N["home"]),
+           (f"File the \"Domestic LLC Articles of Organization\" online ({N['fee']}, set by statute 53-19-63)", N["forms"]),
+           ("Get your EIN from the IRS (free); without an SSN you apply with Form SS-4", SS4_SRC),
+           ("No state annual report for the LLC: just keep your registered agent current", N["home"]),
+           ("If the only owner is foreign: Form 5472 with a pro forma 1120 to the IRS every year", F5472_SRC)])
+    j = jur("us-nm")
+    pros = j.get("pros_" + lang, [])
+    body = _steps_html(st)
+    if pros:
+        body += ("<h2>" + ("Por qué Nuevo México" if es else "Why New Mexico") + "</h2><div class='g'>"
+                 + "".join(f"<div class='c'><p>{e(x)}</p></div>" for x in pros) + "</div>")
+    if j.get("tax_" + lang):
+        body += f"<p class='m'>{e(j['tax_' + lang])}</p>"
+    body += _states_vs(lang)
+    qas = [(("¿Cuánto cuesta abrir una LLC en Nuevo México?" if es else "How much does a New Mexico LLC cost?"),
+            (f"{N['fee']} al presentar los Articles of Organization. No hay informe anual estatal para LLC; el agente registrado se paga aparte." if es
+             else f"{N['fee']} to file the Articles of Organization. There is no state annual report for LLCs; the registered agent is a separate cost.")),
+           (("¿Nuevo México o Wyoming?" if es else "New Mexico or Wyoming?"),
+            (f"Nuevo México es más barato de abrir ({N['fee']} frente a {WYOMING['fee']}) y no tiene informe anual; Wyoming pide un informe anual desde {WYOMING['annual']} y no tiene impuesto estatal sobre la renta." if es
+             else f"New Mexico is cheaper to open ({N['fee']} vs. {WYOMING['fee']}) and has no annual report; Wyoming requires an annual report from {WYOMING['annual']} and has no state income tax.")),
+           (("¿Puedo abrirla sin vivir en EE. UU.?" if es else "Can I form it without living in the US?"),
+            ("Sí. Necesitas un agente registrado en Nuevo México y presentar el alta en línea; el EIN se pide al IRS con el SS-4." if es
+             else "Yes. You need a New Mexico registered agent and file online; the EIN is requested from the IRS with Form SS-4."))]
+    return h, d, body, qas, [N["forms"], N["law"], N["home"], SS4_SRC, IRS_SRC, F5472_SRC]
+
+
 PAGES = [
     ("us-llc-non-resident", "llc-estados-unidos-extranjero", p_llc),
     ("best-state-to-form-llc", "mejor-estado-para-abrir-llc", p_state),
@@ -364,6 +471,8 @@ PAGES = [
     ("luxury-vs-regular-products", "productos-lujo-vs-normales", p_luxury),
     ("sell-on-amazon-us-from-abroad", "vender-en-amazon-usa-desde-fuera", p_amazon),
     ("start-a-b2b-business-from-spain", "abrir-negocio-b2b-desde-espana", p_b2b_spain),
+    ("wyoming-llc-step-by-step", "abrir-llc-wyoming-paso-a-paso", p_wyoming),
+    ("new-mexico-llc-step-by-step", "abrir-llc-nuevo-mexico-paso-a-paso", p_newmexico),
 ]
 
 
