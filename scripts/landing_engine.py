@@ -565,6 +565,57 @@ def p_wy_vs_nm(lang):
     return h, d, body, qas, [W["fees_src"], W["faq"], N["law"], N["home"], N["forms"], F5472_SRC, SS4_SRC]
 
 
+def p_de_vs_wy(lang):
+    """Comparativa Delaware vs Wyoming (búsqueda «Delaware vs Wyoming LLC»). Solo hechos oficiales ya citados (DELAWARE, WYOMING)."""
+    es = lang == "es"
+    D, W = DELAWARE, WYOMING
+    num = lambda x: int(re.sub(r"\D", "", x))
+    dfee, dtax, wfee, wann = num(D["fee"]), num(D["tax"]), num(W["fee"]), num(W["annual"])
+    # Delaware cobra el impuesto por cada año en que la LLC existe (aunque sea un día); Wyoming, el primer informe al año de crearla.
+    dtot = lambda y: dfee + dtax * y
+    wtot = lambda y: wfee + wann * (y - 1)
+    h = (f"LLC en Delaware o Wyoming ({SEASON_YEAR}): qué cuesta cada una" if es
+         else f"Delaware vs. Wyoming LLC ({SEASON_YEAR}): cost comparison")
+    d = (f"Delaware: alta {D['fee']} e impuesto fijo de {D['tax']} al año. Wyoming: alta {W['fee']} e informe anual desde {W['annual']}. Coste a 1, 3 y 5 años y cuál elegir, con fuentes oficiales." if es
+         else f"Delaware: {D['fee']} to file and a flat {D['tax']} tax every year. Wyoming: {W['fee']} to file and an annual report from {W['annual']}. 1, 3 and 5-year cost and which to pick, with official sources.")
+    rows = [
+        ["Alta" if es else "Filing", D["fee"] + " · " + link(D["fees_src"], "↗"), W["fee"] + " · " + link(W["fees_src"], "↗")],
+        ["Cada año" if es else "Every year",
+         (f"Impuesto fijo de {D['tax']} antes del 1 de junio, sin informe anual" if es else f"Flat {D['tax']} tax by June 1, no annual report") + " · " + link(D["tax_src"], "↗"),
+         (f"Informe anual desde {W['annual']} (o el 0,02 % de los activos en Wyoming), el día 1 del mes de creación" if es
+          else f"Annual report from {W['annual']} (or 0.02% of Wyoming assets), due the 1st of your formation month") + " · " + link(W["fees_src"], "↗")],
+        ["Si pagas tarde" if es else "If you pay late", (f"{D['late']} de recargo + 1,5 % al mes" if es else f"{D['late']} penalty + 1.5% a month") + " · " + link(D["tax_src"], "↗"), "—"],
+        ["Agente registrado en el estado" if es else "Registered agent in the state", "Sí" if es else "Yes", "Sí" if es else "Yes"],
+        ["Socio extranjero (IRS)" if es else "Foreign owner (IRS)", "Formulario 5472 + 1120" if es else "Form 5472 + 1120", "Formulario 5472 + 1120" if es else "Form 5472 + 1120"],
+    ]
+    body = ("<h2>" + ("Las dos, lado a lado" if es else "Side by side") + "</h2>"
+            + table(["", "Delaware", "Wyoming"], [[f"<strong>{r[0]}</strong>", r[1], r[2]] for r in rows]))
+    cost_rows = [[(f"{y} año" if y == 1 else f"{y} años") if es else (f"{y} year" if y == 1 else f"{y} years"), f"{dtot(y)} US$", f"{wtot(y)} US$"] for y in (1, 3, 5)]
+    body += ("<h2>" + ("Tasas del estado en 1, 3 y 5 años" if es else "State fees over 1, 3 and 5 years") + "</h2>"
+             + table(["Plazo" if es else "Period", "Delaware", "Wyoming"], cost_rows)
+             + "<p class='small m'>" + ("Solo tasas del estado. Delaware cobra el impuesto por cada año en que la LLC existe, aunque sea un día; Wyoming, con su informe anual mínimo y el primero al año de crearla. El agente registrado se paga aparte en los dos." if es
+                else "State fees only. Delaware charges the tax for every year the LLC exists, even one day; Wyoming uses its minimum annual report, the first due a year after formation. The registered agent is extra in both.") + "</p>")
+    body += ("<h2>" + ("¿Cuál elegir?" if es else "Which one should you pick?") + "</h2><div class='g'>"
+             + "<div class='c'><h3>" + ("Delaware si…" if es else "Delaware if…") + "</h3><p>"
+             + ("vas a buscar inversores o fondos: es el estado que más conocen." if es else "you plan to raise money from investors or funds: it is the state they know best.")
+             + "</p><p><a href=\"" + ("abrir-llc-delaware-paso-a-paso" if es else "delaware-llc-step-by-step") + ".html\">" + ("Pasos para Delaware" if es else "Delaware steps") + " →</a></p></div>"
+             + "<div class='c'><h3>" + ("Wyoming si…" if es else "Wyoming if…") + "</h3><p>"
+             + ("vendes online sin inversores y quieres pagar mucho menos cada año." if es else "you sell online without investors and want to pay much less every year.")
+             + "</p><p><a href=\"" + ("abrir-llc-wyoming-paso-a-paso" if es else "wyoming-llc-step-by-step") + ".html\">" + ("Pasos para Wyoming" if es else "Wyoming steps") + " →</a></p></div>"
+             + "<div class='c'><h3>" + ("Lo más barato" if es else "Cheapest option") + "</h3><p>"
+             + ("Nuevo México no tiene informe anual estatal." if es else "New Mexico has no state annual report.")
+             + "</p><p><a href=\"" + ("llc-wyoming-o-nuevo-mexico" if es else "wyoming-vs-new-mexico-llc") + ".html\">" + ("Wyoming o Nuevo México" if es else "Wyoming vs. New Mexico") + " →</a></p></div></div>")
+    qas = [(("¿Qué es más barato, Delaware o Wyoming?" if es else "Which is cheaper, Delaware or Wyoming?"),
+            (f"Wyoming. En 3 años, solo en tasas del estado: {wtot(3)} US$ frente a {dtot(3)} US$ en Delaware." if es
+             else f"Wyoming. Over 3 years, state fees only: {wtot(3)} US$ vs. {dtot(3)} US$ in Delaware.")),
+           (("¿Por qué tantas empresas eligen Delaware?" if es else "Why do so many companies choose Delaware?"),
+            ("Porque es el estado que más conocen los inversores; si no vas a buscar inversión, suele salir más caro sin darte ventaja." if es
+             else "Because investors know it best; if you are not raising money, it usually costs more without giving you an advantage.")),
+           (("¿Puedo abrir cualquiera de las dos sin vivir en EE. UU.?" if es else "Can I form either one without living in the US?"),
+            ("Sí: con un agente registrado en el estado y el EIN del IRS (formulario SS-4)." if es else "Yes: with a registered agent in the state and an EIN from the IRS (Form SS-4)."))]
+    return h, d, body, qas, [D["fees_src"], D["tax_src"], W["fees_src"], W["faq"], F5472_SRC, SS4_SRC]
+
+
 PAGES = [
     ("us-llc-non-resident", "llc-estados-unidos-extranjero", p_llc),
     ("best-state-to-form-llc", "mejor-estado-para-abrir-llc", p_state),
@@ -578,6 +629,7 @@ PAGES = [
     ("new-mexico-llc-step-by-step", "abrir-llc-nuevo-mexico-paso-a-paso", p_newmexico),
     ("wyoming-vs-new-mexico-llc", "llc-wyoming-o-nuevo-mexico", p_wy_vs_nm),
     ("delaware-llc-step-by-step", "abrir-llc-delaware-paso-a-paso", p_delaware),
+    ("delaware-vs-wyoming-llc", "llc-delaware-o-wyoming", p_de_vs_wy),
 ]
 
 
