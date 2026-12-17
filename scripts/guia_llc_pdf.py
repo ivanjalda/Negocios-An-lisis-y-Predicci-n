@@ -31,14 +31,14 @@ YEAR = str(datetime.now(timezone.utc).year + (1 if datetime.now(timezone.utc).mo
 INK, ACCENT, MUTED = colors.HexColor("#0b0f14"), colors.HexColor("#14a37f"), colors.HexColor("#5b6b7a")
 
 TXT = {
-    "en": {"title": f"How to Open a US LLC as a Non-Resident ({YEAR})", "sub": "Best state, Florida (Miami), EIN without an SSN and selling on Amazon — with official sources",
+    "en": {"title": f"How to Open a US LLC as a Non-Resident ({YEAR})", "sub": "Best state, New Mexico and Wyoming step by step, Florida (Miami), EIN without an SSN and selling on Amazon — with official sources",
            "toc": "Contents", "src": "Official sources", "disc": "General information, not legal or tax advice. Check each official source before filing; fees change.",
            "by": "By NichoPro · nichopro.com · Community16 LLC, Albuquerque, New Mexico, USA", "upd": "Data checked on"},
-    "es": {"title": f"Cómo abrir una LLC en EE. UU. siendo extranjero ({YEAR})", "sub": "Mejor estado, Florida (Miami), EIN sin SSN y vender en Amazon — con fuentes oficiales",
+    "es": {"title": f"Cómo abrir una LLC en EE. UU. siendo extranjero ({YEAR})", "sub": "Mejor estado, Nuevo México y Wyoming paso a paso, Florida (Miami), EIN sin SSN y vender en Amazon — con fuentes oficiales",
            "toc": "Índice", "src": "Fuentes oficiales", "disc": "Información general, no es asesoría legal ni fiscal. Comprueba cada fuente oficial antes de presentar nada; las tasas cambian.",
            "by": "Por NichoPro · nichopro.com · Community16 LLC, Albuquerque, Nuevo México, EE. UU.", "upd": "Datos comprobados el"},
 }
-CAPS = [L.p_llc, L.p_state, L.p_florida, L.p_amazon]
+CAPS = [L.p_llc, L.p_state, L.p_wy_vs_nm, L.p_newmexico, L.p_wyoming, L.p_florida, L.p_amazon]
 
 
 def styles():
@@ -59,6 +59,8 @@ SRC_WORD = {"en": "source", "es": "fuente"}
 
 def clean(fr, lang="en"):
     """HTML sencillo de las guías → marcado que entiende reportlab."""
+    # botones «… →» que llevan a otra página de la web: en el PDF ya está ese capítulo
+    fr = re.sub(r'<p><a href="(?!http)[^"]*">[^<]*→</a></p>', "", fr)
     fr = re.sub(r"<span class='m'>|<span class=\"m\">", "<font color='#5b6b7a'>", fr).replace("</span>", "</font>")
     fr = re.sub(r'<a [^>]*href="([^"]+)"[^>]*>(.*?)</a>', lambda m: f'<link href="{m.group(1)}" color="#1a73e8">{m.group(2) if m.group(2) != "↗" else SRC_WORD[lang]}</link>', fr)
     fr = re.sub(r"<(?!/?(b|i|font|link|br)\b)[^>]+>", "", fr.replace("<strong>", "<b>").replace("</strong>", "</b>"))
