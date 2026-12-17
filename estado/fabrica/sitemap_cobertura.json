@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "859 páginas públicas no están en el sitemap",
+ "resumen": "888 páginas públicas no están en el sitemap",
  "acciones": [
   "Añadir al sitemap.xml las páginas que faltan"
  ],
@@ -14,7 +14,7 @@
   "en/guides/alb-automation.html",
   "en/guides/alb-b2b.html"
  ],
- "n": 859,
+ "n": 888,
  "segundos": 0.0,
  "rol": "Jefa de SEO",
  "motor": "sitemap_cobertura",

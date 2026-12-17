@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "409 páginas con imágenes sin alt en guias",
+ "resumen": "421 páginas con imágenes sin alt en guias",
  "acciones": [
   "Añadir un alt descriptivo a cada <img> (accesibilidad y SEO de imágenes)"
  ],
@@ -14,7 +14,7 @@
   "guias/are-digital.html (1 sin alt)",
   "guias/are-ecommerce.html (1 sin alt)"
  ],
- "n": 409,
+ "n": 421,
  "segundos": 0.0,
  "rol": "Ingeniería Web",
  "motor": "img_alt_guias",

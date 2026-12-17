@@ -67,7 +67,7 @@ Equipo **Equipo de Motores · Predecir Negocios**. Total: **151 motores reales**
 | 61 | img_alt_data | Ingeniería Web | Imágenes con texto alternativo en la sección data | semanal | pendiente ·  |
 | 62 | img_alt_en | Ingeniería Web | Imágenes con texto alternativo en la sección en | semanal | pendiente ·  |
 | 63 | img_alt_es | Ingeniería Web | Imágenes con texto alternativo en la sección es | semanal | ok · Todas las imágenes con alt en es |
-| 64 | img_alt_guias | Ingeniería Web | Imágenes con texto alternativo en la sección guias | semanal | aviso · 409 páginas con imágenes sin alt en guias |
+| 64 | img_alt_guias | Ingeniería Web | Imágenes con texto alternativo en la sección guias | semanal | aviso · 421 páginas con imágenes sin alt en guias |
 | 65 | img_alt_informes | Ingeniería Web | Imágenes con texto alternativo en la sección informes | semanal | pendiente ·  |
 | 66 | img_alt_raiz | Ingeniería Web | Imágenes con texto alternativo en la sección (raíz) | semanal | pendiente ·  |
 | 67 | img_src_existe_data | Ingeniería Web | Imagenes internas que existen en la seccion data | diaria | ok · Todas las imagenes internas existen en data |
@@ -119,7 +119,7 @@ Equipo **Equipo de Motores · Predecir Negocios**. Total: **151 motores reales**
 | 113 | seo_meta_en | Jefa de SEO | Meta descripción en la sección en | semanal | pendiente ·  |
 | 114 | seo_meta_es | Jefa de SEO | Meta descripción en la sección es | semanal | pendiente ·  |
 | 115 | seo_meta_guias | Jefa de SEO | Meta descripción en la sección guias | semanal | pendiente ·  |
-| 116 | seo_meta_informes | Jefa de SEO | Meta descripción en la sección informes | semanal | ok · Meta descripción presente en 19 páginas de informes |
+| 116 | seo_meta_informes | Jefa de SEO | Meta descripción en la sección informes | semanal | ok · Meta descripción presente en 20 páginas de informes |
 | 117 | seo_meta_raiz | Jefa de SEO | Meta descripción en la sección (raíz) | semanal | pendiente ·  |
 | 118 | seo_titulos_data | Jefa de SEO | Títulos <title> mejorables en la sección data | semanal | pendiente ·  |
 | 119 | seo_titulos_en | Jefa de SEO | Títulos <title> mejorables en la sección en | semanal | pendiente ·  |
@@ -133,7 +133,7 @@ Equipo **Equipo de Motores · Predecir Negocios**. Total: **151 motores reales**
 | 127 | sin_placeholder_guias | Jefa de SEO | Sin texto de relleno en la seccion guias | semanal | pendiente ·  |
 | 128 | sin_placeholder_informes | Jefa de SEO | Sin texto de relleno en la seccion informes | semanal | pendiente ·  |
 | 129 | sin_placeholder_raiz | Jefa de SEO | Sin texto de relleno en la seccion (raíz) | semanal | pendiente ·  |
-| 130 | sitemap_cobertura | Jefa de SEO | Páginas públicas que faltan en el sitemap | semanal | aviso · 859 páginas públicas no están en el sitemap |
+| 130 | sitemap_cobertura | Jefa de SEO | Páginas públicas que faltan en el sitemap | semanal | aviso · 888 páginas públicas no están en el sitemap |
 | 131 | sitemap_huerfanos | Jefa de SEO | URLs del sitemap que ya no tienen página | semanal | pendiente ·  |
 | 132 | texto_pobre_data | Analista de Conversión | Páginas con poco contenido en la sección data | semanal | pendiente ·  |
 | 133 | texto_pobre_en | Analista de Conversión | Páginas con poco contenido en la sección en | semanal | pendiente ·  |
