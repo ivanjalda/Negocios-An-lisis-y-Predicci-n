@@ -407,18 +407,30 @@
   "uzb-retail": "2026-12-16",
   "khm-digital": "2026-12-16",
   "pak-automation": "2026-12-16",
-  "sen-b2b": "2026-12-16"
+  "sen-b2b": "2026-12-16",
+  "ecu-automation": "2026-12-17",
+  "nic-retail": "2026-12-17",
+  "tun-automation": "2026-12-17",
+  "srb-b2b": "2026-12-17",
+  "ury-b2b": "2026-12-17",
+  "vnm-ecommerce": "2026-12-17",
+  "pry-retail": "2026-12-17",
+  "hnd-automation": "2026-12-17",
+  "eth-b2b": "2026-12-17",
+  "bol-retail": "2026-12-17",
+  "egy-automation": "2026-12-17",
+  "zaf-digital": "2026-12-17"
  },
- "total_guides": 408,
- "updated": "2026-12-16 23:28 UTC",
+ "total_guides": 420,
+ "updated": "2026-12-17 11:44 UTC",
  "improvements": [
   {
    "es": "12 guías publicadas o actualizadas hoy",
    "en": "12 guides published or refreshed today"
   },
   {
-   "es": "408 guías en inglés al día",
-   "en": "408 English guides up to date"
+   "es": "420 guías en inglés al día",
+   "en": "420 English guides up to date"
   }
  ],
  "countries_covered": 102,

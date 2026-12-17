@@ -3,7 +3,7 @@
  "fuera_de_limite": {
   "mapa-web.html": 125.1
  },
- "generado": "2026-12-16T23:28:55+00:00",
+ "generado": "2026-12-17T11:45:01+00:00",
  "limites_kb": {
   "guias": 120,
   "portada": 600
@@ -11,7 +11,7 @@
  "mas_pesadas": [
   [
    "index.html",
-   151.0
+   151.3
   ],
   [
    "mapa-web.html",
@@ -19,18 +19,18 @@
   ],
   [
    "guias/index.html",
-   44.3
+   45.2
   ],
   [
    "en/guides/index.html",
-   42.7
+   43.6
   ],
   [
-   "informes/2026-12-10.html",
-   20.2
+   "es/abrir-negocio-b2b-desde-espana.html",
+   21.4
   ]
  ],
  "media_kb": 18.2,
  "negocio": "NichoPro",
- "paginas": 854
+ "paginas": 886
 }
