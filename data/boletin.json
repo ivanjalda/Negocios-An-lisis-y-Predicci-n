@@ -1,0 +1,8 @@
+{
+ "generado": "2026-12-18T12:49:17+00:00",
+ "estado": "en_seco",
+ "registrados": null,
+ "enviados": 0,
+ "errores": 0,
+ "falta": "BREVO_API_KEY, BREVO_SENDER, LEADS_URL y ANALITICA_CLAVE (servidor de Cloudflare)"
+}

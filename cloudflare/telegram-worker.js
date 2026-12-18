@@ -7,6 +7,7 @@
  *                /plan muestra su plan · /stop deja de enviar · cualquier otro texto = atención al cliente:
  *                se le responde y se reenvía al Telegram del dueño (OWNER_CHAT).
  *  - POST /chat {q,lang}: asistente Nico con IA gratuita de Cloudflare (solo temas de NichoPro).
+ *  - GET /leads (con clave) y GET /baja?e=&t= (enlace firmado): boletín semanal gratis.
  *  - POST /subscribe {email,lang}: registro gratis de la web (correo solo en KV privado) + aviso al dueño.
  *  - Botón «🚫 No publicar» de la publicación diaria (solo el dueño) · GET /veto/AAAA-MM-DD → «si»/«no».
  *  - Todos los días (cron): manda a cada usuario su informe privado.
@@ -150,6 +151,13 @@ const NICO = {
       "Rules: never invent figures, prices, deadlines or laws; if unsure, say so and offer info@nichopro.com. No legal, tax or financial advice: general information only, recommend a professional. Stay on topic.",
 };
 
+// Firma de los enlaces de baja (la misma que calcula scripts/boletin_semanal.py): HMAC-SHA256, 32 primeros caracteres.
+async function firma(clave, texto) {
+  const k = await crypto.subtle.importKey("raw", new TextEncoder().encode(clave), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  const sig = await crypto.subtle.sign("HMAC", k, new TextEncoder().encode(texto));
+  return [...new Uint8Array(sig)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 32);
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -184,6 +192,35 @@ export default {
         if (env.OWNER_CHAT) await send(env, env.OWNER_CHAT, `🆕 NichoPro: nuevo registro gratis (${b.lang === "en" ? "inglés" : "español"}).`);
       }
       return new Response("ok", { headers: CORS });
+    }
+    if (req.method === "GET" && url.pathname === "/leads") {
+      // Lista de registrados gratis para el boletín semanal (solo con la clave privada; nunca se publica).
+      if (!env.ANALITICA_CLAVE || req.headers.get("Authorization") !== "Bearer " + env.ANALITICA_CLAVE) return new Response("no", { status: 403 });
+      const out = [];
+      let cursor;
+      do {
+        const page = await env.USERS.list({ prefix: "lead:", cursor });
+        for (const k of page.keys) {
+          const d = JSON.parse((await env.USERS.get(k.name)) || "{}");
+          if (!d.baja) out.push({ email: k.name.slice(5), lang: d.lang === "en" ? "en" : "es" });
+        }
+        cursor = page.list_complete ? null : page.cursor;
+      } while (cursor);
+      return new Response(JSON.stringify({ leads: out }), { headers: { "Content-Type": "application/json" } });
+    }
+    if (req.method === "GET" && url.pathname === "/baja") {
+      // Baja del boletín con un clic: el enlace lleva una firma propia de cada correo.
+      const email = String(url.searchParams.get("e") || "").toLowerCase().trim(), tok = url.searchParams.get("t") || "";
+      const ok = env.ANALITICA_CLAVE && email && tok === (await firma(env.ANALITICA_CLAVE, email));
+      if (ok) {
+        const key = `lead:${email}`, d = JSON.parse((await env.USERS.get(key)) || "{}");
+        d.baja = new Date().toISOString().slice(0, 10);
+        await env.USERS.put(key, JSON.stringify(d));
+      }
+      const msg = ok ? "Listo: ya no recibirás el boletín de NichoPro. / Done: you will no longer receive the NichoPro newsletter."
+                     : "Enlace no válido. Escríbenos a info@nichopro.com. / Invalid link. Write to info@nichopro.com.";
+      return new Response(`<!DOCTYPE html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>NichoPro</title><p style="font:16px system-ui;padding:24px">${msg}</p>`,
+                          { headers: { "Content-Type": "text/html; charset=utf-8" } });
     }
     if (req.method === "POST" && url.pathname === "/tg") {
       if (req.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.WEBHOOK_SECRET) return new Response("no", { status: 403 });
