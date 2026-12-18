@@ -57,6 +57,8 @@
       if (!a) return;
       var d = (a.getAttribute("href") || "") + " " + (a.getAttribute("data-plan") || "") + " " + (a.id || "");
       if (/(stripe\.com|buy\.stripe|checkout|premium)/i.test(d)) enviar("clic_premium");
+      var ev2 = a.getAttribute("data-ev") || "";
+      if (/^estado_(online|miami|texas|inversores)$/.test(ev2)) enviar(ev2);
     }, true);
     var tocado = false, enviado = false;
     document.addEventListener("focusin", function (ev) { if (ev.target && ev.target.type === "email") tocado = true; });

@@ -202,7 +202,7 @@ export default {
 //        GET /resumen?dias=14 (solo con la clave ANALITICA_CLAVE; la lee el motor semanal).
 // Guarda solo contadores por día en el espacio KV que ya tiene este worker (clave "an:AAAA-MM-DD").
 // No guarda IP, ni cookies, ni datos personales, ni el texto que escribe nadie.
-const C16_EVENTOS = ["pagina_vista", "registro", "clic_premium", "pago", "registro_abandonado"];
+const C16_EVENTOS = ["pagina_vista", "registro", "clic_premium", "pago", "registro_abandonado", "estado_online", "estado_miami", "estado_texas", "estado_inversores"];
 const C16_ORIGENES = ["directo", "buscador", "social", "otro", "interno"];
 
 async function c16Analitica(req, env, url, kv, site) {

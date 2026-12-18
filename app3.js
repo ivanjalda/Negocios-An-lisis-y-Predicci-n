@@ -118,9 +118,15 @@ const SQ={es:{t:"🧭 ¿Qué estado me conviene para mi LLC?",p:"Elige tu caso y
      ["I'll operate in Texas","<b>Texas</b>: $300 once and nothing more to the state while revenue stays below $2,650,000.","texas-llc-step-by-step"],
      ["I'll raise investment","<b>Delaware</b>: the state investors know best; $110 to file and $400 every year.","delaware-vs-wyoming-llc"]],
   all:"See all 5 states compared",hub:"best-state-to-form-llc",ask:"Ask Nico"}};
+const SQK=["online","miami","texas","inversores"];let SQTOP=-1;
+/* El caso más elegido sale primero (datos anónimos y con consentimiento de data/analitica_resumen.json; si no hay, el orden de siempre). */
+(function(){try{fetch('data/analitica_resumen.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{const c=j&&j.casos_estado;if(!c)return;
+  let best=-1,max=4;SQK.forEach((k,i)=>{if((c[k]||0)>max){max=c[k];best=i}});if(best>=0){SQTOP=best;const h=document.getElementById('usgHome');if(h)h.innerHTML=stateQuiz()+usGuides()}}).catch(()=>{})}catch(e){}})();
+function sqOrder(){const o=[0,1,2,3];if(SQTOP>0){o.splice(SQTOP,1);o.unshift(SQTOP)}return o}
 function stateQuiz(){const L=SQ[lang==='es'?'es':'en'],d=lang==='es'?'es':'en';
   return `<div class="card" id="stateQuiz" style="margin-top:16px"><h3>${L.t}</h3><p class="muted" style="margin:6px 0 10px">${L.p}</p>
-  <div class="toolbar">${L.c.map((c,i)=>`<button class="btn" onclick="pickState(${i})">${esc(c[0])}</button>`).join('')}</div>
+  <div class="toolbar">${sqOrder().map(i=>`<button class="btn" data-ev="estado_${SQK[i]}" onclick="pickState(${i})">${i===SQTOP?'⭐ ':''}${esc(L.c[i][0])}</button>`).join('')}</div>
+  ${SQTOP>=0?`<p class="small muted" style="margin-top:6px">⭐ ${lang==='es'?'El caso más elegido esta semana':'Most chosen this week'}</p>`:''}
   <div id="sqOut" style="margin-top:12px"></div>
   <p class="small" style="margin-top:8px"><a href="${d}/${L.hub}.html">${L.all} →</a></p></div>`}
 function pickState(i){const L=SQ[lang==='es'?'es':'en'],d=lang==='es'?'es':'en',c=L.c[i],o=document.getElementById('sqOut');
