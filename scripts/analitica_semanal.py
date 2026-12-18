@@ -16,6 +16,9 @@ import sys
 import c16lib as c
 
 EVENTOS = ["pagina_vista", "registro", "clic_premium", "pago", "registro_abandonado"]
+# Casos elegidos en «¿Qué estado me conviene?» de la portada (para destacar el más elegido).
+CASOS = ["estado_online", "estado_miami", "estado_texas", "estado_inversores"]
+EVENTOS += CASOS
 
 
 def semana(dia):
@@ -66,6 +69,7 @@ def main():
         "negocio": c.NEGOCIO, "generado": c.ahora().isoformat(timespec="seconds"), "dias_leidos": len(r["dias"]),
         "embudo": embudo(total), "mas_vistas": [{"pagina": k, "vistas": v} for k, v in top],
         "origenes": origenes, "campanas": campanas,
+        "casos_estado": {k.replace("estado_", ""): total.get(k, 0) for k in CASOS},
         "nota": "Eventos anónimos con consentimiento; sin IP ni datos personales.",
     })
     hist = c.cargar("analitica_semanas.json", {"semanas": {}})
