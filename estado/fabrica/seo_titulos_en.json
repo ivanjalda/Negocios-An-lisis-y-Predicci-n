@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "438 páginas con el título mejorable en en",
+ "resumen": "450 páginas con el título mejorable en en",
  "acciones": [
   "Dejar un <title> único de 15-65 caracteres con la palabra clave"
  ],
@@ -14,7 +14,7 @@
   "en/guides/are-automation.html (título largo, 95)",
   "en/guides/are-b2b.html (título largo, 96)"
  ],
- "n": 438,
+ "n": 450,
  "segundos": 0.0,
  "rol": "Jefa de SEO",
  "motor": "seo_titulos_en",

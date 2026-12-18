@@ -65,7 +65,7 @@ Equipo **Equipo de Motores · Predecir Negocios**. Total: **151 motores reales**
 | 59 | html_lang_informes | Ingeniería Web | Atributo lang en <html> en la seccion informes | mensual | pendiente ·  |
 | 60 | html_lang_raiz | Ingeniería Web | Atributo lang en <html> en la seccion (raíz) | mensual | ok · Atributo lang presente en (raíz) |
 | 61 | img_alt_data | Ingeniería Web | Imágenes con texto alternativo en la sección data | semanal | aviso · 2 páginas con imágenes sin alt en data |
-| 62 | img_alt_en | Ingeniería Web | Imágenes con texto alternativo en la sección en | semanal | aviso · 433 páginas con imágenes sin alt en en |
+| 62 | img_alt_en | Ingeniería Web | Imágenes con texto alternativo en la sección en | semanal | aviso · 445 páginas con imágenes sin alt en en |
 | 63 | img_alt_es | Ingeniería Web | Imágenes con texto alternativo en la sección es | semanal | pendiente ·  |
 | 64 | img_alt_guias | Ingeniería Web | Imágenes con texto alternativo en la sección guias | semanal | pendiente ·  |
 | 65 | img_alt_informes | Ingeniería Web | Imágenes con texto alternativo en la sección informes | semanal | pendiente ·  |
@@ -116,13 +116,13 @@ Equipo **Equipo de Motores · Predecir Negocios**. Total: **151 motores reales**
 | 110 | open_graph_raiz | Jefa de SEO | Open Graph para compartir en redes en la sección (raíz) | semanal | pendiente ·  |
 | 111 | robots_sitemap | Cumplimiento y Transparencia | robots.txt presente y con el sitemap indicado | semanal | pendiente ·  |
 | 112 | seo_meta_data | Jefa de SEO | Meta descripción en la sección data | semanal | pendiente ·  |
-| 113 | seo_meta_en | Jefa de SEO | Meta descripción en la sección en | semanal | ok · Meta descripción presente en 449 páginas de en |
+| 113 | seo_meta_en | Jefa de SEO | Meta descripción en la sección en | semanal | ok · Meta descripción presente en 462 páginas de en |
 | 114 | seo_meta_es | Jefa de SEO | Meta descripción en la sección es | semanal | pendiente ·  |
 | 115 | seo_meta_guias | Jefa de SEO | Meta descripción en la sección guias | semanal | pendiente ·  |
 | 116 | seo_meta_informes | Jefa de SEO | Meta descripción en la sección informes | semanal | pendiente ·  |
 | 117 | seo_meta_raiz | Jefa de SEO | Meta descripción en la sección (raíz) | semanal | pendiente ·  |
 | 118 | seo_titulos_data | Jefa de SEO | Títulos <title> mejorables en la sección data | semanal | pendiente ·  |
-| 119 | seo_titulos_en | Jefa de SEO | Títulos <title> mejorables en la sección en | semanal | aviso · 438 páginas con el título mejorable en en |
+| 119 | seo_titulos_en | Jefa de SEO | Títulos <title> mejorables en la sección en | semanal | aviso · 450 páginas con el título mejorable en en |
 | 120 | seo_titulos_es | Jefa de SEO | Títulos <title> mejorables en la sección es | semanal | pendiente ·  |
 | 121 | seo_titulos_guias | Jefa de SEO | Títulos <title> mejorables en la sección guias | semanal | pendiente ·  |
 | 122 | seo_titulos_informes | Jefa de SEO | Títulos <title> mejorables en la sección informes | semanal | pendiente ·  |
@@ -148,7 +148,7 @@ Equipo **Equipo de Motores · Predecir Negocios**. Total: **151 motores reales**
 | 142 | titulos_unicos_guias | Jefa de SEO | Titulos unicos dentro de la seccion guias | semanal | pendiente ·  |
 | 143 | titulos_unicos_informes | Jefa de SEO | Titulos unicos dentro de la seccion informes | semanal | pendiente ·  |
 | 144 | titulos_unicos_raiz | Jefa de SEO | Titulos unicos dentro de la seccion (raíz) | semanal | pendiente ·  |
-| 145 | twitter_card_data | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion data | semanal | aviso · 2 paginas sin twitter:card en data |
+| 145 | twitter_card_data | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion data | semanal | aviso · 4 paginas sin twitter:card en data |
 | 146 | twitter_card_en | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion en | semanal | pendiente ·  |
 | 147 | twitter_card_es | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion es | semanal | ok · twitter:card en todas las paginas de es |
 | 148 | twitter_card_guias | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion guias | semanal | pendiente ·  |

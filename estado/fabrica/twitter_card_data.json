@@ -1,14 +1,16 @@
 {
  "estado": "aviso",
- "resumen": "2 paginas sin twitter:card en data",
+ "resumen": "4 paginas sin twitter:card en data",
  "acciones": [
   "Anadir <meta name=twitter:card content=summary_large_image>"
  ],
  "muestra": [
+  "data/boletin_preview_en.html",
+  "data/boletin_preview_es.html",
   "data/email_preview.html",
   "data/email_preview_en.html"
  ],
- "n": 2,
+ "n": 4,
  "segundos": 0.0,
  "rol": "Jefa de SEO",
  "motor": "twitter_card_data",
