@@ -712,6 +712,63 @@ def p_texas(lang):
     return h, d, body, qas, [X["instr"], X["form"], X["fees"], X["franchise"], X["franchise26"], SS4_SRC, IRS_SRC, F5472_SRC]
 
 
+def p_tx_vs_fl(lang):
+    """Comparativa Texas vs Florida (búsqueda «Texas vs Florida LLC»). Solo hechos oficiales ya citados (TEXAS, FLORIDA)."""
+    es = lang == "es"
+    X, F = TEXAS, FLORIDA
+    num = lambda x: float(re.sub(r"[^0-9.]", "", x))
+    tfee, ffee, fann = num(X["fee"]), num(F["fee"]), num(F["annual"])
+    th = X["threshold"] if es else X["threshold_en"]
+    tx = lambda y: tfee                            # sin pago anual al estado por debajo del umbral (solo el informe de información)
+    fl = lambda y: ffee + fann * (y - 1)
+    txfl = lambda y: tx(y) + fl(y)                 # LLC de Texas que además se registra como «foreign LLC» en Florida
+
+    def money(v):
+        t = f"{v:,.0f}" if float(v).is_integer() else f"{v:,.2f}"
+        if es:
+            t = t.replace(",", "§").replace(".", ",").replace("§", ".")
+        return t + " US$"
+    h = (f"LLC en Texas o Florida ({SEASON_YEAR}): qué cuesta cada una" if es
+         else f"Texas vs. Florida LLC ({SEASON_YEAR}): cost comparison")
+    d = (f"Texas: alta {X['fee']} y, por debajo de {th} de ingresos, sin pago anual al estado (solo el informe de información del 15 de mayo). Florida: alta {F['fee']} e informe anual {F['annual']}. Costes a 1, 3 y 5 años con fuentes oficiales." if es
+         else f"Texas: {X['fee']} to file and, below {th} in revenue, no yearly state payment (only the May 15 information report). Florida: {F['fee']} to file and a {F['annual']} annual report. 1, 3 and 5-year costs with official sources.")
+    rows = [
+        ["Alta" if es else "Filing", X["fee"] + " · " + link(X["instr"], "↗"), F["fee"] + " · " + link(F["src"], "↗")],
+        ["Cada año" if es else "Every year",
+         (f"Informe de información al Contralor cada 15 de mayo; franchise tax solo por encima de {th}" if es
+          else f"Information report to the Comptroller every May 15; franchise tax only above {th}") + " · " + link(X["franchise"], "↗"),
+         (f"Informe anual {F['annual']} del 1 de enero al 1 de mayo; después, {F['late']}" if es
+          else f"Annual report {F['annual']} from January 1 to May 1; after that, {F['late']}") + " · " + link(F["src"], "↗")],
+        ["Si vives o trabajas en Florida" if es else "If you live or do business in Florida",
+         (f"Además hay que registrarla en Florida como «foreign LLC» ({F['fee']}) con su informe anual" if es
+          else f"You must also register it in Florida as a foreign LLC ({F['fee']}) with its annual report") + " · " + link(F["src"], "↗"),
+         "Ya está registrada donde trabajas" if es else "Already registered where you operate"],
+        ["Socio extranjero (IRS)" if es else "Foreign owner (IRS)", "Formulario 5472 + 1120" if es else "Form 5472 + 1120", "Formulario 5472 + 1120" if es else "Form 5472 + 1120"],
+    ]
+    body = ("<h2>" + ("Las dos, lado a lado" if es else "Side by side") + "</h2>"
+            + table(["", "Texas", "Florida"], [[f"<strong>{r[0]}</strong>", r[1], r[2]] for r in rows]))
+    hdr = ["Plazo" if es else "Period", "Texas", "Florida", "Texas + Florida" + (" (trabajas en Miami)" if es else " (you work in Miami)")]
+    cost_rows = [[(f"{y} año" if y == 1 else f"{y} años") if es else (f"{y} year" if y == 1 else f"{y} years"), money(tx(y)), money(fl(y)), money(txfl(y))] for y in (1, 3, 5)]
+    body += ("<h2>" + ("Tasas del estado en 1, 3 y 5 años" if es else "State fees over 1, 3 and 5 years") + "</h2>" + table(hdr, cost_rows)
+             + "<p class='small m'>" + (f"Solo tasas del estado y con ingresos por debajo de {th} en Texas; el primer informe anual de Florida, al año siguiente de crearla. El agente registrado se paga aparte." if es
+                else f"State fees only, with revenue below {th} in Texas; Florida's first annual report is due the year after formation. The registered agent is extra.") + "</p>")
+    body += ("<h2>" + ("¿Cuál elegir?" if es else "Which one should you pick?") + "</h2><div class='g'>"
+             + "<div class='c'><h3>" + ("Texas si…" if es else "Texas if…") + "</h3><p>"
+             + ("vas a operar en Texas o quieres pagar el alta una vez y nada más al estado mientras facturas por debajo del umbral." if es
+                else "you will operate in Texas or want to pay once to file and nothing more to the state while you stay below the threshold.")
+             + "</p><p><a href=\"" + ("abrir-llc-texas-paso-a-paso" if es else "texas-llc-step-by-step") + ".html\">" + ("LLC en Texas paso a paso" if es else "Texas LLC steps") + " →</a></p></div>"
+             + "<div class='c'><h3>" + ("Florida si…" if es else "Florida if…") + "</h3><p>"
+             + ("vas a vivir, tener oficina o clientes en persona en Miami: pagas un solo estado." if es else "you will live, have an office or meet clients in Miami: you pay one state only.")
+             + "</p><p><a href=\"" + ("abrir-llc-florida-miami" if es else "florida-llc-miami") + ".html\">" + ("LLC en Florida paso a paso" if es else "Florida LLC steps") + " →</a></p></div></div>")
+    qas = [(("¿Qué es más barato, Texas o Florida?" if es else "Which is cheaper, Texas or Florida?"),
+            (f"A 1 año, Florida ({money(fl(1))} frente a {money(tx(1))}); a partir del 3.er año, Texas ({money(tx(3))} frente a {money(fl(3))}), siempre que factures por debajo de {th}." if es
+             else f"For 1 year, Florida ({money(fl(1))} vs. {money(tx(1))}); from year 3, Texas ({money(tx(3))} vs. {money(fl(3))}), as long as revenue stays below {th}.")),
+           (("Si vivo en Miami, ¿abro la LLC en Texas?" if es else "If I live in Miami, should I form in Texas?"),
+            (f"Normalmente no: trabajando en Florida tendrías que registrarla también allí ({money(txfl(3))} en 3 años frente a {money(fl(3))} con una LLC de Florida)." if es
+             else f"Usually not: doing business in Florida means registering it there too ({money(txfl(3))} over 3 years vs. {money(fl(3))} with a Florida LLC)."))]
+    return h, d, body, qas, [X["instr"], X["franchise"], X["franchise26"], F["src"], F5472_SRC, SS4_SRC]
+
+
 PAGES = [
     ("us-llc-non-resident", "llc-estados-unidos-extranjero", p_llc),
     ("best-state-to-form-llc", "mejor-estado-para-abrir-llc", p_state),
@@ -728,6 +785,7 @@ PAGES = [
     ("delaware-vs-wyoming-llc", "llc-delaware-o-wyoming", p_de_vs_wy),
     ("florida-vs-wyoming-llc", "llc-florida-o-wyoming", p_fl_vs_wy),
     ("texas-llc-step-by-step", "abrir-llc-texas-paso-a-paso", p_texas),
+    ("texas-vs-florida-llc", "llc-texas-o-florida", p_tx_vs_fl),
 ]
 
 
