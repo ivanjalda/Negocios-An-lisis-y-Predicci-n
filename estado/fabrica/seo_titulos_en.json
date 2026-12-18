@@ -1,12 +1,12 @@
 {
  "estado": "aviso",
- "resumen": "400 páginas con el título mejorable en en",
+ "resumen": "438 páginas con el título mejorable en en",
  "acciones": [
   "Dejar un <title> único de 15-65 caracteres con la palabra clave"
  ],
  "muestra": [
   "en/best-countries-to-start-a-business.html (título largo, 69)",
-  "en/best-state-to-form-llc.html (título largo, 78)",
+  "en/florida-vs-wyoming-llc.html (título largo, 66)",
   "en/guides/alb-automation.html (título largo, 78)",
   "en/guides/alb-b2b.html (título largo, 79)",
   "en/guides/alb-digital.html (título largo, 83)",
@@ -14,10 +14,10 @@
   "en/guides/are-automation.html (título largo, 95)",
   "en/guides/are-b2b.html (título largo, 96)"
  ],
- "n": 400,
+ "n": 438,
  "segundos": 0.0,
  "rol": "Jefa de SEO",
  "motor": "seo_titulos_en",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-18",
  "firma": "— Equipo de Motores · Predecir Negocios, Jefa de SEO"
 }

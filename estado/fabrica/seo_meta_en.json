@@ -1,16 +1,10 @@
 {
- "estado": "aviso",
- "resumen": "1 páginas sin meta descripción útil en en",
- "acciones": [
-  "Escribir una meta descripción de 70-155 caracteres, única por página"
- ],
- "muestra": [
-  "en/best-state-to-form-llc.html"
- ],
- "n": 1,
+ "estado": "ok",
+ "resumen": "Meta descripción presente en 449 páginas de en",
+ "n": 0,
  "segundos": 0.0,
  "rol": "Jefa de SEO",
  "motor": "seo_meta_en",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-18",
  "firma": "— Equipo de Motores · Predecir Negocios, Jefa de SEO"
 }
