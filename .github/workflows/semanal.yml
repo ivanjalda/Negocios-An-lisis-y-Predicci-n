@@ -44,6 +44,14 @@ jobs:
       - name: Predicción de la semana siguiente
         continue-on-error: true
         run: python scripts/prediccion_semanal.py
+      - name: Boletín semanal gratis (envía solo si hay claves; si no, deja la vista previa)
+        continue-on-error: true
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_SENDER: ${{ secrets.BREVO_SENDER }}
+          LEADS_URL: ${{ secrets.LEADS_URL }}
+        run: |
+          if [ -n "$SECO" ]; then BREVO_API_KEY="" python scripts/boletin_semanal.py; else python scripts/boletin_semanal.py; fi
       - name: Guardar
         if: ${{ !inputs.seco }}
         run: |
