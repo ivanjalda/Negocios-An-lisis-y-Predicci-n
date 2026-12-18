@@ -38,7 +38,7 @@ TXT = {
            "toc": "Índice", "src": "Fuentes oficiales", "disc": "Información general, no es asesoría legal ni fiscal. Comprueba cada fuente oficial antes de presentar nada; las tasas cambian.",
            "by": "Por NichoPro · nichopro.com · Community16 LLC, Albuquerque, Nuevo México, EE. UU.", "upd": "Datos comprobados el"},
 }
-CAPS = [L.p_llc, L.p_state, L.p_wy_vs_nm, L.p_newmexico, L.p_wyoming, L.p_delaware, L.p_texas, L.p_florida, L.p_amazon]
+CAPS = [L.p_llc, L.p_state, L.p_wy_vs_nm, L.p_newmexico, L.p_wyoming, L.p_delaware, L.p_texas, L.p_florida, L.p_form5472, L.p_amazon]
 
 
 def styles():

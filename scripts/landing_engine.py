@@ -809,6 +809,53 @@ def p_tx_vs_fl(lang):
              else f"Usually not: doing business in Florida means registering it there too ({money(txfl(3))} over 3 years vs. {money(fl(3))} with a Florida LLC)."))]
     return h, d, body, qas, [X["instr"], X["franchise"], X["franchise26"], F["src"], F5472_SRC, SS4_SRC]
 
+I5472_SRC = "https://www.irs.gov/instructions/i5472"
+F7004_SRC = "https://www.irs.gov/forms-pubs/about-form-7004"
+
+
+def p_form5472(lang):
+    """Formulario 5472 de la LLC de un solo socio extranjero. Solo lo que dicen las instrucciones oficiales del IRS (rev. 12/2026)."""
+    es = lang == "es"
+    h = (f"Formulario 5472 para LLC de extranjero ({SEASON_YEAR}): guía" if es
+         else f"Form 5472 for a foreign-owned LLC ({SEASON_YEAR}): guide")
+    d = ("Si eres extranjero y único socio de una LLC de EE. UU., cada año presentas el Formulario 5472 con un 1120 informativo. Multa de 25.000 US$ si no se presenta a tiempo. Plazos, fax y dirección oficiales del IRS." if es
+         else "If you are a foreign single owner of a US LLC, you file Form 5472 with a pro forma 1120 every year. $25,000 penalty for not filing on time. Official IRS deadlines, fax and address.")
+    st = ([("Comprueba si te toca: LLC de un solo socio extranjero (para el IRS, «Foreign-owned U.S. DE»)", I5472_SRC),
+           ("Rellena el Formulario 5472 con los movimientos entre la LLC y su dueño (por ejemplo, el dinero que aportas o retiras)", F5472_SRC),
+           ("Adjúntalo a un Formulario 1120 informativo: solo nombre, dirección y las casillas B y E de la página 1, y escribe «Foreign-owned U.S. DE» arriba", I5472_SRC),
+           ("Plazo: el mismo que el del Formulario 1120, con prórrogas incluidas. Si usas el año natural, el 15 de abril del año siguiente", I5472_SRC),
+           ("¿Necesitas más tiempo? Presenta el Formulario 7004 antes del plazo, con «Foreign-owned U.S. DE» arriba y por fax o correo a la dirección especial de abajo", F7004_SRC),
+           ("Envíalo por fax (300 DPI o más) al 855-887-7737 o por correo a: Internal Revenue Service, 1973 Rulon White Blvd, M/S 6112, Attn: PIN Unit, Ogden, UT 84201. No se puede presentar por internet", I5472_SRC),
+           ("Guarda los libros y justificantes de la LLC de forma permanente, sobre todo los movimientos con su dueño", I5472_SRC)] if es else
+          [("Check if it applies: a single-member LLC with a foreign owner (to the IRS, a \"Foreign-owned U.S. DE\")", I5472_SRC),
+           ("Fill in Form 5472 with the transactions between the LLC and its owner (for example, money you put in or take out)", F5472_SRC),
+           ("Attach it to a pro forma Form 1120: only name, address and items B and E on page 1, and write \"Foreign-owned U.S. DE\" across the top", I5472_SRC),
+           ("Deadline: the Form 1120 due date, including extensions. On a calendar year, April 15 of the following year", I5472_SRC),
+           ("Need more time? File Form 7004 by the due date, with \"Foreign-owned U.S. DE\" across the top, by fax or mail to the special address below", F7004_SRC),
+           ("Send it by fax (300 DPI or higher) to 855-887-7737 or by mail to: Internal Revenue Service, 1973 Rulon White Blvd, M/S 6112, Attn: PIN Unit, Ogden, UT 84201. It cannot be filed electronically", I5472_SRC),
+           ("Keep the LLC's books and records permanently, especially transactions with its owner", I5472_SRC)])
+    body = _steps_html(st)
+    body += ("<h2>" + ("Lo que cuesta no presentarlo" if es else "What not filing costs") + "</h2>"
+             + table(["" , "IRS"], [
+                 ["<strong>" + ("No presentarlo a tiempo" if es else "Not filing on time") + "</strong>", ("25.000 US$" if es else "$25,000") + " · " + link(I5472_SRC, "↗")],
+                 ["<strong>" + ("Si sigue sin presentarse 90 días después del aviso del IRS" if es else "Still not filed 90 days after IRS notice") + "</strong>",
+                  ("25.000 US$ más, y otra multa por cada 30 días" if es else "Another $25,000, plus more for each 30-day period") + " · " + link(I5472_SRC, "↗")]])
+             + "<p class='small m'>" + ("Fuente: instrucciones oficiales del Formulario 5472 del IRS (revisión 12/2026)." if es
+                else "Source: official IRS Form 5472 instructions (revision 12/2026).") + "</p>")
+    body += ("<h2>" + ("Sigue con tu LLC" if es else "Keep going with your LLC") + "</h2><div class='g'>"
+             + "<div class='c'><h3>" + ("¿Aún no la tienes?" if es else "Not formed yet?") + "</h3><p><a href=\"" + ("mejor-estado-para-abrir-llc" if es else "best-state-to-form-llc") + ".html\">" + ("Qué estado te conviene" if es else "Which state suits you") + " →</a></p></div>"
+             + "<div class='c'><h3>" + ("Todo el proceso" if es else "The whole process") + "</h3><p><a href=\"" + ("llc-estados-unidos-extranjero" if es else "us-llc-non-resident") + ".html\">" + ("LLC en EE. UU. siendo extranjero" if es else "US LLC as a non-resident") + " →</a></p></div></div>")
+    qas = [(("¿Tengo que presentar el Formulario 5472 si la LLC no ha tenido ventas?" if es else "Do I file Form 5472 if the LLC had no sales?"),
+            ("Depende de los movimientos, no de las ventas: se presenta si en el año hubo movimientos entre la LLC y su dueño, como aportar o retirar dinero o los pagos por crearla. Si no hubo ninguno, en general no se presenta. Si dudas, consúltalo con un asesor fiscal." if es
+             else "It depends on transactions, not sales: you file if during the year there were transactions between the LLC and its owner, such as contributions, distributions or amounts paid to form it. With none at all, generally you do not file. If in doubt, ask a tax adviser.")),
+           (("¿Cuál es la multa por no presentarlo?" if es else "What is the penalty for not filing?"),
+            ("25.000 US$, y otros 25.000 US$ si sigue sin presentarse 90 días después del aviso del IRS." if es
+             else "$25,000, and another $25,000 if it is still not filed 90 days after the IRS notice.")),
+           (("¿Se puede presentar por internet?" if es else "Can it be filed online?"),
+            ("No: por fax al 855-887-7737 o por correo a la oficina del IRS en Ogden (Utah)." if es
+             else "No: by fax to 855-887-7737 or by mail to the IRS office in Ogden, Utah."))]
+    return h, d, body, qas, [I5472_SRC, F5472_SRC, F7004_SRC, SS4_SRC]
+
 
 PAGES = [
     ("us-llc-non-resident", "llc-estados-unidos-extranjero", p_llc),
@@ -827,6 +874,7 @@ PAGES = [
     ("florida-vs-wyoming-llc", "llc-florida-o-wyoming", p_fl_vs_wy),
     ("texas-llc-step-by-step", "abrir-llc-texas-paso-a-paso", p_texas),
     ("texas-vs-florida-llc", "llc-texas-o-florida", p_tx_vs_fl),
+    ("form-5472-foreign-owned-llc", "formulario-5472-llc-extranjero", p_form5472),
 ]
 
 
