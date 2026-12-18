@@ -7,11 +7,11 @@
   var PAY = "https://buy.stripe.com/7sYbJ2cnqcKU1Ma7mu1gZ2K?locale=" + L;
   var T = es ? {
     n: "Nico · asistente de NichoPro", hi: "¡Hola! Soy Nico 👋 ¿Te ayudo con esta guía o a elegir país, empresa o plan?",
-    q: ["¿Cómo empiezo?", "¿Qué plan me conviene?", "Soy extranjero, ¿qué necesito?", "Hablar con una persona"],
+    q: ["¿Cómo empiezo?", "¿Qué estado me conviene?", "¿Qué plan me conviene?", "Soy extranjero, ¿qué necesito?", "Hablar con una persona"],
     ph: "Escribe tu pregunta…", send: "Enviar"
   } : {
     n: "Nico · NichoPro assistant", hi: "Hi! I'm Nico 👋 Can I help with this guide or with choosing a country, company or plan?",
-    q: ["How do I start?", "Which plan suits me?", "I'm a foreigner, what do I need?", "Talk to a person"],
+    q: ["How do I start?", "Which state suits me?", "Which plan suits me?", "I'm a foreigner, what do I need?", "Talk to a person"],
     ph: "Type your question…", send: "Send"
   };
   var A = function (q) {
@@ -25,6 +25,9 @@
     if (/extranjer|foreign|non.?resid|ein|itin|ssn/.test(q)) return es
       ? 'Para una LLC en EE. UU. sin vivir allí: agente registrado en el estado, alta en línea y EIN (sin SSN, formulario SS-4 por teléfono, fax o correo). <a href="' + root + 'es/llc-estados-unidos-extranjero.html">Guía completa</a>'
       : 'For a US LLC without living there: a registered agent in the state, online filing and an EIN (no SSN: Form SS-4 by phone, fax or mail). <a href="' + root + 'en/us-llc-non-resident.html">Full guide</a>';
+    if (/que estado|which state|mejor estado|best state|wyoming|delaware|nuevo mexico|new mexico|texas/.test(q)) return es
+      ? 'Vives fuera y vendes online → <b>Nuevo México</b> o Wyoming · Miami → <b>Florida</b> · Texas → <b>Texas</b> · inversores → <b>Delaware</b>. <a href="' + root + 'es/mejor-estado-para-abrir-llc.html">Los 5 estados comparados</a>'
+      : 'Live abroad and sell online → <b>New Mexico</b> or Wyoming · Miami → <b>Florida</b> · Texas → <b>Texas</b> · investors → <b>Delaware</b>. <a href="' + root + 'en/best-state-to-form-llc.html">All 5 states compared</a>';
     if (/florida|miami/.test(q)) return '<a href="' + root + (es ? 'es/abrir-llc-florida-miami.html">Guía de LLC en Florida (Miami)' : 'en/florida-llc-miami.html">Florida LLC (Miami) guide') + "</a>";
     if (/vender|sell|producto|product|amazon/.test(q)) return '<a href="' + root + (es ? 'es/que-vender-online.html">Qué vender online' : 'en/what-to-sell-online.html">What to sell online') + "</a> · " + '<a href="' + root + (es ? 'es/vender-en-amazon-usa-desde-fuera.html">Vender en Amazon' : 'en/sell-on-amazon-us-from-abroad.html">Sell on Amazon') + "</a>";
     return es ? 'Te responde una persona en <a href="mailto:info@nichopro.com">info@nichopro.com</a>. También puedes ver todas las <a href="' + root + '?lang=es#claves">guías clave</a>.'
