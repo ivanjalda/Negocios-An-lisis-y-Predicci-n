@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://nichopro.com/sitemap.xml
+Sitemap: https://nichopro.com/sitemap-c16.xml
