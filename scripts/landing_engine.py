@@ -201,23 +201,64 @@ def p_llc(lang):
 
 
 def p_state(lang):
+    """Página-resumen: el mejor estado para tu LLC según tu caso, con los 5 estados y enlaces a todas las guías."""
     es = lang == "es"
-    h = ("Mejor estado para abrir una LLC: Nuevo México, Wyoming, Delaware o Florida" if es
-         else "Best state to form an LLC: New Mexico, Wyoming, Delaware or Florida")
-    d = ("Comparativa con los costes oficiales de alta y de mantenimiento cada año." if es else "Comparison with official filing and yearly costs.")
-    tips = ([("Si vives fuera y vendes online", "Nuevo México o Wyoming: alta barata y gestión en remoto."),
-             ("Si vas a vivir o tener oficina en Miami", "Florida: tu empresa queda registrada donde operas."),
-             ("Si buscas inversores de capital riesgo", "Delaware es el estado que más conocen.")] if es else
-            [("If you live abroad and sell online", "New Mexico or Wyoming: cheap filing and remote management."),
-             ("If you'll live or have an office in Miami", "Florida: your company is registered where you operate."),
-             ("If you want venture investors", "Delaware is the state they know best.")])
-    body = (table(["Estado" if es else "State", "Alta" if es else "Filing", "Cada año" if es else "Yearly", "Fuente" if es else "Source"], states_rows(lang))
-            + "<h2>" + ("¿Cuál elegir?" if es else "Which one to choose?") + "</h2><div class='g'>"
-            + "".join(f"<div class='c'><h3>{e(a)}</h3><p class='m'>{e(b)}</p></div>" for a, b in tips) + "</div>")
-    qas = [(("¿Cuánto cuesta abrir una LLC en Florida?" if es else "How much does a Florida LLC cost?"),
+    num = lambda x: float(re.sub(r"[^0-9.]", "", x))
+    th = TEXAS["threshold"] if es else TEXAS["threshold_en"]
+    cost = {  # solo tasas del estado; fórmulas iguales que en cada comparativa
+        "New Mexico": lambda y: num(NEWMEX["fee"]),
+        "Wyoming": lambda y: num(WYOMING["fee"]) + num(WYOMING["annual"]) * (y - 1),
+        "Texas": lambda y: num(TEXAS["fee"]),
+        "Florida": lambda y: num(FLORIDA["fee"]) + num(FLORIDA["annual"]) * (y - 1),
+        "Delaware": lambda y: num(DELAWARE["fee"]) + num(DELAWARE["tax"]) * y,
+    }
+
+    def money(v):
+        t = f"{v:,.0f}" if float(v).is_integer() else f"{v:,.2f}"
+        if es:
+            t = t.replace(",", "§").replace(".", ",").replace("§", ".")
+        return t + " US$"
+    nm_es = {"New Mexico": "Nuevo México"}
+    nombre = lambda k: nm_es.get(k, k) if es else k
+    h = (f"Mejor estado para tu LLC ({SEASON_YEAR}): cuál elegir según tu caso" if es
+         else f"Best state for your LLC ({SEASON_YEAR}): pick by your situation")
+    d = ("Nuevo México, Wyoming, Texas, Florida o Delaware: costes oficiales a 1, 3 y 5 años, cuál conviene según tu caso y todas las guías paso a paso." if es
+         else "New Mexico, Wyoming, Texas, Florida or Delaware: official costs over 1, 3 and 5 years, which fits your situation and every step-by-step guide.")
+    filas = sorted(cost, key=lambda k: cost[k](5))
+    body = ("<h2>" + ("Tasas del estado en 1, 3 y 5 años" if es else "State fees over 1, 3 and 5 years") + "</h2>"
+            + table(["Estado" if es else "State", "1 año" if es else "1 year", "3 años" if es else "3 years", "5 años" if es else "5 years"],
+                    [[f"<strong>{nombre(k)}</strong>", money(cost[k](1)), money(cost[k](3)), money(cost[k](5))] for k in filas])
+            + "<p class='small m'>" + (f"Solo tasas del estado (sin agente registrado). Texas, con ingresos por debajo de {th}. Fuentes oficiales en cada guía." if es
+               else f"State fees only (registered agent not included). Texas, with revenue below {th}. Official sources in each guide.") + "</p>")
+    casos = ([("Vives fuera de EE. UU. y vendes online", "Nuevo México (lo más barato, sin informe anual) o Wyoming.", [("llc-wyoming-o-nuevo-mexico", "Wyoming o Nuevo México")]),
+              ("Vas a vivir o trabajar en Miami", "Florida: con otro estado tendrías que registrarla también en Florida.", [("llc-florida-o-wyoming", "Florida o Wyoming"), ("llc-texas-o-florida", "Texas o Florida")]),
+              ("Vas a operar en Texas", f"Texas: 300 US$ una vez y nada más al estado por debajo de {th}.", [("abrir-llc-texas-paso-a-paso", "Texas paso a paso")]),
+              ("Vas a buscar inversores", "Delaware, el estado que más conocen, aunque cuesta más cada año.", [("llc-delaware-o-wyoming", "Delaware o Wyoming")])] if es else
+             [("You live outside the US and sell online", "New Mexico (cheapest, no annual report) or Wyoming.", [("wyoming-vs-new-mexico-llc", "Wyoming vs. New Mexico")]),
+              ("You will live or work in Miami", "Florida: with another state you would have to register it in Florida too.", [("florida-vs-wyoming-llc", "Florida vs. Wyoming"), ("texas-vs-florida-llc", "Texas vs. Florida")]),
+              ("You will operate in Texas", f"Texas: $300 once and nothing more to the state below {th}.", [("texas-llc-step-by-step", "Texas step by step")]),
+              ("You plan to raise investment", "Delaware, the state investors know best, though it costs more every year.", [("delaware-vs-wyoming-llc", "Delaware vs. Wyoming")])])
+    body += ("<h2>" + ("¿Cuál elegir según tu caso?" if es else "Which one fits your situation?") + "</h2><div class='g'>"
+             + "".join(f"<div class='c'><h3>{e(a)}</h3><p class='m'>{e(b_)}</p><p>" + " · ".join(f'<a href="{u}.html">{e(t)} →</a>' for u, t in ls) + "</p></div>" for a, b_, ls in casos)
+             + "</div>")
+    guias = ([("abrir-llc-nuevo-mexico-paso-a-paso", "Nuevo México"), ("abrir-llc-wyoming-paso-a-paso", "Wyoming"), ("abrir-llc-texas-paso-a-paso", "Texas"),
+              ("abrir-llc-florida-miami", "Florida (Miami)"), ("abrir-llc-delaware-paso-a-paso", "Delaware")] if es else
+             [("new-mexico-llc-step-by-step", "New Mexico"), ("wyoming-llc-step-by-step", "Wyoming"), ("texas-llc-step-by-step", "Texas"),
+              ("florida-llc-miami", "Florida (Miami)"), ("delaware-llc-step-by-step", "Delaware")])
+    body += ("<h2>" + ("Guías paso a paso de cada estado" if es else "Step-by-step guide for each state") + "</h2><ul>"
+             + "".join(f'<li><a href="{u}.html">{e(t)}</a></li>' for u, t in guias) + "</ul>"
+             + "<p>" + (f'Y si no vives en EE. UU., empieza por <a href="llc-estados-unidos-extranjero.html">la LLC siendo extranjero</a> (EIN sin SSN y Formulario 5472).' if es
+                        else f'And if you do not live in the US, start with <a href="us-llc-non-resident.html">the LLC as a non-resident</a> (EIN without an SSN and Form 5472).') + "</p>")
+    barato = filas[0]
+    qas = [(("¿Cuál es el estado más barato para una LLC?" if es else "Which is the cheapest state for an LLC?"),
+            (f"{nombre(barato)}: {money(cost[barato](5))} en 5 años solo en tasas del estado." if es else f"{nombre(barato)}: {money(cost[barato](5))} over 5 years in state fees only.")),
+           (("¿Cuánto cuesta abrir una LLC en Florida?" if es else "How much does a Florida LLC cost?"),
             (f"{FLORIDA['fee']} al presentarla y {FLORIDA['annual']} de informe anual (fuente: Sunbiz)." if es
-             else f"{FLORIDA['fee']} to file and {FLORIDA['annual']} for the annual report (source: Sunbiz)."))]
-    return h, d, body, qas, [FLORIDA["src"]] + [jur(x).get("source", "") for x in ("us-nm", "us-wy", "us-de")]
+             else f"{FLORIDA['fee']} to file and {FLORIDA['annual']} for the annual report (source: Sunbiz).")),
+           (("Si vivo en Miami, ¿qué estado elijo?" if es else "If I live in Miami, which state should I pick?"),
+            ("Normalmente Florida: si eliges otro estado y trabajas en Florida, tendrás que registrarla también allí." if es
+             else "Usually Florida: if you pick another state and do business in Florida, you must register it there too."))]
+    return h, d, body, qas, [FLORIDA["src"], WYOMING["fees_src"], NEWMEX["law"], TEXAS["instr"], TEXAS["franchise"], DELAWARE["fees_src"], DELAWARE["tax_src"]]
 
 
 def p_florida(lang):
