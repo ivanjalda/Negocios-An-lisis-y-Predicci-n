@@ -193,11 +193,11 @@
     "florida-llc-miami": {
      "senales": {
       "breadcrumbs": true,
-      "howto": false,
+      "howto": true,
       "reading_time": false,
-      "toc": false
+      "toc": true
      },
-     "url": "https://www.northwestregisteredagent.com/dba/florida"
+     "url": "https://www.northwestregisteredagent.com/llc/florida"
     },
     "us-llc-non-resident": {
      "senales": {
@@ -290,7 +290,7 @@
   "reading_time": 1,
   "toc": 7
  },
- "generado": "2026-12-17T11:45:00+00:00",
+ "generado": "2026-12-18T11:38:14+00:00",
  "historial": [
   {
    "competidores_leidos": 1,
@@ -340,6 +340,11 @@
   {
    "competidores_leidos": 8,
    "dia": "2026-12-17",
+   "resultado": "sin mejora nueva hoy"
+  },
+  {
+   "competidores_leidos": 8,
+   "dia": "2026-12-18",
    "resultado": "sin mejora nueva hoy"
   }
  ],
