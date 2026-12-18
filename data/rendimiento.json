@@ -1,9 +1,9 @@
 {
  "dentro_del_limite_pct": 99.9,
  "fuera_de_limite": {
-  "mapa-web.html": 133.5
+  "mapa-web.html": 142.3
  },
- "generado": "2026-12-18T11:38:14+00:00",
+ "generado": "2026-12-18T21:28:08+00:00",
  "limites_kb": {
   "guias": 120,
   "portada": 600
@@ -11,26 +11,26 @@
  "mas_pesadas": [
   [
    "index.html",
-   156.0
+   156.1
   ],
   [
    "mapa-web.html",
-   133.5
+   142.3
   ],
   [
    "guias/index.html",
-   47.5
+   48.3
   ],
   [
    "en/guides/index.html",
-   45.7
+   46.5
   ],
   [
-   "es/abrir-llc-wyoming-paso-a-paso.html",
-   22.5
+   "es/formulario-5472-llc-extranjero.html",
+   23.0
   ]
  ],
  "media_kb": 18.6,
  "negocio": "NichoPro",
- "paginas": 947
+ "paginas": 973
 }

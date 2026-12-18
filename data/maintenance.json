@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 11:38 UTC",
- "ok": 5,
+ "updated": "2026-12-18 21:28 UTC",
+ "ok": 4,
  "total": 6,
  "checks": [
   {
@@ -42,10 +42,12 @@
    "id": "links",
    "es": "Enlaces oficiales revisados (63)",
    "en": "Official links checked (63)",
-   "ok": true,
-   "detail": ""
+   "ok": false,
+   "detail": "https://www.boe.es/eli/es/l/2022/09/28/18 (0)"
   }
  ],
  "fixes": [],
- "broken_links": []
+ "broken_links": [
+  "https://www.boe.es/eli/es/l/2022/09/28/18 (0)"
+ ]
 }
