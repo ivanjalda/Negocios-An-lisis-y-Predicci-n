@@ -3,7 +3,7 @@
  "repo": "Negocios-An-lisis-y-Predicci-n",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-18T00:29:57+00:00",
+ "actualizado": "2026-12-18T09:28:23+00:00",
  "dominio": "nichopro.com",
  "web": {
   "responde": true,
@@ -67,9 +67,19 @@
   ]
  },
  "ejecuciones": {
+  "social-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T06:34:58Z",
+   "fallos_recientes": 0
+  },
   "noticias.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T23:05:30Z",
+   "fecha": "2026-12-18T02:45:21Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T00:30:04Z",
    "fallos_recientes": 0
   },
   "autoreparacion.yml": {
@@ -80,16 +90,6 @@
   "biz_engine.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T21:34:42Z",
-   "fallos_recientes": 0
-  },
-  "social-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T21:12:36Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T19:42:09Z",
    "fallos_recientes": 0
   },
   "guia-pdf.yml": {
