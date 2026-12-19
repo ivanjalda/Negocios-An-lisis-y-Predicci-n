@@ -3,7 +3,7 @@
  "repo": "Negocios-An-lisis-y-Predicci-n",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-19T05:00:07+00:00",
+ "actualizado": "2026-12-19T11:55:19+00:00",
  "dominio": "nichopro.com",
  "web": {
   "responde": true,
@@ -67,29 +67,34 @@
   ]
  },
  "ejecuciones": {
-  "social-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T02:09:15Z",
-   "fallos_recientes": 0
-  },
-  "noticias.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T00:54:57Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T21:53:53Z",
-   "fallos_recientes": 0
-  },
   "autoreparacion.yml": {
    "resultado": "skipped",
-   "fecha": "2026-12-18T21:29:13Z",
+   "fecha": "2026-12-19T10:52:48Z",
    "fallos_recientes": 0
   },
   "biz_engine.yml": {
    "resultado": "success",
-   "fecha": "2026-12-18T21:29:04Z",
+   "fecha": "2026-12-19T10:52:46Z",
+   "fallos_recientes": 0
+  },
+  "fabrica-motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T09:36:57Z",
+   "fallos_recientes": 0
+  },
+  "social-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T07:53:57Z",
+   "fallos_recientes": 0
+  },
+  "noticias.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T06:59:09Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T05:00:13Z",
    "fallos_recientes": 0
   },
   "equipo-atlas.yml": {
@@ -105,11 +110,6 @@
   "motores-diarios.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T13:21:49Z",
-   "fallos_recientes": 0
-  },
-  "fabrica-motores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T10:00:15Z",
    "fallos_recientes": 0
   },
   "guia-pdf.yml": {
