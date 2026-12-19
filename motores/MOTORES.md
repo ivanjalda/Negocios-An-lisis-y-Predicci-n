@@ -124,8 +124,8 @@ Equipo **Equipo de Motores · Predecir Negocios**. Total: **151 motores reales**
 | 118 | seo_titulos_data | Jefa de SEO | Títulos <title> mejorables en la sección data | semanal | pendiente ·  |
 | 119 | seo_titulos_en | Jefa de SEO | Títulos <title> mejorables en la sección en | semanal | pendiente ·  |
 | 120 | seo_titulos_es | Jefa de SEO | Títulos <title> mejorables en la sección es | semanal | pendiente ·  |
-| 121 | seo_titulos_guias | Jefa de SEO | Títulos <title> mejorables en la sección guias | semanal | aviso · 456 páginas con el título mejorable en guias |
-| 122 | seo_titulos_informes | Jefa de SEO | Títulos <title> mejorables en la sección informes | semanal | ok · Títulos correctos en 21 páginas de informes |
+| 121 | seo_titulos_guias | Jefa de SEO | Títulos <title> mejorables en la sección guias | semanal | aviso · 468 páginas con el título mejorable en guias |
+| 122 | seo_titulos_informes | Jefa de SEO | Títulos <title> mejorables en la sección informes | semanal | ok · Títulos correctos en 22 páginas de informes |
 | 123 | seo_titulos_raiz | Jefa de SEO | Títulos <title> mejorables en la sección (raíz) | semanal | pendiente ·  |
 | 124 | sin_placeholder_data | Jefa de SEO | Sin texto de relleno en la seccion data | semanal | pendiente ·  |
 | 125 | sin_placeholder_en | Jefa de SEO | Sin texto de relleno en la seccion en | semanal | pendiente ·  |

@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "456 páginas con el título mejorable en guias",
+ "resumen": "468 páginas con el título mejorable en guias",
  "acciones": [
   "Dejar un <title> único de 15-65 caracteres con la palabra clave"
  ],
@@ -9,12 +9,12 @@
   "guias/alb-b2b.html (título largo, 80)",
   "guias/alb-digital.html (título largo, 86)",
   "guias/alb-ecommerce.html (título largo, 87)",
+  "guias/alb-retail.html (título largo, 81)",
   "guias/are-automation.html (título largo, 96)",
   "guias/are-b2b.html (título largo, 95)",
-  "guias/are-digital.html (título largo, 101)",
-  "guias/are-ecommerce.html (título largo, 102)"
+  "guias/are-digital.html (título largo, 101)"
  ],
- "n": 456,
+ "n": 468,
  "segundos": 0.0,
  "rol": "Jefa de SEO",
  "motor": "seo_titulos_guias",
