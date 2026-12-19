@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 21:28 UTC",
+ "updated": "2026-12-19 10:51 UTC",
  "ok": 4,
  "total": 6,
  "checks": [
@@ -43,11 +43,11 @@
    "es": "Enlaces oficiales revisados (63)",
    "en": "Official links checked (63)",
    "ok": false,
-   "detail": "https://www.boe.es/eli/es/l/2022/09/28/18 (0)"
+   "detail": "https://corp.delaware.gov/ (0)"
   }
  ],
  "fixes": [],
  "broken_links": [
-  "https://www.boe.es/eli/es/l/2022/09/28/18 (0)"
+  "https://corp.delaware.gov/ (0)"
  ]
 }
