@@ -1,10 +1,17 @@
 {
- "estado": "ok",
- "resumen": "Sin texto de relleno en es",
- "n": 0,
- "segundos": 0.0,
+ "estado": "aviso",
+ "resumen": "2 paginas con texto de relleno o pendiente en es",
+ "acciones": [
+  "Sustituir el texto de relleno por contenido real"
+ ],
+ "muestra": [
+  "es/abrir-negocio-b2b-desde-espana.html",
+  "es/formulario-5472-llc-extranjero.html"
+ ],
+ "n": 2,
+ "segundos": 0.01,
  "rol": "Jefa de SEO",
  "motor": "sin_placeholder_es",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-19",
  "firma": "— Equipo de Motores · Predecir Negocios, Jefa de SEO"
 }
