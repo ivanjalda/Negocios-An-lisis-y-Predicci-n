@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19 20:22 UTC",
- "ok": 4,
+ "updated": "2026-12-20 10:53 UTC",
+ "ok": 5,
  "total": 6,
  "checks": [
   {
@@ -42,12 +42,10 @@
    "id": "links",
    "es": "Enlaces oficiales revisados (63)",
    "en": "Official links checked (63)",
-   "ok": false,
-   "detail": "https://sos.wyo.gov/Business/ (0)"
+   "ok": true,
+   "detail": ""
   }
  ],
  "fixes": [],
- "broken_links": [
-  "https://sos.wyo.gov/Business/ (0)"
- ]
+ "broken_links": []
 }
