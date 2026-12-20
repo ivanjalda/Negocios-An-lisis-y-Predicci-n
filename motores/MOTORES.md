@@ -9,7 +9,7 @@ Equipo **Equipo de Motores · Predecir Negocios**. Total: **151 motores reales**
 | 3 | ancho_completo_es | Ingeniería Web | Ancho completo (regla del dueno) en la seccion es | semanal | pendiente ·  |
 | 4 | ancho_completo_guias | Ingeniería Web | Ancho completo (regla del dueno) en la seccion guias | semanal | pendiente ·  |
 | 5 | ancho_completo_informes | Ingeniería Web | Ancho completo (regla del dueno) en la seccion informes | semanal | pendiente ·  |
-| 6 | ancho_completo_raiz | Ingeniería Web | Ancho completo (regla del dueno) en la seccion (raíz) | semanal | aviso · 3 paginas con ancho fijo en px en (raíz) (regla: ocupar todo el ancho) |
+| 6 | ancho_completo_raiz | Ingeniería Web | Ancho completo (regla del dueno) en la seccion (raíz) | semanal | pendiente ·  |
 | 7 | canonical_absoluto_data | Jefa de SEO | Canonical absoluto (https) en la seccion data | semanal | pendiente ·  |
 | 8 | canonical_absoluto_en | Jefa de SEO | Canonical absoluto (https) en la seccion en | semanal | pendiente ·  |
 | 9 | canonical_absoluto_es | Jefa de SEO | Canonical absoluto (https) en la seccion es | semanal | pendiente ·  |
@@ -18,20 +18,20 @@ Equipo **Equipo de Motores · Predecir Negocios**. Total: **151 motores reales**
 | 12 | canonical_absoluto_raiz | Jefa de SEO | Canonical absoluto (https) en la seccion (raíz) | semanal | pendiente ·  |
 | 13 | canonical_data | Jefa de SEO | Enlace canónico en la sección data | semanal | pendiente ·  |
 | 14 | canonical_en | Jefa de SEO | Enlace canónico en la sección en | semanal | pendiente ·  |
-| 15 | canonical_es | Jefa de SEO | Enlace canónico en la sección es | semanal | ok · Canónico presente en es |
+| 15 | canonical_es | Jefa de SEO | Enlace canónico en la sección es | semanal | pendiente ·  |
 | 16 | canonical_guias | Jefa de SEO | Enlace canónico en la sección guias | semanal | pendiente ·  |
 | 17 | canonical_informes | Jefa de SEO | Enlace canónico en la sección informes | semanal | pendiente ·  |
 | 18 | canonical_raiz | Jefa de SEO | Enlace canónico en la sección (raíz) | semanal | pendiente ·  |
 | 19 | cobertura_completa | Analista de Datos | Secciones de cobertura de datos pobladas | diaria | ok · coverage.json con todas las secciones pobladas |
-| 20 | datos_frescos | Analista de Datos | Datos que llevan demasiado tiempo sin actualizarse | diaria | aviso · 1 archivos de datos llevan más de 10 días parados |
+| 20 | datos_frescos | Analista de Datos | Datos que llevan demasiado tiempo sin actualizarse | diaria | aviso · 3 archivos de datos llevan más de 10 días parados |
 | 21 | datos_validos | Analista de Datos | Archivos de datos con JSON válido | diaria | ok · Todos los data/*.json son JSON válido |
 | 22 | enlace_externo_seguro_data | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion data | semanal | pendiente ·  |
 | 23 | enlace_externo_seguro_en | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion en | semanal | pendiente ·  |
 | 24 | enlace_externo_seguro_es | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion es | semanal | pendiente ·  |
-| 25 | enlace_externo_seguro_guias | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion guias | semanal | pendiente ·  |
+| 25 | enlace_externo_seguro_guias | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion guias | semanal | ok · Enlaces externos seguros en guias |
 | 26 | enlace_externo_seguro_informes | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion informes | semanal | pendiente ·  |
 | 27 | enlace_externo_seguro_raiz | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion (raíz) | semanal | pendiente ·  |
-| 28 | enlaces_externos_https | Ingeniería Web | Enlaces que usan http:// en vez de https:// | semanal | pendiente ·  |
+| 28 | enlaces_externos_https | Ingeniería Web | Enlaces que usan http:// en vez de https:// | semanal | ok · Ningún enlace usa http:// inseguro |
 | 29 | enlaces_rotos_data | Ingeniería Web | Enlaces internos rotos en la sección data | diaria | ok · Sin enlaces internos rotos en data |
 | 30 | enlaces_rotos_en | Ingeniería Web | Enlaces internos rotos en la sección en | diaria | ok · Sin enlaces internos rotos en en |
 | 31 | enlaces_rotos_es | Ingeniería Web | Enlaces internos rotos en la sección es | diaria | ok · Sin enlaces internos rotos en es |
@@ -40,12 +40,12 @@ Equipo **Equipo de Motores · Predecir Negocios**. Total: **151 motores reales**
 | 34 | enlaces_rotos_raiz | Ingeniería Web | Enlaces internos rotos en la sección (raíz) | diaria | ok · Sin enlaces internos rotos en (raíz) |
 | 35 | favicon | Ingeniería Web | Favicon declarado en todas las páginas | mensual | pendiente ·  |
 | 36 | feed_valido | Analista de Datos | Feeds RSS/Atom con XML válido | semanal | pendiente ·  |
-| 37 | h1_unico_data | Jefa de SEO | Un H1 único por página en la sección data | semanal | pendiente ·  |
+| 37 | h1_unico_data | Jefa de SEO | Un H1 único por página en la sección data | semanal | aviso · 4 páginas sin un H1 único en data |
 | 38 | h1_unico_en | Jefa de SEO | Un H1 único por página en la sección en | semanal | pendiente ·  |
 | 39 | h1_unico_es | Jefa de SEO | Un H1 único por página en la sección es | semanal | pendiente ·  |
-| 40 | h1_unico_guias | Jefa de SEO | Un H1 único por página en la sección guias | semanal | pendiente ·  |
-| 41 | h1_unico_informes | Jefa de SEO | Un H1 único por página en la sección informes | semanal | pendiente ·  |
-| 42 | h1_unico_raiz | Jefa de SEO | Un H1 único por página en la sección (raíz) | semanal | ok · Un H1 por página en (raíz) |
+| 40 | h1_unico_guias | Jefa de SEO | Un H1 único por página en la sección guias | semanal | ok · Un H1 por página en guias |
+| 41 | h1_unico_informes | Jefa de SEO | Un H1 único por página en la sección informes | semanal | ok · Un H1 por página en informes |
+| 42 | h1_unico_raiz | Jefa de SEO | Un H1 único por página en la sección (raíz) | semanal | pendiente ·  |
 | 43 | h2_presente_data | Jefa de SEO | Subtitulos H2 presentes en la seccion data | semanal | pendiente ·  |
 | 44 | h2_presente_en | Jefa de SEO | Subtitulos H2 presentes en la seccion en | semanal | pendiente ·  |
 | 45 | h2_presente_es | Jefa de SEO | Subtitulos H2 presentes en la seccion es | semanal | pendiente ·  |
@@ -54,7 +54,7 @@ Equipo **Equipo de Motores · Predecir Negocios**. Total: **151 motores reales**
 | 48 | h2_presente_raiz | Jefa de SEO | Subtitulos H2 presentes en la seccion (raíz) | semanal | pendiente ·  |
 | 49 | heading_orden_data | Jefa de SEO | Orden de encabezados sin saltos en la seccion data | semanal | pendiente ·  |
 | 50 | heading_orden_en | Jefa de SEO | Orden de encabezados sin saltos en la seccion en | semanal | pendiente ·  |
-| 51 | heading_orden_es | Jefa de SEO | Orden de encabezados sin saltos en la seccion es | semanal | ok · Orden de encabezados correcto en es |
+| 51 | heading_orden_es | Jefa de SEO | Orden de encabezados sin saltos en la seccion es | semanal | pendiente ·  |
 | 52 | heading_orden_guias | Jefa de SEO | Orden de encabezados sin saltos en la seccion guias | semanal | pendiente ·  |
 | 53 | heading_orden_informes | Jefa de SEO | Orden de encabezados sin saltos en la seccion informes | semanal | pendiente ·  |
 | 54 | heading_orden_raiz | Jefa de SEO | Orden de encabezados sin saltos en la seccion (raíz) | semanal | pendiente ·  |
@@ -62,13 +62,13 @@ Equipo **Equipo de Motores · Predecir Negocios**. Total: **151 motores reales**
 | 56 | html_lang_en | Ingeniería Web | Atributo lang en <html> en la seccion en | mensual | pendiente ·  |
 | 57 | html_lang_es | Ingeniería Web | Atributo lang en <html> en la seccion es | mensual | pendiente ·  |
 | 58 | html_lang_guias | Ingeniería Web | Atributo lang en <html> en la seccion guias | mensual | pendiente ·  |
-| 59 | html_lang_informes | Ingeniería Web | Atributo lang en <html> en la seccion informes | mensual | ok · Atributo lang presente en informes |
+| 59 | html_lang_informes | Ingeniería Web | Atributo lang en <html> en la seccion informes | mensual | pendiente ·  |
 | 60 | html_lang_raiz | Ingeniería Web | Atributo lang en <html> en la seccion (raíz) | mensual | pendiente ·  |
 | 61 | img_alt_data | Ingeniería Web | Imágenes con texto alternativo en la sección data | semanal | pendiente ·  |
 | 62 | img_alt_en | Ingeniería Web | Imágenes con texto alternativo en la sección en | semanal | pendiente ·  |
 | 63 | img_alt_es | Ingeniería Web | Imágenes con texto alternativo en la sección es | semanal | pendiente ·  |
 | 64 | img_alt_guias | Ingeniería Web | Imágenes con texto alternativo en la sección guias | semanal | pendiente ·  |
-| 65 | img_alt_informes | Ingeniería Web | Imágenes con texto alternativo en la sección informes | semanal | pendiente ·  |
+| 65 | img_alt_informes | Ingeniería Web | Imágenes con texto alternativo en la sección informes | semanal | aviso · 22 páginas con imágenes sin alt en informes |
 | 66 | img_alt_raiz | Ingeniería Web | Imágenes con texto alternativo en la sección (raíz) | semanal | pendiente ·  |
 | 67 | img_src_existe_data | Ingeniería Web | Imagenes internas que existen en la seccion data | diaria | ok · Todas las imagenes internas existen en data |
 | 68 | img_src_existe_en | Ingeniería Web | Imagenes internas que existen en la seccion en | diaria | ok · Todas las imagenes internas existen en en |
@@ -78,12 +78,12 @@ Equipo **Equipo de Motores · Predecir Negocios**. Total: **151 motores reales**
 | 72 | img_src_existe_raiz | Ingeniería Web | Imagenes internas que existen en la seccion (raíz) | diaria | ok · Todas las imagenes internas existen en (raíz) |
 | 73 | jsonld_data | Jefa de SEO | Datos estructurados (schema.org) en la sección data | semanal | pendiente ·  |
 | 74 | jsonld_en | Jefa de SEO | Datos estructurados (schema.org) en la sección en | semanal | pendiente ·  |
-| 75 | jsonld_es | Jefa de SEO | Datos estructurados (schema.org) en la sección es | semanal | pendiente ·  |
+| 75 | jsonld_es | Jefa de SEO | Datos estructurados (schema.org) en la sección es | semanal | ok · Datos estructurados presentes en es |
 | 76 | jsonld_guias | Jefa de SEO | Datos estructurados (schema.org) en la sección guias | semanal | pendiente ·  |
 | 77 | jsonld_informes | Jefa de SEO | Datos estructurados (schema.org) en la sección informes | semanal | pendiente ·  |
-| 78 | jsonld_raiz | Jefa de SEO | Datos estructurados (schema.org) en la sección (raíz) | semanal | pendiente ·  |
+| 78 | jsonld_raiz | Jefa de SEO | Datos estructurados (schema.org) en la sección (raíz) | semanal | aviso · 1 páginas sin datos estructurados en (raíz) |
 | 79 | lang_html | Cumplimiento y Transparencia | Atributo lang en <html> de todas las páginas | mensual | pendiente ·  |
-| 80 | logo_marca_data | Ingeniería Web | Logo o nombre de marca visible en la seccion data | semanal | pendiente ·  |
+| 80 | logo_marca_data | Ingeniería Web | Logo o nombre de marca visible en la seccion data | semanal | ok · Marca o logo presente en data |
 | 81 | logo_marca_en | Ingeniería Web | Logo o nombre de marca visible en la seccion en | semanal | pendiente ·  |
 | 82 | logo_marca_es | Ingeniería Web | Logo o nombre de marca visible en la seccion es | semanal | pendiente ·  |
 | 83 | logo_marca_guias | Ingeniería Web | Logo o nombre de marca visible en la seccion guias | semanal | pendiente ·  |
@@ -96,8 +96,8 @@ Equipo **Equipo de Motores · Predecir Negocios**. Total: **151 motores reales**
 | 90 | meta_charset_informes | Ingeniería Web | Codificacion <meta charset> en la seccion informes | mensual | pendiente ·  |
 | 91 | meta_charset_raiz | Ingeniería Web | Codificacion <meta charset> en la seccion (raíz) | mensual | pendiente ·  |
 | 92 | metas_duplicadas | Jefa de SEO | Meta descripciones repetidas en varias páginas | semanal | pendiente ·  |
-| 93 | metas_unicas_data | Jefa de SEO | Meta descripciones unicas dentro de la seccion data | semanal | ok · Meta descripciones unicas en data |
-| 94 | metas_unicas_en | Jefa de SEO | Meta descripciones unicas dentro de la seccion en | semanal | ok · Meta descripciones unicas en en |
+| 93 | metas_unicas_data | Jefa de SEO | Meta descripciones unicas dentro de la seccion data | semanal | pendiente ·  |
+| 94 | metas_unicas_en | Jefa de SEO | Meta descripciones unicas dentro de la seccion en | semanal | pendiente ·  |
 | 95 | metas_unicas_es | Jefa de SEO | Meta descripciones unicas dentro de la seccion es | semanal | pendiente ·  |
 | 96 | metas_unicas_guias | Jefa de SEO | Meta descripciones unicas dentro de la seccion guias | semanal | pendiente ·  |
 | 97 | metas_unicas_informes | Jefa de SEO | Meta descripciones unicas dentro de la seccion informes | semanal | pendiente ·  |
@@ -106,52 +106,52 @@ Equipo **Equipo de Motores · Predecir Negocios**. Total: **151 motores reales**
 | 100 | og_imagen_en | Jefa de SEO | Imagen social (og:image) declarada y real en la seccion en | semanal | pendiente ·  |
 | 101 | og_imagen_es | Jefa de SEO | Imagen social (og:image) declarada y real en la seccion es | semanal | pendiente ·  |
 | 102 | og_imagen_guias | Jefa de SEO | Imagen social (og:image) declarada y real en la seccion guias | semanal | pendiente ·  |
-| 103 | og_imagen_informes | Jefa de SEO | Imagen social (og:image) declarada y real en la seccion informes | semanal | pendiente ·  |
-| 104 | og_imagen_raiz | Jefa de SEO | Imagen social (og:image) declarada y real en la seccion (raíz) | semanal | aviso · 2 paginas con og:image ausente o rota en (raíz) |
+| 103 | og_imagen_informes | Jefa de SEO | Imagen social (og:image) declarada y real en la seccion informes | semanal | ok · og:image correcto en informes |
+| 104 | og_imagen_raiz | Jefa de SEO | Imagen social (og:image) declarada y real en la seccion (raíz) | semanal | pendiente ·  |
 | 105 | open_graph_data | Jefa de SEO | Open Graph para compartir en redes en la sección data | semanal | pendiente ·  |
-| 106 | open_graph_en | Jefa de SEO | Open Graph para compartir en redes en la sección en | semanal | ok · Open Graph completo en en |
+| 106 | open_graph_en | Jefa de SEO | Open Graph para compartir en redes en la sección en | semanal | pendiente ·  |
 | 107 | open_graph_es | Jefa de SEO | Open Graph para compartir en redes en la sección es | semanal | pendiente ·  |
 | 108 | open_graph_guias | Jefa de SEO | Open Graph para compartir en redes en la sección guias | semanal | pendiente ·  |
 | 109 | open_graph_informes | Jefa de SEO | Open Graph para compartir en redes en la sección informes | semanal | pendiente ·  |
 | 110 | open_graph_raiz | Jefa de SEO | Open Graph para compartir en redes en la sección (raíz) | semanal | pendiente ·  |
 | 111 | robots_sitemap | Cumplimiento y Transparencia | robots.txt presente y con el sitemap indicado | semanal | pendiente ·  |
-| 112 | seo_meta_data | Jefa de SEO | Meta descripción en la sección data | semanal | aviso · 4 páginas sin meta descripción útil en data |
+| 112 | seo_meta_data | Jefa de SEO | Meta descripción en la sección data | semanal | pendiente ·  |
 | 113 | seo_meta_en | Jefa de SEO | Meta descripción en la sección en | semanal | pendiente ·  |
-| 114 | seo_meta_es | Jefa de SEO | Meta descripción en la sección es | semanal | pendiente ·  |
+| 114 | seo_meta_es | Jefa de SEO | Meta descripción en la sección es | semanal | ok · Meta descripción presente en 17 páginas de es |
 | 115 | seo_meta_guias | Jefa de SEO | Meta descripción en la sección guias | semanal | pendiente ·  |
 | 116 | seo_meta_informes | Jefa de SEO | Meta descripción en la sección informes | semanal | pendiente ·  |
 | 117 | seo_meta_raiz | Jefa de SEO | Meta descripción en la sección (raíz) | semanal | pendiente ·  |
-| 118 | seo_titulos_data | Jefa de SEO | Títulos <title> mejorables en la sección data | semanal | pendiente ·  |
+| 118 | seo_titulos_data | Jefa de SEO | Títulos <title> mejorables en la sección data | semanal | ok · Títulos correctos en 4 páginas de data |
 | 119 | seo_titulos_en | Jefa de SEO | Títulos <title> mejorables en la sección en | semanal | pendiente ·  |
 | 120 | seo_titulos_es | Jefa de SEO | Títulos <title> mejorables en la sección es | semanal | pendiente ·  |
-| 121 | seo_titulos_guias | Jefa de SEO | Títulos <title> mejorables en la sección guias | semanal | aviso · 468 páginas con el título mejorable en guias |
-| 122 | seo_titulos_informes | Jefa de SEO | Títulos <title> mejorables en la sección informes | semanal | ok · Títulos correctos en 22 páginas de informes |
+| 121 | seo_titulos_guias | Jefa de SEO | Títulos <title> mejorables en la sección guias | semanal | pendiente ·  |
+| 122 | seo_titulos_informes | Jefa de SEO | Títulos <title> mejorables en la sección informes | semanal | pendiente ·  |
 | 123 | seo_titulos_raiz | Jefa de SEO | Títulos <title> mejorables en la sección (raíz) | semanal | pendiente ·  |
 | 124 | sin_placeholder_data | Jefa de SEO | Sin texto de relleno en la seccion data | semanal | pendiente ·  |
 | 125 | sin_placeholder_en | Jefa de SEO | Sin texto de relleno en la seccion en | semanal | pendiente ·  |
-| 126 | sin_placeholder_es | Jefa de SEO | Sin texto de relleno en la seccion es | semanal | aviso · 2 paginas con texto de relleno o pendiente en es |
+| 126 | sin_placeholder_es | Jefa de SEO | Sin texto de relleno en la seccion es | semanal | pendiente ·  |
 | 127 | sin_placeholder_guias | Jefa de SEO | Sin texto de relleno en la seccion guias | semanal | pendiente ·  |
 | 128 | sin_placeholder_informes | Jefa de SEO | Sin texto de relleno en la seccion informes | semanal | pendiente ·  |
 | 129 | sin_placeholder_raiz | Jefa de SEO | Sin texto de relleno en la seccion (raíz) | semanal | pendiente ·  |
 | 130 | sitemap_cobertura | Jefa de SEO | Páginas públicas que faltan en el sitemap | semanal | pendiente ·  |
 | 131 | sitemap_huerfanos | Jefa de SEO | URLs del sitemap que ya no tienen página | semanal | pendiente ·  |
-| 132 | texto_pobre_data | Analista de Conversión | Páginas con poco contenido en la sección data | semanal | pendiente ·  |
+| 132 | texto_pobre_data | Analista de Conversión | Páginas con poco contenido en la sección data | semanal | ok · Contenido suficiente en data |
 | 133 | texto_pobre_en | Analista de Conversión | Páginas con poco contenido en la sección en | semanal | pendiente ·  |
-| 134 | texto_pobre_es | Analista de Conversión | Páginas con poco contenido en la sección es | semanal | ok · Contenido suficiente en es |
+| 134 | texto_pobre_es | Analista de Conversión | Páginas con poco contenido en la sección es | semanal | pendiente ·  |
 | 135 | texto_pobre_guias | Analista de Conversión | Páginas con poco contenido en la sección guias | semanal | pendiente ·  |
-| 136 | texto_pobre_informes | Analista de Conversión | Páginas con poco contenido en la sección informes | semanal | ok · Contenido suficiente en informes |
+| 136 | texto_pobre_informes | Analista de Conversión | Páginas con poco contenido en la sección informes | semanal | pendiente ·  |
 | 137 | texto_pobre_raiz | Analista de Conversión | Páginas con poco contenido en la sección (raíz) | semanal | pendiente ·  |
 | 138 | titulos_duplicados | Jefa de SEO | Títulos repetidos en varias páginas | semanal | pendiente ·  |
 | 139 | titulos_unicos_data | Jefa de SEO | Titulos unicos dentro de la seccion data | semanal | pendiente ·  |
 | 140 | titulos_unicos_en | Jefa de SEO | Titulos unicos dentro de la seccion en | semanal | pendiente ·  |
 | 141 | titulos_unicos_es | Jefa de SEO | Titulos unicos dentro de la seccion es | semanal | pendiente ·  |
 | 142 | titulos_unicos_guias | Jefa de SEO | Titulos unicos dentro de la seccion guias | semanal | pendiente ·  |
-| 143 | titulos_unicos_informes | Jefa de SEO | Titulos unicos dentro de la seccion informes | semanal | pendiente ·  |
+| 143 | titulos_unicos_informes | Jefa de SEO | Titulos unicos dentro de la seccion informes | semanal | ok · Titulos unicos en informes |
 | 144 | titulos_unicos_raiz | Jefa de SEO | Titulos unicos dentro de la seccion (raíz) | semanal | pendiente ·  |
 | 145 | twitter_card_data | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion data | semanal | pendiente ·  |
 | 146 | twitter_card_en | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion en | semanal | pendiente ·  |
 | 147 | twitter_card_es | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion es | semanal | pendiente ·  |
 | 148 | twitter_card_guias | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion guias | semanal | pendiente ·  |
-| 149 | twitter_card_informes | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion informes | semanal | pendiente ·  |
+| 149 | twitter_card_informes | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion informes | semanal | ok · twitter:card en todas las paginas de informes |
 | 150 | twitter_card_raiz | Jefa de SEO | Tarjeta de Twitter/X declarada en la seccion (raíz) | semanal | pendiente ·  |
 | 151 | viewport | Ingeniería Web | Meta viewport para móvil en todas las páginas | mensual | pendiente ·  |

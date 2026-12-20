@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "19 páginas con imágenes sin alt en informes",
+ "resumen": "22 páginas con imágenes sin alt en informes",
  "acciones": [
   "Añadir un alt descriptivo a cada <img> (accesibilidad y SEO de imágenes)"
  ],
@@ -14,10 +14,10 @@
   "informes/2026-12-05.html (1 sin alt)",
   "informes/2026-12-06.html (1 sin alt)"
  ],
- "n": 19,
+ "n": 22,
  "segundos": 0.0,
  "rol": "Ingeniería Web",
  "motor": "img_alt_informes",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-20",
  "firma": "— Equipo de Motores · Predecir Negocios, Ingeniería Web"
 }
