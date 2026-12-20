@@ -68,7 +68,7 @@ Equipo **Equipo de Motores · Predecir Negocios**. Total: **151 motores reales**
 | 62 | img_alt_en | Ingeniería Web | Imágenes con texto alternativo en la sección en | semanal | pendiente ·  |
 | 63 | img_alt_es | Ingeniería Web | Imágenes con texto alternativo en la sección es | semanal | pendiente ·  |
 | 64 | img_alt_guias | Ingeniería Web | Imágenes con texto alternativo en la sección guias | semanal | pendiente ·  |
-| 65 | img_alt_informes | Ingeniería Web | Imágenes con texto alternativo en la sección informes | semanal | aviso · 22 páginas con imágenes sin alt en informes |
+| 65 | img_alt_informes | Ingeniería Web | Imágenes con texto alternativo en la sección informes | semanal | aviso · 23 páginas con imágenes sin alt en informes |
 | 66 | img_alt_raiz | Ingeniería Web | Imágenes con texto alternativo en la sección (raíz) | semanal | pendiente ·  |
 | 67 | img_src_existe_data | Ingeniería Web | Imagenes internas que existen en la seccion data | diaria | ok · Todas las imagenes internas existen en data |
 | 68 | img_src_existe_en | Ingeniería Web | Imagenes internas que existen en la seccion en | diaria | ok · Todas las imagenes internas existen en en |

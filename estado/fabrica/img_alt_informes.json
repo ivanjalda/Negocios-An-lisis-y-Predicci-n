@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "22 páginas con imágenes sin alt en informes",
+ "resumen": "23 páginas con imágenes sin alt en informes",
  "acciones": [
   "Añadir un alt descriptivo a cada <img> (accesibilidad y SEO de imágenes)"
  ],
@@ -14,7 +14,7 @@
   "informes/2026-12-05.html (1 sin alt)",
   "informes/2026-12-06.html (1 sin alt)"
  ],
- "n": 22,
+ "n": 23,
  "segundos": 0.0,
  "rol": "Ingeniería Web",
  "motor": "img_alt_informes",
