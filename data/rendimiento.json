@@ -1,29 +1,29 @@
 {
  "dentro_del_limite_pct": 99.9,
  "fuera_de_limite": {
-  "mapa-web.html": 149.6
+  "mapa-web.html": 156.8
  },
- "generado": "2026-12-20T10:53:56+00:00",
+ "generado": "2026-12-20T20:38:21+00:00",
  "limites_kb": {
   "guias": 120,
   "portada": 600
  },
  "mas_pesadas": [
   [
-   "index.html",
-   156.5
+   "mapa-web.html",
+   156.8
   ],
   [
-   "mapa-web.html",
-   149.6
+   "index.html",
+   156.3
   ],
   [
    "guias/index.html",
-   50.7
+   51.6
   ],
   [
    "en/guides/index.html",
-   48.8
+   49.5
   ],
   [
    "es/formulario-5472-llc-extranjero.html",
@@ -32,5 +32,5 @@
  ],
  "media_kb": 18.9,
  "negocio": "NichoPro",
- "paginas": 1047
+ "paginas": 1071
 }

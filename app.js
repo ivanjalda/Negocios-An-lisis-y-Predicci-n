@@ -32,7 +32,7 @@ meth_3:"3. La nota de cada sector es la media ponderada de sus indicadores con l
 meth_4:"4. El Índice del país es la media de sus sectores. El Riesgo combina inflación, desempleo y crecimiento débil.",weights:"Pesos por sector",indicator:"Indicador",
 login_t:"Crea tu espacio",login_p:"Guarda tus países, sectores y jurisdicciones favoritos y elige el idioma de tus alertas.",name:"Nombre",email:"Correo electrónico",create:"Crear mi espacio",logout:"Salir",
 hello:"Hola",plan:"Plan",favs:"Mis favoritos",nofavs:"Aún no tienes favoritos. Pulsa la estrella ☆ en cualquier país o jurisdicción.",
-owner_t:"Panel del propietario",owner_p:"Estado en directo de todos los motores de la web. Se actualización solo dos veces al día.",engines:"Motores activos",state:"Estado",
+owner_t:"Panel del propietario",owner_p:"Estado en directo de todos los motores de la web. Se actualiza solo dos veces al día.",engines:"Motores activos",state:"Estado",
 st_ok:"Funcionando",st_stale:"Pendiente de actualizar",st_error:"Revisando",st_repaired:"Reparado automáticamente",st_waiting:"Listo, esperando conexión",st_warning:"Con avisos",
 quick_links:"Accesos rápidos",prem_mail:"Solicitud Premium - NichoPro",premium_ok:"¡Gracias! Te enviaremos el acceso Premium a tu correo.",
 your_plan_free:"Gratis",upgrade:"Pasar a Premium",lastrun:"Última ejecución",items:"Elementos",
@@ -49,7 +49,7 @@ c3t:"Corporate setup",c3p:"Jurisdictions, banks, addresses and phones to operate
 b_news:"Latest news",b_how:"How we work",w1t:"Official sources",w1p:"World Bank, tax authorities and company registries. Every data point links to its source.",
 w2t:"Automatic updates",w2p:"Our engines run twice a day and check and repair themselves.",w3t:"Full transparency",w3p:"We publish the formula. If a data point isn't verified, we mark it as “No data”.",faq_t:"Frequently asked questions",q1:"What is NichoPro?",a1:"A site that compares countries and sectors with official data (World Bank, tax authorities and company registries) to help you decide where and how to start a business.",q2:"Is it free?",a2:"Yes. The ranking, corporate setup guide, news, calculator and My space are free. Premium costs 5 € per month and adds daily Telegram and email alerts.",q3:"Can I cancel Premium?",a3:"Yes, at any time. It renews monthly until you cancel, and you keep access until the end of the paid period.",q4:"Is this legal or tax advice?",a4:"No. It is general information with its official sources. For your specific case, talk to a lawyer or tax advisor.",q5:"Who is behind NichoPro?",a5:"Community16 LLC, a New Mexico (USA) company. Write to us at info@nichopro.com.",tb1:"🔒 No commitment: cancel anytime",tb2:"📊 Data from public and official sources, with links",tb3:"✉️ Direct support from Community16 LLC: info@nichopro.com",
 sub_t:"Get the top 3 opportunities every morning",sub_p:"Daily alerts via Telegram and email in English or Spanish with the Premium plan.",sub_b:"See plans",
-p1:"Pillar 01",p2:"Pilar 02",p3:"Pillar 03",p4:"Pillar 04",m_lead:"Viability and Opportunity Index computed with official World Bank data for each country and sector.",
+p1:"Pillar 01",p2:"Pillar 02",p3:"Pillar 03",p4:"Pillar 04",m_lead:"Viability and Opportunity Index computed with official World Bank data for each country and sector.",
 m1:"Global ranking",m2:"Country profile",m3:"By sector",m4:"Most demanded products",m5:"Unmet demand",m6:"Methodology",
 e_title:"International corporate setup guide",e_lead:"Everything you need to set up and run a company in another country, with links to the official source.",
 e1:"Jurisdictions",e2:"Banking & payments",e3:"Addresses & agents",e4:"Virtual phones",e5:"Official resources",
@@ -100,6 +100,8 @@ function toggleFav(id,el){const i=favs.indexOf(id);if(i>=0)favs.splice(i,1);else
 const cname=c=>c[lang]||c.es;
 function applyLang(){
   document.documentElement.lang=lang;
+  // Título y descripción en el idioma de la página (turno 15/12): antes la pestaña y Google enseñaban
+  // el título en español al visitante de EE. UU. La canónica solo cambia con ?lang=en explícito.
   try{const HD={es:["NichoPro · Inteligencia de negocio global con datos oficiales","Índice de Viabilidad diario por país y sector, qué vender online y cómo abrir tu empresa en el extranjero (LLC, S.L., LTD). Datos oficiales cada día."],
     en:["NichoPro · Global business intelligence with official data","Daily Viability Index by country and sector, what to sell online and how to set up your company abroad (US LLC, Spanish S.L., UK LTD). Official data every day."]}[lang];
     if(HD&&/^NichoPro · /.test(document.title)){document.title=HD[0];const md=document.querySelector('meta[name="description"]');if(md)md.setAttribute('content',HD[1]);
@@ -291,7 +293,7 @@ function toggleBot(){const b=document.getElementById('bot');b.classList.toggle('
 function resetBot(){const m=document.getElementById('msgs');m.innerHTML='';say(t('bot_hi'));document.getElementById('quick').innerHTML=T[lang].bot_q.map(q=>`<button type="button" onclick="answer(this.textContent)">${esc(q)}</button>`).join('')}
 function say(html,who='b'){const d=document.createElement('div');d.className='m '+who;d.innerHTML=html;const m=document.getElementById('msgs');m.appendChild(d);m.scrollTop=m.scrollHeight}
 function ask(e){e.preventDefault();const q=document.getElementById('q');const v=q.value.trim();if(!v)return;q.value='';answer(v)}
-function norm(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,‘')}
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
 function answer(text){
   say(esc(text),'u');const q=norm(text);const es=lang==='es';let r=null;
   const secMap={ecommerce:['ecommerce','e-commerce','comercio electronico','tienda online','online store'],digital:['digital','software','saas','servicios digitales'],retail:['retail','comercio local','tienda fisica','local'],automation:['automatiz','automation','industria','fabrica'],b2b:['b2b','empresas','consultor']};
