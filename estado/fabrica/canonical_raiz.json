@@ -1,10 +1,16 @@
 {
- "estado": "ok",
- "resumen": "Canónico presente en (raíz)",
- "n": 0,
+ "estado": "aviso",
+ "resumen": "1 páginas sin enlace canónico en (raíz)",
+ "acciones": [
+  "Añadir <link rel=canonical> con la URL preferida de la página"
+ ],
+ "muestra": [
+  "404.html"
+ ],
+ "n": 1,
  "segundos": 0.0,
  "rol": "Jefa de SEO",
  "motor": "canonical_raiz",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-21",
  "firma": "— Equipo de Motores · Predecir Negocios, Jefa de SEO"
 }

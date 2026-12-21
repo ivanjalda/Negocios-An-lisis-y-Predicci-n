@@ -1,17 +1,18 @@
 {
  "estado": "aviso",
- "resumen": "2 paginas sin twitter:card en (raíz)",
+ "resumen": "3 paginas sin twitter:card en (raíz)",
  "acciones": [
   "Anadir <meta name=twitter:card content=summary_large_image>"
  ],
  "muestra": [
+  "404.html",
   "legal.html",
   "mapa-web.html"
  ],
- "n": 2,
+ "n": 3,
  "segundos": 0.0,
  "rol": "Jefa de SEO",
  "motor": "twitter_card_raiz",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-21",
  "firma": "— Equipo de Motores · Predecir Negocios, Jefa de SEO"
 }

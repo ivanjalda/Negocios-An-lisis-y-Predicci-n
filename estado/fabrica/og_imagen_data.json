@@ -1,17 +1,19 @@
 {
  "estado": "aviso",
- "resumen": "2 paginas con og:image ausente o rota en data",
+ "resumen": "4 paginas con og:image ausente o rota en data",
  "acciones": [
   "Declarar og:image con una imagen real del repositorio"
  ],
  "muestra": [
+  "data/boletin_preview_en.html (sin og:image)",
+  "data/boletin_preview_es.html (sin og:image)",
   "data/email_preview.html (sin og:image)",
   "data/email_preview_en.html (sin og:image)"
  ],
- "n": 2,
+ "n": 4,
  "segundos": 0.0,
  "rol": "Jefa de SEO",
  "motor": "og_imagen_data",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-21",
  "firma": "— Equipo de Motores · Predecir Negocios, Jefa de SEO"
 }

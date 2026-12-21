@@ -5,14 +5,14 @@
   "Comprobar que el workflow que genera esos datos sigue corriendo"
  ],
  "muestra": [
-  "data/social_estado.json (12 días)",
-  "data/suscriptores.json (11 días)",
-  "data/viralidad.json (11 días)"
+  "data/social_estado.json (13 días)",
+  "data/suscriptores.json (12 días)",
+  "data/viralidad.json (12 días)"
  ],
  "n": 3,
  "segundos": 0.01,
  "rol": "Analista de Datos",
  "motor": "datos_frescos",
- "fecha": "2026-12-20",
+ "fecha": "2026-12-21",
  "firma": "— Equipo de Motores · Predecir Negocios, Analista de Datos"
 }
